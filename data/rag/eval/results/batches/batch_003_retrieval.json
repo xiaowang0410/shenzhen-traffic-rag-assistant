@@ -1,0 +1,1322 @@
+{
+  "summary": {
+    "total_cases": 25,
+    "scored_cases": 25,
+    "out_of_scope_cases": 0,
+    "top_k": 5,
+    "use_vector": true,
+    "use_rerank": true,
+    "workers": 25,
+    "recall_at_1": 0.8,
+    "recall_at_3": 0.92,
+    "recall_at_5": 0.96,
+    "mrr": 0.87,
+    "avg_source_group_coverage": 0.96,
+    "full_source_group_hit_rate": 0.96,
+    "miss_count": 1,
+    "elapsed_seconds": 18.129,
+    "avg_latency_seconds": 0.725
+  },
+  "results": [
+    {
+      "case_id": "life-0051",
+      "question": "社会车辆可以走公交专用车道吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-04-17__szga__12742957__关于继续实行我市公交专用车道管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742957.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续实行我市公交专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742957__关于继续实行我市公交专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742957.html",
+          "score": 0.919825
+        },
+        {
+          "rank": 2,
+          "title": "关于继续实行我市公交专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742957__关于继续实行我市公交专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742957.html",
+          "score": 0.91278
+        },
+        {
+          "rank": 3,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.80275
+        },
+        {
+          "rank": 4,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.775751
+        },
+        {
+          "rank": 5,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.7504
+        }
+      ]
+    },
+    {
+      "case_id": "life-0052",
+      "question": "周末深圳公交专用道限行吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-04-17__szga__12742957__关于继续实行我市公交专用车道管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742957.html",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.842365
+        },
+        {
+          "rank": 2,
+          "title": "关于继续实行我市公交专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742957__关于继续实行我市公交专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742957.html",
+          "score": 0.823516
+        },
+        {
+          "rank": 3,
+          "title": "关于继续实行我市公交专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742957__关于继续实行我市公交专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742957.html",
+          "score": 0.801234
+        },
+        {
+          "rank": 4,
+          "title": "《深圳市公安局交通管理局关于对电动自行车等非机动车实施通行管理措施的通告》的政策解读",
+          "document_id": "2026-03-20__szga__12694661__深圳市公安局交通管理局关于对电动自行车等非机动车实施通行管理措施的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12694661.html",
+          "score": 0.666078
+        },
+        {
+          "rank": 5,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.647842
+        }
+      ]
+    },
+    {
+      "case_id": "life-0053",
+      "question": "我不小心开进公交专用道会怎样？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-04-17__szga__12742957__关于继续实行我市公交专用车道管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742957.html",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.720264
+        },
+        {
+          "rank": 2,
+          "title": "关于继续实行我市公交专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742957__关于继续实行我市公交专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742957.html",
+          "score": 0.699105
+        },
+        {
+          "rank": 3,
+          "title": "关于继续实行我市公交专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742957__关于继续实行我市公交专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742957.html",
+          "score": 0.696521
+        },
+        {
+          "rank": 4,
+          "title": "在深圳经济特区内，驾驶机动车没有避让正在执行任务救护车、警车、消防车，会被处罚吗？",
+          "document_id": "2023-07-31__szjj__10748917__在深圳经济特区内，驾驶机动车没有避让正在执行任务救护车、警车、消防车，会被处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10748917.html",
+          "score": 0.664328
+        },
+        {
+          "rank": 5,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.655989
+        }
+      ]
+    },
+    {
+      "case_id": "life-0054",
+      "question": "公交专用车道管理措施现在还有效吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-04-17__szga__12742957__关于继续实行我市公交专用车道管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742957.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续实行我市公交专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742957__关于继续实行我市公交专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742957.html",
+          "score": 0.979149
+        },
+        {
+          "rank": 2,
+          "title": "关于继续实行我市公交专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742957__关于继续实行我市公交专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742957.html",
+          "score": 0.815469
+        },
+        {
+          "rank": 3,
+          "title": "关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742956__关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742956.html",
+          "score": 0.815259
+        },
+        {
+          "rank": 4,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.77563
+        },
+        {
+          "rank": 5,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.719102
+        }
+      ]
+    },
+    {
+      "case_id": "life-0055",
+      "question": "深圳多乘员车道怎么走？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-04-17__szga__12742956__关于继续执行原有多乘员车辆专用车道管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742956.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742956__关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742956.html",
+          "score": 0.897922
+        },
+        {
+          "rank": 2,
+          "title": "关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742956__关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742956.html",
+          "score": 0.862482
+        },
+        {
+          "rank": 3,
+          "title": "关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742956__关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742956.html",
+          "score": 0.813678
+        },
+        {
+          "rank": 4,
+          "title": "关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742956__关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742956.html",
+          "score": 0.79546
+        },
+        {
+          "rank": 5,
+          "title": "我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "document_id": "2024-06-30__szjj__11394968__我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11394968.html",
+          "score": 0.654051
+        }
+      ]
+    },
+    {
+      "case_id": "life-0056",
+      "question": "车上几个人才能走多乘员车道？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-04-17__szga__12742956__关于继续执行原有多乘员车辆专用车道管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742956.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742956__关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742956.html",
+          "score": 0.880846
+        },
+        {
+          "rank": 2,
+          "title": "关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742956__关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742956.html",
+          "score": 0.850117
+        },
+        {
+          "rank": 3,
+          "title": "关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742956__关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742956.html",
+          "score": 0.794045
+        },
+        {
+          "rank": 4,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.675309
+        },
+        {
+          "rank": 5,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.622798
+        }
+      ]
+    },
+    {
+      "case_id": "life-0057",
+      "question": "多乘员专用车道一个人开车能走吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-04-17__szga__12742956__关于继续执行原有多乘员车辆专用车道管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742956.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742956__关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742956.html",
+          "score": 0.810309
+        },
+        {
+          "rank": 2,
+          "title": "关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742956__关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742956.html",
+          "score": 0.767216
+        },
+        {
+          "rank": 3,
+          "title": "关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742956__关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742956.html",
+          "score": 0.734591
+        },
+        {
+          "rank": 4,
+          "title": "关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742956__关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742956.html",
+          "score": 0.729006
+        },
+        {
+          "rank": 5,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.677649
+        }
+      ]
+    },
+    {
+      "case_id": "life-0058",
+      "question": "多乘员车道现在还在执行吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-04-17__szga__12742956__关于继续执行原有多乘员车辆专用车道管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742956.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742956__关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742956.html",
+          "score": 0.897785
+        },
+        {
+          "rank": 2,
+          "title": "关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742956__关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742956.html",
+          "score": 0.854586
+        },
+        {
+          "rank": 3,
+          "title": "关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742956__关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742956.html",
+          "score": 0.813683
+        },
+        {
+          "rank": 4,
+          "title": "关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742956__关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742956.html",
+          "score": 0.772826
+        },
+        {
+          "rank": 5,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.594421
+        }
+      ]
+    },
+    {
+      "case_id": "life-0059",
+      "question": "深圳潮汐车道怎么判断能不能走？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-05-06__szga__12158588__关于继续在市区部分道路设置潮汐车道的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12158/post_12158588.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续在市区部分道路设置潮汐车道的通告",
+          "document_id": "2025-05-06__szga__12158588__关于继续在市区部分道路设置潮汐车道的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12158/post_12158588.html",
+          "score": 0.84337
+        },
+        {
+          "rank": 2,
+          "title": "关于继续在市区部分道路设置潮汐车道的通告",
+          "document_id": "2025-05-06__szga__12158588__关于继续在市区部分道路设置潮汐车道的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12158/post_12158588.html",
+          "score": 0.829805
+        },
+        {
+          "rank": 3,
+          "title": "关于继续在市区部分道路设置潮汐车道的通告",
+          "document_id": "2025-05-06__szga__12158588__关于继续在市区部分道路设置潮汐车道的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12158/post_12158588.html",
+          "score": 0.825794
+        },
+        {
+          "rank": 4,
+          "title": "关于在南山区留仙大道设置潮汐车道的通告",
+          "document_id": "2026-03-20__szga__12694629__关于在南山区留仙大道设置潮汐车道的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12694/post_12694629.html",
+          "score": 0.817609
+        },
+        {
+          "rank": 5,
+          "title": "关于继续在市区部分道路设置潮汐车道的通告",
+          "document_id": "2025-05-06__szga__12158588__关于继续在市区部分道路设置潮汐车道的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12158/post_12158588.html",
+          "score": 0.816435
+        }
+      ]
+    },
+    {
+      "case_id": "life-0060",
+      "question": "留仙大道潮汐车道什么时候启用？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-05-06__szga__12158588__关于继续在市区部分道路设置潮汐车道的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12158/post_12158588.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于在南山区留仙大道设置潮汐车道的通告",
+          "document_id": "2026-03-20__szga__12694629__关于在南山区留仙大道设置潮汐车道的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12694/post_12694629.html",
+          "score": 0.965922
+        },
+        {
+          "rank": 2,
+          "title": "关于继续在市区部分道路设置潮汐车道的通告",
+          "document_id": "2025-05-06__szga__12158588__关于继续在市区部分道路设置潮汐车道的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12158/post_12158588.html",
+          "score": 0.609744
+        },
+        {
+          "rank": 3,
+          "title": "端午节私家车去往大鹏游玩需要提前预约吗？",
+          "document_id": "2025-05-30__szjj__12204303__端午节私家车去往大鹏游玩需要提前预约吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12204303.html",
+          "score": 0.607441
+        },
+        {
+          "rank": 4,
+          "title": "关于继续在市区部分道路设置潮汐车道的通告",
+          "document_id": "2025-05-06__szga__12158588__关于继续在市区部分道路设置潮汐车道的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12158/post_12158588.html",
+          "score": 0.58733
+        },
+        {
+          "rank": 5,
+          "title": "关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742956__关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742956.html",
+          "score": 0.579506
+        }
+      ]
+    },
+    {
+      "case_id": "life-0061",
+      "question": "我走错潮汐车道方向会不会违法？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-05-06__szga__12158588__关于继续在市区部分道路设置潮汐车道的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12158/post_12158588.html",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "document_id": "2024-06-30__szjj__11394968__我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11394968.html",
+          "score": 0.850381
+        },
+        {
+          "rank": 2,
+          "title": "关于继续在市区部分道路设置潮汐车道的通告",
+          "document_id": "2025-05-06__szga__12158588__关于继续在市区部分道路设置潮汐车道的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12158/post_12158588.html",
+          "score": 0.796281
+        },
+        {
+          "rank": 3,
+          "title": "关于继续在市区部分道路设置潮汐车道的通告",
+          "document_id": "2025-05-06__szga__12158588__关于继续在市区部分道路设置潮汐车道的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12158/post_12158588.html",
+          "score": 0.787879
+        },
+        {
+          "rank": 4,
+          "title": "关于继续在市区部分道路设置潮汐车道的通告",
+          "document_id": "2025-05-06__szga__12158588__关于继续在市区部分道路设置潮汐车道的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12158/post_12158588.html",
+          "score": 0.779533
+        },
+        {
+          "rank": 5,
+          "title": "关于继续在市区部分道路设置潮汐车道的通告",
+          "document_id": "2025-05-06__szga__12158588__关于继续在市区部分道路设置潮汐车道的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12158/post_12158588.html",
+          "score": 0.773373
+        }
+      ]
+    },
+    {
+      "case_id": "life-0062",
+      "question": "深圳哪些道路设置了潮汐车道？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-05-06__szga__12158588__关于继续在市区部分道路设置潮汐车道的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12158/post_12158588.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续在市区部分道路设置潮汐车道的通告",
+          "document_id": "2025-05-06__szga__12158588__关于继续在市区部分道路设置潮汐车道的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12158/post_12158588.html",
+          "score": 0.959427
+        },
+        {
+          "rank": 2,
+          "title": "关于继续在市区部分道路设置潮汐车道的通告",
+          "document_id": "2025-05-06__szga__12158588__关于继续在市区部分道路设置潮汐车道的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12158/post_12158588.html",
+          "score": 0.941705
+        },
+        {
+          "rank": 3,
+          "title": "关于继续在市区部分道路设置潮汐车道的通告",
+          "document_id": "2025-05-06__szga__12158588__关于继续在市区部分道路设置潮汐车道的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12158/post_12158588.html",
+          "score": 0.927172
+        },
+        {
+          "rank": 4,
+          "title": "关于继续在市区部分道路设置潮汐车道的通告",
+          "document_id": "2025-05-06__szga__12158588__关于继续在市区部分道路设置潮汐车道的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12158/post_12158588.html",
+          "score": 0.919923
+        },
+        {
+          "rank": 5,
+          "title": "关于继续在市区部分道路设置潮汐车道的通告",
+          "document_id": "2025-05-06__szga__12158588__关于继续在市区部分道路设置潮汐车道的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12158/post_12158588.html",
+          "score": 0.913658
+        }
+      ]
+    },
+    {
+      "case_id": "life-0063",
+      "question": "深圳哪些道路是单行道？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-28__szga__12660484__关于继续对市区部分道路实行单向通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12660484.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "document_id": "2026-02-28__szga__12660484__关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12660484.html",
+          "score": 0.91691
+        },
+        {
+          "rank": 2,
+          "title": "关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "document_id": "2026-02-28__szga__12660484__关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12660484.html",
+          "score": 0.901551
+        },
+        {
+          "rank": 3,
+          "title": "关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "document_id": "2026-02-28__szga__12660484__关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12660484.html",
+          "score": 0.884378
+        },
+        {
+          "rank": 4,
+          "title": "关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "document_id": "2026-02-28__szga__12660484__关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12660484.html",
+          "score": 0.877404
+        },
+        {
+          "rank": 5,
+          "title": "关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "document_id": "2026-02-28__szga__12660484__关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12660484.html",
+          "score": 0.871749
+        }
+      ]
+    },
+    {
+      "case_id": "life-0064",
+      "question": "龙岗区部分道路是不是单向通行？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-28__szga__12660484__关于继续对市区部分道路实行单向通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12660484.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于对龙岗区部分道路实行单向通行交通管理措施的通告",
+          "document_id": "2026-03-20__szga__12694628__关于对龙岗区部分道路实行单向通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12694/post_12694628.html",
+          "score": 0.983217
+        },
+        {
+          "rank": 2,
+          "title": "关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "document_id": "2026-02-28__szga__12660484__关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12660484.html",
+          "score": 0.957655
+        },
+        {
+          "rank": 3,
+          "title": "关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "document_id": "2026-02-28__szga__12660484__关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12660484.html",
+          "score": 0.869869
+        },
+        {
+          "rank": 4,
+          "title": "关于继续对教练车实施交通管理措施的通告",
+          "document_id": "2026-01-26__szga__12618482__关于继续对教练车实施交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12618/post_12618482.html",
+          "score": 0.810258
+        },
+        {
+          "rank": 5,
+          "title": "关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "document_id": "2026-02-28__szga__12660484__关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12660484.html",
+          "score": 0.807419
+        }
+      ]
+    },
+    {
+      "case_id": "life-0065",
+      "question": "开车误入单向通行道路怎么办？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-28__szga__12660484__关于继续对市区部分道路实行单向通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12660484.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通事故中的“道路”怎么理解？",
+          "document_id": "2022-03-11__szjj__9613721__道路交通事故中的道路怎么理解？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9613721.html",
+          "score": 0.594477
+        },
+        {
+          "rank": 2,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.585148
+        },
+        {
+          "rank": 3,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.5773
+        },
+        {
+          "rank": 4,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.574197
+        },
+        {
+          "rank": 5,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.570915
+        }
+      ]
+    },
+    {
+      "case_id": "life-0066",
+      "question": "单向通行通告现在还有效吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-28__szga__12660484__关于继续对市区部分道路实行单向通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12660484.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于对龙岗区部分道路实行单向通行交通管理措施的通告",
+          "document_id": "2026-03-20__szga__12694628__关于对龙岗区部分道路实行单向通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12694/post_12694628.html",
+          "score": 0.890503
+        },
+        {
+          "rank": 2,
+          "title": "关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "document_id": "2026-02-28__szga__12660484__关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12660484.html",
+          "score": 0.825555
+        },
+        {
+          "rank": 3,
+          "title": "关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "document_id": "2026-02-28__szga__12660484__关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12660484.html",
+          "score": 0.82523
+        },
+        {
+          "rank": 4,
+          "title": "关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "document_id": "2026-02-28__szga__12660484__关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12660484.html",
+          "score": 0.657713
+        },
+        {
+          "rank": 5,
+          "title": "关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "document_id": "2026-02-28__szga__12660484__关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12660484.html",
+          "score": 0.638351
+        }
+      ]
+    },
+    {
+      "case_id": "life-0067",
+      "question": "今天外地车来深圳限行吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.852538
+        },
+        {
+          "rank": 2,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.797404
+        },
+        {
+          "rank": 3,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.764456
+        },
+        {
+          "rank": 4,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.744091
+        },
+        {
+          "rank": 5,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.728239
+        }
+      ]
+    },
+    {
+      "case_id": "life-0068",
+      "question": "外地牌小汽车早高峰能进深圳吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.846535
+        },
+        {
+          "rank": 2,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.811482
+        },
+        {
+          "rank": 3,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.807664
+        },
+        {
+          "rank": 4,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.805523
+        },
+        {
+          "rank": 5,
+          "title": "外地小汽车如何申请免限行的行驶备案？",
+          "document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+          "score": 0.79945
+        }
+      ]
+    },
+    {
+      "case_id": "life-0069",
+      "question": "非深牌车晚上来深圳会限行吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.904998
+        },
+        {
+          "rank": 2,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.78441
+        },
+        {
+          "rank": 3,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.748117
+        },
+        {
+          "rank": 4,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.731972
+        },
+        {
+          "rank": 5,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.697761
+        }
+      ]
+    },
+    {
+      "case_id": "life-0070",
+      "question": "节假日外地车在深圳限行吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.838339
+        },
+        {
+          "rank": 2,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.757289
+        },
+        {
+          "rank": 3,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.723733
+        },
+        {
+          "rank": 4,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.718591
+        },
+        {
+          "rank": 5,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.711956
+        }
+      ]
+    },
+    {
+      "case_id": "life-0071",
+      "question": "外地车周末去深圳需要避开早晚高峰吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.83026
+        },
+        {
+          "rank": 2,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.800897
+        },
+        {
+          "rank": 3,
+          "title": "外地小汽车如何申请免限行的行驶备案？",
+          "document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+          "score": 0.759788
+        },
+        {
+          "rank": 4,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.744988
+        },
+        {
+          "rank": 5,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.741888
+        }
+      ]
+    },
+    {
+      "case_id": "life-0072",
+      "question": "非深圳号牌载客汽车限行到什么时候？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.942641
+        },
+        {
+          "rank": 2,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.849225
+        },
+        {
+          "rank": 3,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.837973
+        },
+        {
+          "rank": 4,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.812722
+        },
+        {
+          "rank": 5,
+          "title": "节假日可以申办非深圳号牌车辆临时通行许可证吗？",
+          "document_id": "2025-10-09__szjj__12424512__节假日可以申办非深圳号牌车辆临时通行许可证吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12424512.html",
+          "score": 0.760743
+        }
+      ]
+    },
+    {
+      "case_id": "life-0073",
+      "question": "我外地牌车今天要进深圳市区怎么办？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+      "hit_rank": 4,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.25,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.893193
+        },
+        {
+          "rank": 2,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.871252
+        },
+        {
+          "rank": 3,
+          "title": "外地小汽车如何申请免限行的行驶备案？",
+          "document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+          "score": 0.802657
+        },
+        {
+          "rank": 4,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.779592
+        },
+        {
+          "rank": 5,
+          "title": "外地车办理临时通行许可的流程？",
+          "document_id": "2025-08-05__szjj__12312526__外地车办理临时通行许可的流程？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12312526.html",
+          "score": 0.779527
+        }
+      ]
+    },
+    {
+      "case_id": "life-0074",
+      "question": "外地车工作日早上七点半能不能进深圳？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.821869
+        },
+        {
+          "rank": 2,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.814026
+        },
+        {
+          "rank": 3,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.804583
+        },
+        {
+          "rank": 4,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.776454
+        },
+        {
+          "rank": 5,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.765302
+        }
+      ]
+    },
+    {
+      "case_id": "life-0075",
+      "question": "外地小汽车怎么申请免限行？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.757955
+        },
+        {
+          "rank": 2,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.730831
+        },
+        {
+          "rank": 3,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.701394
+        },
+        {
+          "rank": 4,
+          "title": "办理机动车在禁止通行道路上临时通行许可的申请条件？",
+          "document_id": "2025-06-30__szjj__12253711__办理机动车在禁止通行道路上临时通行许可的申请条件？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12253711.html",
+          "score": 0.69966
+        },
+        {
+          "rank": 5,
+          "title": "外地小汽车如何申请免限行的行驶备案？",
+          "document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+          "score": 0.695184
+        }
+      ]
+    }
+  ]
+}

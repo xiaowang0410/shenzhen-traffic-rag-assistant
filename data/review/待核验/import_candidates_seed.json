@@ -1,0 +1,179 @@
+{
+  "batch_name": "synced_from_official_source_indexes",
+  "generated_at": "2026-04-29T10:18:44.606394",
+  "candidate_count": 8,
+  "filters": {
+    "scanned_count": 174,
+    "candidate_count": 8,
+    "recent_days": 3,
+    "window_start": "2026-04-27",
+    "window_end": "2026-04-29",
+    "exclude_existing_kb": true,
+    "skipped_missing_required": 0,
+    "skipped_duplicate_in_batch": 0,
+    "skipped_existing_kb": 73,
+    "skipped_missing_publish_date": 0,
+    "skipped_out_of_recent_window": 93
+  },
+  "documents": [
+    {
+      "title": "电子边境管理区通行证签发服务指南",
+      "source_code": "szga",
+      "source_org": "深圳市公安局",
+      "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12754978.html",
+      "publish_date": "2026-04-27",
+      "effective_date": null,
+      "expire_date": null,
+      "status": "现行",
+      "category": "通行规则细则",
+      "subcategory": "通行证与预约通行",
+      "tags": [
+        "通行规则",
+        "限行",
+        "官方FAQ"
+      ],
+      "summary": null,
+      "source_index_id": "szga_policy_interpretations",
+      "candidate_id": "szga_58f0230bfa6f"
+    },
+    {
+      "title": "“两高”相关部门负责人就《办理掩饰、隐瞒犯罪所得、犯罪所得收益刑事案件适用法律若干问题的解释》答记者问",
+      "source_code": "szga",
+      "source_org": "深圳市公安局",
+      "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12742032.html",
+      "publish_date": "2026-04-27",
+      "effective_date": null,
+      "expire_date": null,
+      "status": "现行",
+      "category": "时效性更新库",
+      "subcategory": "现行更新",
+      "tags": [
+        "法规",
+        "交通管理",
+        "正式文件"
+      ],
+      "summary": null,
+      "source_index_id": "szga_policy_interpretations",
+      "candidate_id": "szga_4c8ec9b7a170"
+    },
+    {
+      "title": "关于2026年广东省城市足球超级联赛比赛期间对光明区部分道路采取临时交通管理措施的通告",
+      "source_code": "szga",
+      "source_org": "深圳市公安局",
+      "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12757725.html",
+      "publish_date": "2026-04-28",
+      "effective_date": null,
+      "expire_date": null,
+      "status": "现行",
+      "category": "时效性更新库",
+      "subcategory": "现行更新",
+      "tags": [
+        "法规",
+        "交通管理",
+        "正式文件"
+      ],
+      "summary": null,
+      "source_index_id": "szga_public_notices",
+      "candidate_id": "szga_4e8addd5c7f7"
+    },
+    {
+      "title": "关于赤湾二路西延段（月亮湾大道-赤湾五路段）工程施工调整道路交通组织的通告",
+      "source_code": "szga",
+      "source_org": "深圳市公安局",
+      "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12756299.html",
+      "publish_date": "2026-04-28",
+      "effective_date": null,
+      "expire_date": null,
+      "status": "现行",
+      "category": "时效性更新库",
+      "subcategory": "现行更新",
+      "tags": [
+        "法规",
+        "交通管理",
+        "正式文件"
+      ],
+      "summary": null,
+      "source_index_id": "szga_public_notices",
+      "candidate_id": "szga_0700c7cd0b76"
+    },
+    {
+      "title": "关于发布1名外国人居留事由发生变更超过十日未申报的公告",
+      "source_code": "szga",
+      "source_org": "深圳市公安局",
+      "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12755960.html",
+      "publish_date": "2026-04-28",
+      "effective_date": null,
+      "expire_date": null,
+      "status": "现行",
+      "category": "时效性更新库",
+      "subcategory": "现行更新",
+      "tags": [
+        "法规",
+        "交通管理",
+        "正式文件"
+      ],
+      "summary": null,
+      "source_index_id": "szga_public_notices",
+      "candidate_id": "szga_129fa51ec143"
+    },
+    {
+      "title": "关于空港新城综合管廊二期工程施工期间调整交通组织的通告",
+      "source_code": "szga",
+      "source_org": "深圳市公安局",
+      "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12755349.html",
+      "publish_date": "2026-04-28",
+      "effective_date": null,
+      "expire_date": null,
+      "status": "现行",
+      "category": "时效性更新库",
+      "subcategory": "现行更新",
+      "tags": [
+        "法规",
+        "交通管理",
+        "正式文件"
+      ],
+      "summary": null,
+      "source_index_id": "szga_public_notices",
+      "candidate_id": "szga_b7d5d09e853b"
+    },
+    {
+      "title": "关于在东部景区道路实施相关交通管理措施的通告",
+      "source_code": "szga",
+      "source_org": "深圳市公安局",
+      "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12754909.html",
+      "publish_date": "2026-04-27",
+      "effective_date": null,
+      "expire_date": null,
+      "status": "现行",
+      "category": "时效性更新库",
+      "subcategory": "现行更新",
+      "tags": [
+        "法规",
+        "交通管理",
+        "正式文件"
+      ],
+      "summary": null,
+      "source_index_id": "szga_public_notices",
+      "candidate_id": "szga_cb3676107b9e"
+    },
+    {
+      "title": "深圳市公安局交通管理支队车辆管理所关于对达到强制报废标准机动车登记证书、号牌、行驶证予以作废的公告",
+      "source_code": "szga",
+      "source_org": "深圳市公安局",
+      "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12750870.html",
+      "publish_date": "2026-04-27",
+      "effective_date": null,
+      "expire_date": null,
+      "status": "现行",
+      "category": "车辆与驾驶人管理",
+      "subcategory": "机动车登记年检报废",
+      "tags": [
+        "车驾管",
+        "官方FAQ"
+      ],
+      "summary": null,
+      "source_index_id": "szga_public_notices",
+      "candidate_id": "szga_5747d0a5a106"
+    }
+  ]
+}

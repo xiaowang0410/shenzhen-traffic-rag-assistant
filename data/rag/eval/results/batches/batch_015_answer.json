@@ -1,0 +1,1269 @@
+{
+  "summary": {
+    "total_cases": 25,
+    "answer_scored_cases": 25,
+    "out_of_scope_cases": 0,
+    "top_k": 5,
+    "use_vector": true,
+    "use_rerank": true,
+    "workers": 25,
+    "answer_pass_rate": 0.48,
+    "source_correct_rate": 0.72,
+    "avg_term_coverage": 0.5093,
+    "avg_source_group_coverage": 0.72,
+    "out_of_scope_accuracy": 0.0,
+    "elapsed_seconds": 34.156,
+    "avg_latency_seconds": 1.366
+  },
+  "results": [
+    {
+      "case_id": "life-0351",
+      "question": "请问在深圳，开车误入单向通行道路怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据《深圳经济特区道路交通安全违法行为处罚条例》第十四条第一款规定，进入导向车道后不按照规定方向行驶的，处三百元罚款 [1]。您所描述的“开车误入单向通行道路”属于不按规定方向行驶的交通违法行为。\n\n如果您已经驶入该单向道路，应立即在确保安全且不违反其他交通规则的前提下，尽快驶离该路段，避免持续逆行造成更大风险。深圳交警已启用多套交通技术监控设备，专门抓拍“进入导向车道后变更车道或者不按照规定方向行驶”等违法行为 [2][3]。因此，您的行为很可能已被记录并会面临处罚。\n\n需要特别注意的是，即使该路段未设置电子抓拍设备，现场执勤交通警察仍有权依据上述法规对您进行处罚。请务必遵守道路交通标志标线和现场交警指挥。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11394968.html",
+          "publish_date": "2024-06-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/特殊场景违法",
+          "score": 0.7881302427485605
+        },
+        {
+          "index": 2,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "publish_date": "2026-03-05",
+          "effective_date": "2026-03-05",
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/电子抓拍与取证",
+          "score": 0.7807742399477879
+        },
+        {
+          "index": 3,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "publish_date": "2026-04-22",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/电子抓拍与取证",
+          "score": 0.7471514771728293
+        }
+      ]
+    },
+    {
+      "case_id": "life-0352",
+      "question": "请问在深圳，单向通行通告现在还有效吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据您的问题，当前日期为2026年4月29日，关于深圳市的单向通行通告，目前有两份现行有效的官方通告：\n\n1.  由深圳市公安局交通管理局于2026年2月28日发布的《关于继续对市区部分道路实行单向通行交通管理措施的通告》，自2026年3月2日起施行，有效期至2027年3月1日。该通告对福田区、光明区、大鹏新区等多个区域的道路规定了单向通行措施 [1]。\n\n2.  由深圳市公安局交通管理局于2026年3月20日发布的《关于对龙岗区部分道路实行单向通行交通管理措施的通告》，自2026年3月23日起施行，有效期至2027年3月22日。该通告对龙岗区的部分道路规定了单向通行措施 [2]。\n\n因此，上述两份通告目前均在有效期内，相关道路的单向通行管理措施正在施行。请您在驾驶时注意按照道路交通标志和标线的指示行驶，并服从交通警察的指挥。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12660484.html",
+          "publish_date": "2026-02-28",
+          "effective_date": "2026-03-02",
+          "expire_date": "2027-03-01",
+          "status": "现行",
+          "category": "通行规则细则/车道规则",
+          "score": 0.9182467000712631
+        },
+        {
+          "index": 2,
+          "title": "关于对龙岗区部分道路实行单向通行交通管理措施的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12694/post_12694628.html",
+          "publish_date": "2026-03-20",
+          "effective_date": "2026-03-23",
+          "expire_date": "2027-03-22",
+          "status": "现行",
+          "category": "通行规则细则/车道规则",
+          "score": 0.8966692613661144
+        }
+      ]
+    },
+    {
+      "case_id": "life-0353",
+      "question": "请问在深圳，今天外地车来深圳限行吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据您提供的信息，今天（2026年4月29日，星期三）属于工作日。依据现行有效的官方通告，非深圳号牌载客汽车在工作日早晚高峰时段（7时至9时，17时30分至19时30分）限行 [2]。因此，今天外地车在深圳限行，具体限行时段为早高峰7:00-9:00和晚高峰17:30-19:30。\n\n需要说明的是，当前日期不在通告中特别列明的2026年2月9日至3月3日期间的工作日除外范围内 [2]。此外，如果需要在限行时段通行，可以提前通过“网上深圳交警”网站或“深圳交警”微信公众号等官方渠道申请每月一天的临时通行证 [3]。",
+      "sources": [
+        {
+          "index": 2,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "publish_date": "2025-09-16",
+          "effective_date": "2025-09-17",
+          "expire_date": "2026-09-16",
+          "status": "现行",
+          "category": "通行规则细则/机动车限行",
+          "score": 0.8128352000635217
+        },
+        {
+          "index": 3,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "publish_date": "2025-09-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.7388938928888871
+        }
+      ]
+    },
+    {
+      "case_id": "life-0354",
+      "question": "请问在深圳，外地牌小汽车早高峰能进深圳吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.25,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据您提供的信息，当前日期为2026年4月29日（星期三），属于工作日。针对您的问题，依据现行有效的官方通告，回答如下：\n\n外地牌小汽车在深圳工作日早高峰（7时至9时）是限行的，禁止在全市道路通行，但部分指定道路除外。\n\n具体规则如下：\n1. 限行时段为工作日7时至9时，17时30分至19时30分 [2]。\n2. 在限行时段内，禁止非本市核发机动车号牌载客汽车在全市道路通行 [2]。\n3. 部分道路例外，例如需要进出口岸、机场以及宝安区华发冰雪世界的车辆，可以在指定的高速路和市政道路上通行 [2]。\n4. 如果确有需要在限行时段通行，可以提前通过“深圳交警”微信公众号等官方渠道申请每月一次的临时通行证 [3][4]。\n\n请注意，当前日期不在通告中特别列出的2026年2月9日至3月3日除外期间内，因此限行措施正常执行 [2]。同时，您仍需遵守现场交通标志标线和交警的指挥。",
+      "sources": [
+        {
+          "index": 2,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "publish_date": "2025-09-16",
+          "effective_date": "2025-09-17",
+          "expire_date": "2026-09-16",
+          "status": "现行",
+          "category": "通行规则细则/机动车限行",
+          "score": 0.8115866955808052
+        },
+        {
+          "index": 3,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "publish_date": "2025-09-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.7860105713810219
+        },
+        {
+          "index": 4,
+          "title": "外地小汽车如何申请免限行的行驶备案？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+          "publish_date": "2025-09-02",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.7844448217168953
+        }
+      ]
+    },
+    {
+      "case_id": "life-0355",
+      "question": "请问在深圳，非深牌车晚上来深圳会限行吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行规定，非深圳号牌载客汽车仅在工作日的早晚高峰时段限行，其余时间均可正常通行 [1]。工作日早晚高峰的具体限行时间为7时至9时，以及17时30分至19时30分 [2]。\n\n今天是2026年4月29日，星期三，属于工作日。您提到的“晚上”如果是指17时30分至19时30分这一晚高峰时段，则非深牌车限行；如果是指19时30分之后，则不限行，可以正常通行 [1][2]。\n\n请注意，上述规则不包含国家法定节假日调休安排，如涉及节假日，需结合官方节假日安排确认。此外，即使在限行时段，因个人旅游、探亲等需要，仍可每月申请一次临时通行 [2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "publish_date": "2026-02-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.9086674764051891
+        },
+        {
+          "index": 2,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "publish_date": "2025-09-16",
+          "effective_date": "2025-09-17",
+          "expire_date": "2026-09-16",
+          "status": "现行",
+          "category": "通行规则细则/机动车限行",
+          "score": 0.8255398423626712
+        }
+      ]
+    },
+    {
+      "case_id": "life-0356",
+      "question": "请问在深圳，节假日外地车在深圳限行吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市公安局交通警察局发布的官方解答，非深圳号牌载客汽车在节假日不限行，仅在工作日的早晚高峰限行，其余时间均可正常通行 [1]。\n\n现行有效的《关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告》（发布日期2025年9月16日，生效日期2025年9月17日，失效日期2026年9月16日）也明确规定，限行时段为工作日7时至9时、17时30分至19时30分 [2]。该通告未将节假日纳入限行范围。\n\n因此，在节假日期间，外地车在深圳全市道路可正常通行，无需申请通行证。但请注意，当前日期2026年4月29日为星期三，属于工作日，若您计划在工作日早晚高峰时段通行，仍需遵守限行规定或提前申请通行证 [2][3][4]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "publish_date": "2026-02-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.8414776032071855
+        },
+        {
+          "index": 2,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "publish_date": "2025-09-16",
+          "effective_date": "2025-09-17",
+          "expire_date": "2026-09-16",
+          "status": "现行",
+          "category": "通行规则细则/机动车限行",
+          "score": 0.7872269781725407
+        },
+        {
+          "index": 3,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "publish_date": "2025-09-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.7095159839956673
+        },
+        {
+          "index": 4,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "publish_date": "2026-04-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.7064129758406184
+        }
+      ]
+    },
+    {
+      "case_id": "life-0357",
+      "question": "请问在深圳，外地车周末去深圳需要避开早晚高峰吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行规定，外地车在周末去深圳不需要避开早晚高峰。\n\n非深圳号牌载客汽车仅在工作日的早晚高峰时段（7时至9时，17时30分至19时30分）在全市大部分道路限行，周末及节假日不限行，可正常通行 [1][2]。\n\n今天是2026年4月29日星期三，属于工作日，若您今天出行则需遵守限行规定。如有特殊情况需要在工作日高峰通行，可提前通过“深圳交警”微信公众号等渠道申请每月一次的通行证 [3][4]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "publish_date": "2026-02-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.8331545678242779
+        },
+        {
+          "index": 2,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "publish_date": "2025-09-16",
+          "effective_date": "2025-09-17",
+          "expire_date": "2026-09-16",
+          "status": "现行",
+          "category": "通行规则细则/机动车限行",
+          "score": 0.7983684357759142
+        },
+        {
+          "index": 3,
+          "title": "外地小汽车如何申请免限行的行驶备案？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+          "publish_date": "2025-09-02",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.7809212520073211
+        },
+        {
+          "index": 4,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "publish_date": "2025-09-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.7507744405993074
+        }
+      ]
+    },
+    {
+      "case_id": "life-0358",
+      "question": "请问在深圳，非深圳号牌载客汽车限行到什么时候？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市公安局交通管理局发布的《关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告》，该限行措施的有效期至2026年9月16日 [2]。该通告自2025年9月17日起施行，失效日期为2026年9月16日 [2]。\n\n在限行有效期内，非深圳号牌载客汽车仅在工作日早晚高峰时段（7时至9时，17时30分至19时30分）限行，其余时间（包括周末及节假日）均可正常通行 [1][2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "publish_date": "2026-02-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.9384498122982852
+        },
+        {
+          "index": 2,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "publish_date": "2025-09-16",
+          "effective_date": "2025-09-17",
+          "expire_date": "2026-09-16",
+          "status": "现行",
+          "category": "通行规则细则/机动车限行",
+          "score": 0.8582812679574766
+        }
+      ]
+    },
+    {
+      "case_id": "life-0359",
+      "question": "请问在深圳，我外地牌车今天要进深圳市区怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.25,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据您提供的信息，今天是2026年4月29日星期三，属于工作日。外地号牌载客汽车在工作日进入深圳限行区域，需要提前申报通行证。\n\n您可以通过以下方式申请每月一次的通行证：\n\n1.  网上申请：登录“网上深圳交警”网站（https://szjj.sz.gov.cn/），在首页进入“非深号牌载客汽车进入深圳自助申报”入口，填报车辆信息并选择出行日期进行申报 [1][2]。\n2.  微信申请：关注“深圳交警”或“深圳交警权威发布”微信公众号，通过“星级用户”进入“机动车业务”下的“申请通行证（外地车）”入口，提前申报 [1][2][4]。\n\n需要特别注意，办理该业务的网上申请时间有限制，为工作日的09:00-12:00和14:00-17:45 [5]。当前时间为13:38，您可以在下午的办理时段（14:00开始）提交申请。\n\n申报成功后，您可以在选定的出行日期在限行时段和路段内行驶。请务必遵守具体的限行区域、交通标志标线以及现场交警的指挥。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "publish_date": "2025-09-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.8965924059205665
+        },
+        {
+          "index": 2,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "publish_date": "2026-04-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.8886456041609101
+        },
+        {
+          "index": 4,
+          "title": "外地小汽车如何申请免限行的行驶备案？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+          "publish_date": "2025-09-02",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.7796715595746428
+        },
+        {
+          "index": 5,
+          "title": "节假日可以申办非深圳号牌车辆临时通行许可证吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12424512.html",
+          "publish_date": "2025-10-09",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.7534950531973592
+        }
+      ]
+    },
+    {
+      "case_id": "life-0360",
+      "question": "请问在深圳，外地车工作日早上七点半能不能进深圳？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行规定，外地车在工作日早上七点半不能进入深圳全市道路行驶。\n\n依据《关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告》，工作日7时至9时禁止非本市核发机动车号牌载客汽车在全市道路通行，除非属于豁免路段或已办理通行证 [1]。早上七点半正处于该限行时段内。\n\n该通告自2025年9月17日生效，至2026年9月16日失效，当前日期2026年4月29日在其有效期内 [1]。同时，官方办事问答也明确，非深圳号牌载客汽车仅在工作日的早晚高峰限行 [2]。\n\n因此，若无通行证且不走豁免道路，此时段禁止驶入。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "publish_date": "2025-09-16",
+          "effective_date": "2025-09-17",
+          "expire_date": "2026-09-16",
+          "status": "现行",
+          "category": "通行规则细则/机动车限行",
+          "score": 0.8071796684145595
+        },
+        {
+          "index": 2,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "publish_date": "2026-02-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.799998218369899
+        }
+      ]
+    },
+    {
+      "case_id": "life-0361",
+      "question": "请问在深圳，外地小汽车怎么申请免限行？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.4,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据深圳市公安局交通管理局发布的现行通告，外地小汽车（非本市核发机动车号牌载客汽车）如需在限行时段和限行区域内通行，可以申请免限行。具体申请方式如下：\n\n1. 申请渠道：可通过电脑登录“网上深圳交警”网站（https://szjj.sz.gov.cn/），在首页进入“非深号牌载客汽车进入深圳自助申报”入口；或者关注“深圳交警”或“深圳交警权威发布”微信公众号，通过“星级用户”中的“机动车业务”或直接进入“申请通行证（外地车/非深号牌小型客车）”入口办理。[1][2][3]\n\n2. 申请规则：每月可以申请一次在全市范围的临时通行（一天）。此外，每月还可各申请两次（两天）在盐田区、光明区、大鹏新区的临时通行。[4]\n\n3. 注意事项：本通行政策依据的是《关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告》，该通告自2025年9月17日起施行，至2026年9月16日失效。[4] 申请时需提前申报，填报车辆信息并选择出行日期。[1][2]\n\n需要说明的是，当前日期为2026年4月29日（星期三），属于工作日，上述限行及申请规则适用。但如遇国家法定节假日或调休安排，需结合官方节假日安排确认是否限行。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "publish_date": "2025-09-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.8683331611272993
+        },
+        {
+          "index": 2,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "publish_date": "2026-04-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.8623619722972786
+        },
+        {
+          "index": 3,
+          "title": "外地小汽车如何申请免限行的行驶备案？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+          "publish_date": "2025-09-02",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.8261573138274891
+        },
+        {
+          "index": 4,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "publish_date": "2025-09-16",
+          "effective_date": "2025-09-17",
+          "expire_date": "2026-09-16",
+          "status": "现行",
+          "category": "通行规则细则/机动车限行",
+          "score": 0.8105341275752974
+        }
+      ]
+    },
+    {
+      "case_id": "life-0362",
+      "question": "请问在深圳，非深牌一个月一天通行证怎么申请？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据官方依据，非深号牌载客汽车每月可申请一次在全市范围临时通行的“一天通行证”。申请渠道和流程如下：\n\n1. 申请渠道：\n   - 微信公众号：关注“深圳交警”或“深圳交警权威发布”微信公众号，进入“星级用户”板块，选择“机动车业务”下的“申请通行证（外地车）”，填报车辆信息并选择出行日期，提前申报即可 [2][3]。\n   - 网站：使用电脑登录“网上深圳交警”网站（https://szjj.sz.gov.cn/），在首页进入“非深号牌载客汽车进入深圳自助申报”入口，按提示填报信息 [2][3]。\n\n2. 申请条件与限制：\n   - 该通行证每月仅可申请一次，允许在限行时段、限行道路临时通行一天 [1][4]。\n   - 此外，每月还可各申请两次（两天）在盐田区、光明区、大鹏新区的临时通行 [4]。\n   - 申请需提前进行，具体提前时限未在依据中明确，建议尽早申报 [1][2]。\n\n3. 注意事项：\n   - 该通行证适用于因个人旅游、探亲、商务出行等特殊情况需要在高峰期用车的情形 [1][4]。\n   - 即使持有通行证，仍需遵守具体的限行区域、交通标志标线及现场交警指挥 [4]。\n   - 非深号牌载客汽车前两次在限行区域内违反限行规定的，不予处罚，自第三次违反起进行罚款处罚 [4]。\n\n当前日期为2026年4月29日，上述通行证申请规则依据的限行通告（[4]）有效期至2026年9月16日，目前仍在施行中。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "外地小汽车如何申请免限行的行驶备案？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+          "publish_date": "2025-09-02",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.908618302355163
+        },
+        {
+          "index": 2,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "publish_date": "2025-09-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.8992904264630888
+        },
+        {
+          "index": 3,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "publish_date": "2026-04-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.8964791839293005
+        },
+        {
+          "index": 4,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "publish_date": "2025-09-16",
+          "effective_date": "2025-09-17",
+          "expire_date": "2026-09-16",
+          "status": "现行",
+          "category": "通行规则细则/机动车限行",
+          "score": 0.8868435135408455
+        }
+      ]
+    },
+    {
+      "case_id": "life-0363",
+      "question": "请问在深圳，外地车临时来深圳办事怎么申请通行？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.4,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据您的问题，外地车临时来深圳办事，可以通过申请非深号牌车辆临时通行许可（即每月一次的通行证）来实现。具体申请方式如下：\n\n1. 申请渠道：您可以通过电脑登录“网上深圳交警”网站（https://szjj.sz.gov.cn/），在首页进入“非深号牌载客汽车进入深圳自助申报”入口；或者关注“深圳交警”或“深圳交警权威发布”微信公众号，通过“星级用户”中的“机动车业务”板块，选择“申请通行证（外地车）”进行申报。[1][2]\n\n2. 申请流程：申请人登录上述平台后，需填报车辆信息并选择出行日期，提前申报即可。[1][2] 系统会对材料进行审核，审批同意后将核发临时通行证。[3]\n\n3. 通行权限：根据现行通告，非本市核发机动车号牌载客汽车因个人旅游、探亲、商务出行等需要，可每月申请一次（一天）在全市范围临时通行。[4] 该通告有效期自2025年9月17日至2026年9月16日。[4]\n\n请注意，即使获得通行许可，车辆行驶仍需遵守具体的限行区域、交通标志标线以及现场交警的指挥。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "publish_date": "2025-09-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.9154083569463749
+        },
+        {
+          "index": 2,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "publish_date": "2026-04-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.9149141805600751
+        },
+        {
+          "index": 3,
+          "title": "外地车办理临时通行许可的流程？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12312526.html",
+          "publish_date": "2025-08-05",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.9121186554284837
+        },
+        {
+          "index": 4,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "publish_date": "2025-09-16",
+          "effective_date": "2025-09-17",
+          "expire_date": "2026-09-16",
+          "status": "现行",
+          "category": "通行规则细则/机动车限行",
+          "score": 0.8747701038684539
+        }
+      ]
+    },
+    {
+      "case_id": "life-0364",
+      "question": "请问在深圳，申请免限行要不要提前办？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.2,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据深圳市公安局交通警察局发布的官方指引，申请非深圳号牌载客汽车的免限行通行证需要提前办理。\n\n具体操作方式为：通过“深圳交警”或“深圳交警权威发布”微信公众号，进入“星级用户”板块，在“机动车业务”或相关入口中找到“申请通行证（外地车）”，填报车辆信息并选择出行日期，提前申报即可 [1][2][3]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "publish_date": "2025-09-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.8307077470282433
+        },
+        {
+          "index": 2,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "publish_date": "2026-04-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.8224218709492015
+        },
+        {
+          "index": 3,
+          "title": "外地小汽车如何申请免限行的行驶备案？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+          "publish_date": "2025-09-02",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.8131496189141503
+        }
+      ]
+    },
+    {
+      "case_id": "life-0365",
+      "question": "请问在深圳，非深圳号牌临时通行许可要收费吗？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.2,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据深圳市公安局交通警察局的官方说明，非深圳号牌车辆办理临时通行许可为免费办理，不收取任何费用 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "非深圳号牌车辆办理临时通行许可需要缴费吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12472916.html",
+          "publish_date": "2025-11-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.9537095525354269
+        }
+      ]
+    },
+    {
+      "case_id": "life-0366",
+      "question": "请问在深圳，外地车来深圳参加会展会被限行吗？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.0,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据您的问题，结合当前日期（2026年4月29日，星期三，工作日），外地车来深圳参加会展在工作日早晚高峰时段（7时至9时，17时30分至19时30分）是受限的，但可以通过办理临时通行证获得许可。\n\n具体依据如下：\n\n1. 根据现行有效的限行通告，工作日早晚高峰时段禁止非深圳号牌载客汽车在全市道路通行（部分指定道路除外）[2]。您来深圳的日期为工作日，因此若在早晚高峰时段通行，会受到此限行措施限制。\n\n2. 该通告同时明确规定，因展会等活动需要在限行时间、限行道路通行的，应当提前到市交警部门办理机动车辆临时通行证，经批准方可按规定通行 [2]。\n\n3. 针对会展场景，官方办事问答进一步说明，会展参展方可联系会展主办单位为您集中申请办理展会期间的非深号牌载客汽车临时通行证 [3]。\n\n因此，您不能直接以参加会展为由在早晚高峰自由通行，必须通过会展主办方提前申请并取得临时通行证后，方可按规定通行。在非早晚高峰时段，外地车可正常通行 [1]。\n\n请注意，以上结论基于当前日期为工作日的前提，且不涉及国家法定节假日或调休安排。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "publish_date": "2026-02-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.8522187623123927
+        },
+        {
+          "index": 2,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "publish_date": "2025-09-16",
+          "effective_date": "2025-09-17",
+          "expire_date": "2026-09-16",
+          "status": "现行",
+          "category": "通行规则细则/机动车限行",
+          "score": 0.8014002311340473
+        },
+        {
+          "index": 3,
+          "title": "外地车来深圳参加会展是否会被限行？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12686202.html",
+          "publish_date": "2026-03-16",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.7465141021699114
+        }
+      ]
+    },
+    {
+      "case_id": "life-0367",
+      "question": "请问在深圳，节假日可以申办非深圳号牌临时通行许可证吗？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.2,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据深圳市公安局交通警察局的规定，办理非深圳号牌车辆临时通行许可业务的时间为工作日的09:00-12:00和14:00-17:45 [4]。节假日不属于工作日，因此无法在节假日申办该通行证。\n\n此外，非深号牌载客汽车每月可申请一次在全市范围临时通行，但申请仍需在工作日规定时间内通过网上深圳交警网站或深圳交警微信公众号等渠道提前申报 [1][2][5]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "publish_date": "2026-04-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.8421618981575718
+        },
+        {
+          "index": 2,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "publish_date": "2025-09-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.835397910471569
+        },
+        {
+          "index": 4,
+          "title": "节假日可以申办非深圳号牌车辆临时通行许可证吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12424512.html",
+          "publish_date": "2025-10-09",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.8155055799556262
+        },
+        {
+          "index": 5,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "publish_date": "2025-09-16",
+          "effective_date": "2025-09-17",
+          "expire_date": "2026-09-16",
+          "status": "现行",
+          "category": "通行规则细则/机动车限行",
+          "score": 0.8032015114351474
+        }
+      ]
+    },
+    {
+      "case_id": "life-0368",
+      "question": "请问在深圳，我明天外地车进深圳，今天还能申请免限行吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.2,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据您提供的信息，当前日期为2026年4月29日（星期三），您计划明天（2026年4月30日，星期四）驾驶外地车进入深圳。\n\n依据官方通告，外地车每月可申请一次在全市范围的临时通行（即免限行），且申请需要提前进行 [1][2][3][4]。您今天（4月29日）可以申请，但需注意申请时选择的出行日期应为明天（4月30日），只要申请成功，明天即可在限行时段内通行。\n\n具体申请方式为：通过“深圳交警”微信公众号的“星级用户”板块，或登录“网上深圳交警”网站，进入“申请通行证（外地车）”入口，填报车辆信息并选择出行日期为4月30日，提前申报即可 [2][3][4]。\n\n需要提醒您，明天（4月30日）是星期四，属于工作日，若未成功申请通行证，外地车在工作日早晚高峰时段（7时至9时，17时30分至19时30分）限行 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "publish_date": "2025-09-16",
+          "effective_date": "2025-09-17",
+          "expire_date": "2026-09-16",
+          "status": "现行",
+          "category": "通行规则细则/机动车限行",
+          "score": 0.815625448384742
+        },
+        {
+          "index": 2,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "publish_date": "2025-09-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.7908272743320663
+        },
+        {
+          "index": 3,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "publish_date": "2026-04-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.7814627899594639
+        },
+        {
+          "index": 4,
+          "title": "外地小汽车如何申请免限行的行驶备案？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+          "publish_date": "2025-09-02",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.7599942217245517
+        }
+      ]
+    },
+    {
+      "case_id": "life-0369",
+      "question": "请问在深圳，短期非深号牌通行证在哪里申请？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.0,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据官方依据，在深圳申请短期非深号牌通行证（即每月一次在全市范围临时通行的许可）可通过以下线上渠道办理：\n\n1. 电脑端：登录“网上深圳交警”网站（https://szjj.sz.gov.cn/），在首页进入“非深号牌载客汽车进入深圳自助申报”入口，填报车辆信息并选择出行日期，提前申报即可。[3][4]\n2. 手机端：关注“深圳交警”或“深圳交警权威发布”微信公众号，通过“星级用户”板块，进入“机动车业务”下的“申请通行证（外地车）”入口进行申报。[3][4][5]\n\n请注意，该通行证每月仅可申请一次（一天）在全市范围临时通行。此外，每月还可各申请两次（两天）在盐田区、光明区、大鹏新区临时通行。[5] 当前限行通告有效期至2026年9月16日。[5]",
+      "sources": [
+        {
+          "index": 3,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "publish_date": "2025-09-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.9118053973740726
+        },
+        {
+          "index": 4,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "publish_date": "2026-04-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.9116356208640628
+        },
+        {
+          "index": 5,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "publish_date": "2025-09-16",
+          "effective_date": "2025-09-17",
+          "expire_date": "2026-09-16",
+          "status": "现行",
+          "category": "通行规则细则/机动车限行",
+          "score": 0.8255317977208065
+        }
+      ]
+    },
+    {
+      "case_id": "life-0370",
+      "question": "请问在深圳，外地车办理临时通行许可流程是什么？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.2,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据深圳市公安局交通警察局及交通管理局的官方依据，外地车（非深圳号牌载客汽车）办理临时通行许可的流程如下：\n\n1. 申请渠道：可通过电脑登录“网上深圳交警”网站（https://szjj.sz.gov.cn/），在首页进入“非深号牌载客汽车进入深圳自助申报”入口；或通过“深圳交警”“深圳交警权威发布”微信公众号，进入“星级用户”板块，选择“机动车业务”或直接找到“申请通行证（外地车）”入口进行申报。[2][3][4]\n\n2. 申请步骤：登录平台后，按要求填报车辆信息，并选择计划出行的日期，提前完成申报即可。[2][3]\n\n3. 通行权限：根据现行通告，因个人旅游、探亲、商务等出行需要，每月可申请一次在全市范围的临时通行（一天）。此外，每月还可各申请两次在盐田区、光明区、大鹏新区的临时通行（每次一天）。[5]\n\n4. 注意事项：该通行许可允许车辆在限行时段和限行路段内行驶。[4][5] 对于违反限行规定的，前两次不予处罚，自第三次违反起进行罚款处罚。[5] 当前有效的限行通告施行期为2025年9月17日至2026年9月16日。[5]\n\n请注意，申请时需确保所填报信息准确，并提前规划申报。",
+      "sources": [
+        {
+          "index": 2,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "publish_date": "2026-04-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.9111995720229396
+        },
+        {
+          "index": 3,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "publish_date": "2025-09-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.9024314483674727
+        },
+        {
+          "index": 4,
+          "title": "外地小汽车如何申请免限行的行驶备案？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+          "publish_date": "2025-09-02",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.7808120558771823
+        },
+        {
+          "index": 5,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "publish_date": "2025-09-16",
+          "effective_date": "2025-09-17",
+          "expire_date": "2026-09-16",
+          "status": "现行",
+          "category": "通行规则细则/机动车限行",
+          "score": 0.7750058873523163
+        }
+      ]
+    },
+    {
+      "case_id": "life-0371",
+      "question": "请问在深圳，去大鹏半岛开车需要预约吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.8,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据您提供的信息，当前日期为2026年4月29日（星期三），属于工作日。\n\n依据深圳市公安局交通警察局发布的官方说明，大鹏半岛的预约通行措施实施时间为“每年劳动节首日至国庆节最后一天期间的双休日及法定节假日（含法定调休时间）”[2]。2026年劳动节首日为5月1日，因此目前（4月29日）尚未进入该年度预约通行期。\n\n同时，官方明确答复“1月份的工作日去往大鹏半岛不需要预约”[2]，“3月份大鹏半岛未实施预约通行措施，不需要进行预约”[3]。虽然未直接提及4月工作日，但结合预约通行措施的实施时间范围，当前日期不在管制时段内。\n\n因此，2026年4月29日（星期三）开车前往大鹏半岛不需要预约。但请注意，若您在2026年5月1日及之后的双休日或法定节假日前往，则需通过“深圳交警”微信公众号等渠道提前预约[1][2]。\n\n来源：[2][3]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "临近五一假期，驾驶机动车去大小梅沙、大鹏需要预约吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12151100.html",
+          "publish_date": "2025-04-29",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.9483321380940716
+        },
+        {
+          "index": 2,
+          "title": "1月份的工作日私家车去往大鹏半岛需要提前预约吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12584056.html",
+          "publish_date": "2026-01-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.9402110953995026
+        },
+        {
+          "index": 3,
+          "title": "3月份开车去往大鹏半岛游玩需要预约吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12668012.html",
+          "publish_date": "2026-03-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.9295068564937097
+        }
+      ]
+    },
+    {
+      "case_id": "life-0372",
+      "question": "请问在深圳，端午节私家车去大鹏要不要预约？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据您提供的信息，当前日期为2026年4月29日，端午节属于法定节假日。依据深圳市公安局交通警察局发布的官方通告，大鹏半岛在每年劳动节首日至国庆节最后一天期间的所有双休日及法定节假日（含法定调休时间）实施预约通行措施 [5]。2025年5月1日至10月8日期间的所有双休日、法定节假日，自驾（9座以下小型客车）前往大鹏半岛需提前预约 [1][3][4]。\n\n因此，在2026年端午节期间，私家车前往大鹏半岛需要预约。您可通过“深圳交警”微信公众号等渠道进行操作 [1][5]。未预约进入管制区域的，将面临罚款和记分处罚 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "临近五一假期，驾驶机动车去大小梅沙、大鹏需要预约吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12151100.html",
+          "publish_date": "2025-04-29",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.930469059230611
+        },
+        {
+          "index": 3,
+          "title": "暑假私家车去往大鹏半岛游玩需要提前预约吗?",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12261633.html",
+          "publish_date": "2025-07-03",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.8917538260906023
+        },
+        {
+          "index": 4,
+          "title": "端午节私家车去往大鹏游玩需要提前预约吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12204303.html",
+          "publish_date": "2025-05-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.8883536664181435
+        },
+        {
+          "index": 5,
+          "title": "1月份的工作日私家车去往大鹏半岛需要提前预约吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12584056.html",
+          "publish_date": "2026-01-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.883299206901924
+        }
+      ]
+    },
+    {
+      "case_id": "life-0373",
+      "question": "请问在深圳，暑假去大鹏半岛自驾要预约吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据您提供的信息，当前日期为2026年4月29日，属于工作日。关于暑假期间前往大鹏半岛是否需要预约，需结合现行规定判断。\n\n依据深圳市公安局交通警察局发布的官方通告，大鹏半岛的预约通行措施实施时间为每年劳动节首日至国庆节最后一天期间（例如2025年为5月1日至10月8日）的所有双休日和法定节假日 [1][2][3][5]。暑假期间（通常为7月至8月）若包含在上述时段内，则仅限其中的双休日和法定节假日需要预约，工作日无需预约 [5]。\n\n由于您询问的是“暑假”这一时间段，而非具体日期，且当前日期（4月29日）尚未进入暑假，建议您在计划出行前，通过“深圳交警”微信公众号确认具体日期的预约要求。若出行日为暑假期间的周一至周五（且非法定节假日），则无需预约 [5]；若为双休日或法定节假日，则必须提前预约，否则将面临罚款300元、记1分的处罚 [1]。\n\n请注意，上述“法定节假日”的认定需结合国家发布的官方节假日安排确认，不能仅凭自然周的周末属性判断 [1][2][5]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "临近五一假期，驾驶机动车去大小梅沙、大鹏需要预约吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12151100.html",
+          "publish_date": "2025-04-29",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.9434015852591381
+        },
+        {
+          "index": 2,
+          "title": "端午节私家车去往大鹏游玩需要提前预约吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12204303.html",
+          "publish_date": "2025-05-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.915872653015182
+        },
+        {
+          "index": 3,
+          "title": "暑假私家车去往大鹏半岛游玩需要提前预约吗?",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12261633.html",
+          "publish_date": "2025-07-03",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.9129640346370336
+        },
+        {
+          "index": 5,
+          "title": "1月份的工作日私家车去往大鹏半岛需要提前预约吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12584056.html",
+          "publish_date": "2026-01-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.9093622150006331
+        }
+      ]
+    },
+    {
+      "case_id": "life-0374",
+      "question": "请问在深圳，三月份开车去大鹏需要预约吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.8,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市公安局交通警察局发布的官方信息，3月份开车去大鹏半岛不需要预约 [1]。\n\n需要特别说明的是，大鹏半岛的预约通行措施通常在每年5月1日至10月8日期间的所有双休日和法定节假日实施 [2][3]。当前日期为2026年4月29日，尚未进入该预约通行时段，因此目前也无需预约。但如果您计划在五一假期期间前往，则需提前通过“深圳交警”微信公众号进行预约 [2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "3月份开车去往大鹏半岛游玩需要预约吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12668012.html",
+          "publish_date": "2026-03-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.9708946986523924
+        },
+        {
+          "index": 2,
+          "title": "临近五一假期，驾驶机动车去大小梅沙、大鹏需要预约吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12151100.html",
+          "publish_date": "2025-04-29",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.8742852799900581
+        },
+        {
+          "index": 3,
+          "title": "1月份的工作日私家车去往大鹏半岛需要提前预约吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12584056.html",
+          "publish_date": "2026-01-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.8515107144155816
+        }
+      ]
+    },
+    {
+      "case_id": "life-0375",
+      "question": "请问在深圳，一月份工作日去大鹏要预约吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.8,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据官方依据，1月份的工作日去往大鹏半岛不需要预约。大鹏半岛的预约通行措施实施时间为每年劳动节首日至国庆节最后一天期间的双休日及法定节假日（含法定调休时间），其他时间无需预约 [1]。当前日期为2026年4月29日，属于工作日，但该预约措施尚未进入2026年的实施时段，因此1月份的工作日不在预约范围内。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "1月份的工作日私家车去往大鹏半岛需要提前预约吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12584056.html",
+          "publish_date": "2026-01-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.9692509011494972
+        }
+      ]
+    }
+  ]
+}

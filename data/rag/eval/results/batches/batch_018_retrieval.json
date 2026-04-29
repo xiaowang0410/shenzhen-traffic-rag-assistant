@@ -1,0 +1,1322 @@
+{
+  "summary": {
+    "total_cases": 25,
+    "scored_cases": 25,
+    "out_of_scope_cases": 0,
+    "top_k": 5,
+    "use_vector": true,
+    "use_rerank": true,
+    "workers": 25,
+    "recall_at_1": 0.6,
+    "recall_at_3": 0.68,
+    "recall_at_5": 0.72,
+    "mrr": 0.65,
+    "avg_source_group_coverage": 0.72,
+    "full_source_group_hit_rate": 0.72,
+    "miss_count": 7,
+    "elapsed_seconds": 16.986,
+    "avg_latency_seconds": 0.679
+  },
+  "results": [
+    {
+      "case_id": "life-0426",
+      "question": "请问在深圳，不按照导向车道方向行驶会罚吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2024-06-30__szjj__11394968__我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11394968.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "document_id": "2024-06-30__szjj__11394968__我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11394968.html",
+          "score": 0.959873
+        },
+        {
+          "rank": 2,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "document_id": "2026-03-05__szjj__12669062__关于公布启用64套交通技术监控设备的公告",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "score": 0.925652
+        },
+        {
+          "rank": 3,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "document_id": "2026-03-05__szjj__12669062__关于公布启用64套交通技术监控设备的公告",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "score": 0.912996
+        },
+        {
+          "rank": 4,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "document_id": "2026-03-05__szjj__12669062__关于公布启用64套交通技术监控设备的公告",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "score": 0.911031
+        },
+        {
+          "rank": 5,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "document_id": "2026-03-05__szjj__12669062__关于公布启用64套交通技术监控设备的公告",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "score": 0.907237
+        }
+      ]
+    },
+    {
+      "case_id": "life-0427",
+      "question": "请问在深圳，车道减少路段不交替通行会被罚吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-11-30__szjj__12521124__在深圳经济特区内，驾驶机动车在车道减少的路段未交替通行会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12521124.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "在深圳经济特区内，驾驶机动车在车道减少的路段未交替通行会被交警处罚吗？",
+          "document_id": "2025-11-30__szjj__12521124__在深圳经济特区内，驾驶机动车在车道减少的路段未交替通行会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12521124.html",
+          "score": 0.972007
+        },
+        {
+          "rank": 2,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.852388
+        },
+        {
+          "rank": 3,
+          "title": "我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "document_id": "2024-06-30__szjj__11394968__我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11394968.html",
+          "score": 0.830382
+        },
+        {
+          "rank": 4,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.82967
+        },
+        {
+          "rank": 5,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.814023
+        }
+      ]
+    },
+    {
+      "case_id": "life-0428",
+      "question": "请问在深圳，加塞没有按交替通行走算违法吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-11-30__szjj__12521124__在深圳经济特区内，驾驶机动车在车道减少的路段未交替通行会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12521124.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "在深圳经济特区内，驾驶机动车在车道减少的路段未交替通行会被交警处罚吗？",
+          "document_id": "2025-11-30__szjj__12521124__在深圳经济特区内，驾驶机动车在车道减少的路段未交替通行会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12521124.html",
+          "score": 0.948233
+        },
+        {
+          "rank": 2,
+          "title": "在深圳驾驶机动车“闯红灯”会被如何处罚？",
+          "document_id": "2025-03-30__szjj__12091270__在深圳驾驶机动车闯红灯会被如何处罚？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12091270.html",
+          "score": 0.77981
+        },
+        {
+          "rank": 3,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "document_id": "2026-03-05__szjj__12669062__关于公布启用64套交通技术监控设备的公告",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "score": 0.697159
+        },
+        {
+          "rank": 4,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "document_id": "2026-03-05__szjj__12669062__关于公布启用64套交通技术监控设备的公告",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "score": 0.693282
+        },
+        {
+          "rank": 5,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "document_id": "2026-04-22__szga__12747262__关于公布启用60套交通技术监控设备的公告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "score": 0.68882
+        }
+      ]
+    },
+    {
+      "case_id": "life-0429",
+      "question": "请问在深圳，深圳车道变少时应该怎么通行？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-11-30__szjj__12521124__在深圳经济特区内，驾驶机动车在车道减少的路段未交替通行会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12521124.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "在深圳经济特区内，驾驶机动车在车道减少的路段未交替通行会被交警处罚吗？",
+          "document_id": "2025-11-30__szjj__12521124__在深圳经济特区内，驾驶机动车在车道减少的路段未交替通行会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12521124.html",
+          "score": 0.910956
+        },
+        {
+          "rank": 2,
+          "title": "我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "document_id": "2024-06-30__szjj__11394968__我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11394968.html",
+          "score": 0.779761
+        },
+        {
+          "rank": 3,
+          "title": "我在高速路上遇上堵车走应急车道会被交警处罚吗？",
+          "document_id": "2024-01-30__szjj__11124673__我在高速路上遇上堵车走应急车道会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11124673.html",
+          "score": 0.678634
+        },
+        {
+          "rank": 4,
+          "title": "在深圳经济特区内，驾驶机动车变更车道时不打转向灯会被交警处罚吗？",
+          "document_id": "2025-10-30__szjj__12465082__在深圳经济特区内，驾驶机动车变更车道时不打转向灯会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12465082.html",
+          "score": 0.668898
+        },
+        {
+          "rank": 5,
+          "title": "关于继续在市区部分道路设置潮汐车道的通告",
+          "document_id": "2025-05-06__szga__12158588__关于继续在市区部分道路设置潮汐车道的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12158/post_12158588.html",
+          "score": 0.660891
+        }
+      ]
+    },
+    {
+      "case_id": "life-0430",
+      "question": "请问在深圳，车窗贴防爆膜上路会被处罚吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-02-28__szjj__12046582__我的机动车粘贴了防爆膜上路行驶会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12046582.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "我的机动车粘贴了防爆膜上路行驶会被交警处罚吗？",
+          "document_id": "2025-02-28__szjj__12046582__我的机动车粘贴了防爆膜上路行驶会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12046582.html",
+          "score": 0.948565
+        },
+        {
+          "rank": 2,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.821239
+        },
+        {
+          "rank": 3,
+          "title": "关于印发《深圳市道路交通安全违法行为行政处罚裁量基准》的通知",
+          "document_id": "2025-04-18__szga__12134359__关于印发深圳市道路交通安全违法行为行政处罚裁量基准的通知",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12134359.html",
+          "score": 0.648796
+        },
+        {
+          "rank": 4,
+          "title": "在深圳经济特区内，驾驶机动车没有避让正在执行任务救护车、警车、消防车，会被处罚吗？",
+          "document_id": "2023-07-31__szjj__10748917__在深圳经济特区内，驾驶机动车没有避让正在执行任务救护车、警车、消防车，会被处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10748917.html",
+          "score": 0.636482
+        },
+        {
+          "rank": 5,
+          "title": "在深圳经济特区内，驾驶机动车没有礼让行人，会被处罚吗？",
+          "document_id": "2026-02-28__szjj__12658815__在深圳经济特区内，驾驶机动车没有礼让行人，会被处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12658815.html",
+          "score": 0.619447
+        }
+      ]
+    },
+    {
+      "case_id": "life-0431",
+      "question": "请问在深圳，汽车贴膜太深深圳交警会查吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-02-28__szjj__12046582__我的机动车粘贴了防爆膜上路行驶会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12046582.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "我的机动车粘贴了防爆膜上路行驶会被交警处罚吗？",
+          "document_id": "2025-02-28__szjj__12046582__我的机动车粘贴了防爆膜上路行驶会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12046582.html",
+          "score": 0.83938
+        },
+        {
+          "rank": 2,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.658839
+        },
+        {
+          "rank": 3,
+          "title": "各区交警大队交通违法处理地址查询",
+          "document_id": "2025-11-21__szjj__12509802__各区交警大队交通违法处理地址查询",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "score": 0.64883
+        },
+        {
+          "rank": 4,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.638976
+        },
+        {
+          "rank": 5,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.627475
+        }
+      ]
+    },
+    {
+      "case_id": "life-0432",
+      "question": "请问在深圳，驾驶证清分期前打单后过期缴费，记分算哪一期？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-01-30__szjj__12621554__我在驾驶证清分期前处理一宗需要扣2分罚300元的交通违法，但我打单后忘记缴费",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12621554.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "我在驾驶证清分期前处理一宗需要扣2分罚300元的交通违法，但我打单后忘记缴费，直到清分期后才缴纳罚款，请问这个记分是计入前一周期还是下一周期？",
+          "document_id": "2026-01-30__szjj__12621554__我在驾驶证清分期前处理一宗需要扣2分罚300元的交通违法，但我打单后忘记缴费",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12621554.html",
+          "score": 0.771558
+        },
+        {
+          "rank": 2,
+          "title": "道路交通安全违法行为记分管理办法",
+          "document_id": "2021-12-27__govcn__5712880__道路交通安全违法行为记分管理办法",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712880.htm",
+          "score": 0.71522
+        },
+        {
+          "rank": 3,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "document_id": "2025-05-30__szjj__12196485__我的机动车粤B123XX或驾驶证在办理车管相关业务时，提示机动车_驾驶证状态为违法未处理",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "score": 0.69981
+        },
+        {
+          "rank": 4,
+          "title": "在深圳驾驶机动车“闯红灯”会被如何处罚？",
+          "document_id": "2025-03-30__szjj__12091270__在深圳驾驶机动车闯红灯会被如何处罚？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12091270.html",
+          "score": 0.694882
+        },
+        {
+          "rank": 5,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.643242
+        }
+      ]
+    },
+    {
+      "case_id": "life-0433",
+      "question": "请问在深圳，扣分罚款什么时候计入驾驶证周期？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-01-30__szjj__12621554__我在驾驶证清分期前处理一宗需要扣2分罚300元的交通违法，但我打单后忘记缴费",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12621554.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "我在驾驶证清分期前处理一宗需要扣2分罚300元的交通违法，但我打单后忘记缴费，直到清分期后才缴纳罚款，请问这个记分是计入前一周期还是下一周期？",
+          "document_id": "2026-01-30__szjj__12621554__我在驾驶证清分期前处理一宗需要扣2分罚300元的交通违法，但我打单后忘记缴费",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12621554.html",
+          "score": 0.732709
+        },
+        {
+          "rank": 2,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.676403
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.662756
+        },
+        {
+          "rank": 4,
+          "title": "道路交通安全违法行为记分管理办法",
+          "document_id": "2021-12-27__govcn__5712880__道路交通安全违法行为记分管理办法",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712880.htm",
+          "score": 0.651485
+        },
+        {
+          "rank": 5,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "document_id": "2025-05-30__szjj__12196485__我的机动车粤B123XX或驾驶证在办理车管相关业务时，提示机动车_驾驶证状态为违法未处理",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "score": 0.64501
+        }
+      ]
+    },
+    {
+      "case_id": "life-0434",
+      "question": "请问在深圳，清分期后才交罚款会影响下一周期吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-01-30__szjj__12621554__我在驾驶证清分期前处理一宗需要扣2分罚300元的交通违法，但我打单后忘记缴费",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12621554.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "我在驾驶证清分期前处理一宗需要扣2分罚300元的交通违法，但我打单后忘记缴费，直到清分期后才缴纳罚款，请问这个记分是计入前一周期还是下一周期？",
+          "document_id": "2026-01-30__szjj__12621554__我在驾驶证清分期前处理一宗需要扣2分罚300元的交通违法，但我打单后忘记缴费",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12621554.html",
+          "score": 0.79593
+        },
+        {
+          "rank": 2,
+          "title": "在深圳经济特区内，驾驶机动车在车道减少的路段未交替通行会被交警处罚吗？",
+          "document_id": "2025-11-30__szjj__12521124__在深圳经济特区内，驾驶机动车在车道减少的路段未交替通行会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12521124.html",
+          "score": 0.679377
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.6762
+        },
+        {
+          "rank": 4,
+          "title": "道路交通安全违法行为记分管理办法",
+          "document_id": "2021-12-27__govcn__5712880__道路交通安全违法行为记分管理办法",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712880.htm",
+          "score": 0.670771
+        },
+        {
+          "rank": 5,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "document_id": "2025-05-30__szjj__12196485__我的机动车粤B123XX或驾驶证在办理车管相关业务时，提示机动车_驾驶证状态为违法未处理",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "score": 0.657089
+        }
+      ]
+    },
+    {
+      "case_id": "life-0435",
+      "question": "请问在深圳，道路交通违法记分依据是什么？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-01-30__szjj__12621554__我在驾驶证清分期前处理一宗需要扣2分罚300元的交通违法，但我打单后忘记缴费",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12621554.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+          "document_id": "2024-09-30__szjj__11577543__我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11577543.html",
+          "score": 0.82212
+        },
+        {
+          "rank": 2,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.766074
+        },
+        {
+          "rank": 3,
+          "title": "关于印发《深圳市道路交通安全违法行为行政处罚裁量基准》的通知",
+          "document_id": "2025-04-18__szga__12134359__关于印发深圳市道路交通安全违法行为行政处罚裁量基准的通知",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12134359.html",
+          "score": 0.745005
+        },
+        {
+          "rank": 4,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.738627
+        },
+        {
+          "rank": 5,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.710448
+        }
+      ]
+    },
+    {
+      "case_id": "life-0436",
+      "question": "请问在深圳，办车管业务提示违法未处理但查不到怎么办？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-05-30__szjj__12196485__我的机动车粤B123XX或驾驶证在办理车管相关业务时，提示机动车_驾驶证状态为违法未处理",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "document_id": "2025-05-30__szjj__12196485__我的机动车粤B123XX或驾驶证在办理车管相关业务时，提示机动车_驾驶证状态为违法未处理",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "score": 0.763079
+        },
+        {
+          "rank": 2,
+          "title": "各区交警大队交通违法处理地址查询",
+          "document_id": "2025-11-21__szjj__12509802__各区交警大队交通违法处理地址查询",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "score": 0.731348
+        },
+        {
+          "rank": 3,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.702797
+        },
+        {
+          "rank": 4,
+          "title": "道路交通安全违法行为处理程序规定",
+          "document_id": "2021-12-25__govcn__5712868__道路交通安全违法行为处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712868.htm",
+          "score": 0.697215
+        },
+        {
+          "rank": 5,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.685457
+        }
+      ]
+    },
+    {
+      "case_id": "life-0437",
+      "question": "请问在深圳，驾驶证状态显示违法未处理影响业务怎么办？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-05-30__szjj__12196485__我的机动车粤B123XX或驾驶证在办理车管相关业务时，提示机动车_驾驶证状态为违法未处理",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "document_id": "2025-05-30__szjj__12196485__我的机动车粤B123XX或驾驶证在办理车管相关业务时，提示机动车_驾驶证状态为违法未处理",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "score": 0.893715
+        },
+        {
+          "rank": 2,
+          "title": "A2驾驶证可以在线申请自愿降级吗？",
+          "document_id": "2026-01-05__szjj__12586574__A2驾驶证可以在线申请自愿降级吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12586574.html",
+          "score": 0.776084
+        },
+        {
+          "rank": 3,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.764797
+        },
+        {
+          "rank": 4,
+          "title": "各区交警大队交通违法处理地址查询",
+          "document_id": "2025-11-21__szjj__12509802__各区交警大队交通违法处理地址查询",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "score": 0.7613
+        },
+        {
+          "rank": 5,
+          "title": "各区交警大队交通违法处理地址查询",
+          "document_id": "2025-11-21__szjj__12509802__各区交警大队交通违法处理地址查询",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "score": 0.760466
+        }
+      ]
+    },
+    {
+      "case_id": "life-0438",
+      "question": "请问在深圳，交通违法撤销成功后罚款怎么退？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2021-01-13__szjj__8410197__已交款的交通违法申请撤销成功后如何退款？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_8410197.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "已交款的交通违法申请撤销成功后如何退款？",
+          "document_id": "2021-01-13__szjj__8410197__已交款的交通违法申请撤销成功后如何退款？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_8410197.html",
+          "score": 0.677831
+        },
+        {
+          "rank": 2,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "document_id": "2025-05-30__szjj__12196485__我的机动车粤B123XX或驾驶证在办理车管相关业务时，提示机动车_驾驶证状态为违法未处理",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "score": 0.662019
+        },
+        {
+          "rank": 3,
+          "title": "各区交警大队交通违法处理地址查询",
+          "document_id": "2025-11-21__szjj__12509802__各区交警大队交通违法处理地址查询",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "score": 0.634101
+        },
+        {
+          "rank": 4,
+          "title": "在深圳经济特区内，驾驶电动自行车不按交通信号灯行驶会被交警处罚吗？",
+          "document_id": "2025-09-30__szjj__12422006__在深圳经济特区内，驾驶电动自行车不按交通信号灯行驶会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12422006.html",
+          "score": 0.600811
+        },
+        {
+          "rank": 5,
+          "title": "关于印发《深圳市道路交通安全违法行为行政处罚裁量基准》的通知",
+          "document_id": "2025-04-18__szga__12134359__关于印发深圳市道路交通安全违法行为行政处罚裁量基准的通知",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12134359.html",
+          "score": 0.595007
+        }
+      ]
+    },
+    {
+      "case_id": "life-0439",
+      "question": "请问在深圳，违章已经交款后来撤销了怎么退款？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2021-01-13__szjj__8410197__已交款的交通违法申请撤销成功后如何退款？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_8410197.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "已交款的交通违法申请撤销成功后如何退款？",
+          "document_id": "2021-01-13__szjj__8410197__已交款的交通违法申请撤销成功后如何退款？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_8410197.html",
+          "score": 0.674602
+        },
+        {
+          "rank": 2,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "document_id": "2025-05-30__szjj__12196485__我的机动车粤B123XX或驾驶证在办理车管相关业务时，提示机动车_驾驶证状态为违法未处理",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "score": 0.621784
+        },
+        {
+          "rank": 3,
+          "title": "各区交警大队交通违法处理地址查询",
+          "document_id": "2025-11-21__szjj__12509802__各区交警大队交通违法处理地址查询",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "score": 0.601995
+        },
+        {
+          "rank": 4,
+          "title": "各区交警大队交通违法处理地址查询",
+          "document_id": "2025-11-21__szjj__12509802__各区交警大队交通违法处理地址查询",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "score": 0.589467
+        },
+        {
+          "rank": 5,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "score": 0.586384
+        }
+      ]
+    },
+    {
+      "case_id": "life-0440",
+      "question": "请问在深圳，发生交通事故后应该怎么处理？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+      "expected_source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+      "hit_rank": 4,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.25,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.862952
+        },
+        {
+          "rank": 2,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.850564
+        },
+        {
+          "rank": 3,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.817601
+        },
+        {
+          "rank": 4,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.808898
+        },
+        {
+          "rank": 5,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "document_id": "2021-12-21__szjj__9466782__发生道路交通事故后应该怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "score": 0.801908
+        }
+      ]
+    },
+    {
+      "case_id": "life-0441",
+      "question": "请问在深圳，深圳发生小事故要先报警还是先拍照？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+      "expected_source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.820421
+        },
+        {
+          "rank": 2,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.755692
+        },
+        {
+          "rank": 3,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.741485
+        },
+        {
+          "rank": 4,
+          "title": "在高速公路遇到事故或故障后，如何迅速正确地处置，避免引发二次事故？",
+          "document_id": "2024-08-25__szjj__11522587__在高速公路遇到事故或故障后，如何迅速正确地处置，避免引发二次事故？",
+          "source_url": "https://szjj.sz.gov.cn/ZWGK/QT/YJGL/content/post_11522587.html",
+          "score": 0.736496
+        },
+        {
+          "rank": 5,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.736099
+        }
+      ]
+    },
+    {
+      "case_id": "life-0442",
+      "question": "请问在深圳，车祸现场应该怎么保护？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+      "expected_source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "document_id": "2021-12-21__szjj__9466782__发生道路交通事故后应该怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "score": 0.826867
+        },
+        {
+          "rank": 2,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.80871
+        },
+        {
+          "rank": 3,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.788693
+        },
+        {
+          "rank": 4,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.784368
+        },
+        {
+          "rank": 5,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.783438
+        }
+      ]
+    },
+    {
+      "case_id": "life-0443",
+      "question": "请问在深圳，交通事故处理流程是什么？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+      "expected_source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.849533
+        },
+        {
+          "rank": 2,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.835723
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.79151
+        },
+        {
+          "rank": 4,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "document_id": "2021-12-21__szjj__9466782__发生道路交通事故后应该怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "score": 0.75817
+        },
+        {
+          "rank": 5,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.757534
+        }
+      ]
+    },
+    {
+      "case_id": "life-0444",
+      "question": "请问在深圳，发生事故后双方都没经验怎么办？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+      "expected_source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.747094
+        },
+        {
+          "rank": 2,
+          "title": "当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "document_id": "2021-11-29__szjj__9404184__当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9404184.html",
+          "score": 0.736728
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.727841
+        },
+        {
+          "rank": 4,
+          "title": "机动车发生交通事故造成人身伤亡、财产损失的，由保险公司在机动车第三者责任强制保险责任限额范围内予以赔偿；不足的部分，按照那些规定承担赔偿责任？",
+          "document_id": "2023-01-16__szjj__10384185__机动车发生交通事故造成人身伤亡、财产损失的，由保险公司在机动车第三者责任强制保险责任限额范围内予",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10384185.html",
+          "score": 0.721272
+        },
+        {
+          "rank": 5,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "document_id": "2021-12-21__szjj__9466782__发生道路交通事故后应该怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "score": 0.709053
+        }
+      ]
+    },
+    {
+      "case_id": "life-0445",
+      "question": "请问在深圳，发生伤人交通事故可以挪车吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2023-02-07__szjj__10414350__发生死亡事故、伤人事故的或者发生财产损失事故时，当事人应当如何保护现场并立即报警？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10414350.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.746895
+        },
+        {
+          "rank": 2,
+          "title": "道路交通安全违法行为处理程序规定",
+          "document_id": "2021-12-25__govcn__5712868__道路交通安全违法行为处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712868.htm",
+          "score": 0.73785
+        },
+        {
+          "rank": 3,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.726377
+        },
+        {
+          "rank": 4,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.724501
+        },
+        {
+          "rank": 5,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.711838
+        }
+      ]
+    },
+    {
+      "case_id": "life-0446",
+      "question": "请问在深圳，事故有人受伤应该怎么保护现场？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2023-02-07__szjj__10414350__发生死亡事故、伤人事故的或者发生财产损失事故时，当事人应当如何保护现场并立即报警？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10414350.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.875292
+        },
+        {
+          "rank": 2,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.837458
+        },
+        {
+          "rank": 3,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "document_id": "2021-12-21__szjj__9466782__发生道路交通事故后应该怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "score": 0.82713
+        },
+        {
+          "rank": 4,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.794804
+        },
+        {
+          "rank": 5,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.77725
+        }
+      ]
+    },
+    {
+      "case_id": "life-0447",
+      "question": "请问在深圳，发生死亡事故当事人应该立即报警吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2023-02-07__szjj__10414350__发生死亡事故、伤人事故的或者发生财产损失事故时，当事人应当如何保护现场并立即报警？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10414350.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.818245
+        },
+        {
+          "rank": 2,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.766745
+        },
+        {
+          "rank": 3,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.765434
+        },
+        {
+          "rank": 4,
+          "title": "什么是“死亡事故”？",
+          "document_id": "2022-01-17__szjj__9523451__什么是死亡事故？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9523451.html",
+          "score": 0.760511
+        },
+        {
+          "rank": 5,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "document_id": "2021-12-21__szjj__9466782__发生道路交通事故后应该怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "score": 0.735048
+        }
+      ]
+    },
+    {
+      "case_id": "life-0448",
+      "question": "请问在深圳，财产损失事故什么情况下要保护现场报警？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2023-02-07__szjj__10414350__发生死亡事故、伤人事故的或者发生财产损失事故时，当事人应当如何保护现场并立即报警？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10414350.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.847243
+        },
+        {
+          "rank": 2,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.788204
+        },
+        {
+          "rank": 3,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.78564
+        },
+        {
+          "rank": 4,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "document_id": "2021-12-21__szjj__9466782__发生道路交通事故后应该怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "score": 0.760934
+        },
+        {
+          "rank": 5,
+          "title": "发生哪些财产损失事故且有下列情形之一，车辆可以移动的，当事人应当组织车上人员疏散到路外安全地点，在确保安全的原则下，采取现场拍照或者标划事故车辆现场位置等方式固定证据，将车辆移至不妨碍交通的地点后报警。",
+          "document_id": "2023-03-07__szjj__10463994__发生哪些财产损失事故且有下列情形之一，车辆可以移动的，当事人应当组织车上人员疏散到路外安全地点",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10463994.html",
+          "score": 0.718169
+        }
+      ]
+    },
+    {
+      "case_id": "life-0449",
+      "question": "请问在深圳，轻微事故可以拍照后挪车吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2023-03-07__szjj__10463994__发生哪些财产损失事故且有下列情形之一，车辆可以移动的，当事人应当组织车上人员疏散到路外安全地点",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10463994.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.823445
+        },
+        {
+          "rank": 2,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.814
+        },
+        {
+          "rank": 3,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.798668
+        },
+        {
+          "rank": 4,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.790811
+        },
+        {
+          "rank": 5,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.762862
+        }
+      ]
+    },
+    {
+      "case_id": "life-0450",
+      "question": "请问在深圳，只有车损没人受伤，事故车能不能先移开？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2023-03-07__szjj__10463994__发生哪些财产损失事故且有下列情形之一，车辆可以移动的，当事人应当组织车上人员疏散到路外安全地点",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10463994.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.853775
+        },
+        {
+          "rank": 2,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.809156
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.804163
+        },
+        {
+          "rank": 4,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.792462
+        },
+        {
+          "rank": 5,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "document_id": "2021-12-21__szjj__9466782__发生道路交通事故后应该怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "score": 0.791254
+        }
+      ]
+    }
+  ]
+}

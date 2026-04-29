@@ -1,0 +1,66 @@
+paths:
+  documents_index: data/kb/_indexes/documents.jsonl
+  chunks: data/rag/chunks/chunks.jsonl
+  bm25_index: data/rag/bm25/bm25_index.json
+  chroma_dir: KnowledgeBase/vector_db/chroma
+  retrieval_logs: data/rag/retrieval_logs
+
+chunking:
+  min_chars: 180
+  max_chars: 900
+  overlap_chars: 120
+
+bm25:
+  k1: 1.5
+  b: 0.75
+  top_k: 30
+
+embedding:
+  provider: dashscope
+  model: text-embedding-v4
+  dimensions: 1024
+  batch_size: 10
+  base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+
+vector:
+  store: chroma
+  collection: shenzhen_traffic_law
+  top_k: 30
+
+hybrid:
+  fusion: rrf
+  rrf_k: 60
+  bm25_weight: 0.45
+  vector_weight: 0.55
+  candidate_top_k: 60
+  final_top_k: 8
+
+rerank:
+  provider: dashscope
+  model: qwen3-rerank
+  enabled: true
+  top_n: 12
+  endpoint: https://dashscope.aliyuncs.com/compatible-api/v1/reranks
+
+llm:
+  provider: deepseek
+  model: deepseek-v4-pro
+  base_url: https://api.deepseek.com
+  temperature: 0.2
+  max_tokens: 1400
+  timeout: 120
+  thinking: disabled
+  prompt: config/prompts/answer_with_citations.md
+
+ranking_rules:
+  prefer_current: true
+  authority_order:
+    - 基础法规条例
+    - 时效性更新库
+    - 交通事故核心
+    - 交通违法判定与处罚
+    - 通行规则细则
+    - 车辆与驾驶人管理
+    - 交管政务与便民规则
+    - 典型事故案例
+    - derived

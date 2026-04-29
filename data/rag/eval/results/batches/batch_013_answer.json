@@ -1,0 +1,993 @@
+{
+  "summary": {
+    "total_cases": 25,
+    "answer_scored_cases": 25,
+    "out_of_scope_cases": 0,
+    "top_k": 5,
+    "use_vector": true,
+    "use_rerank": true,
+    "workers": 25,
+    "answer_pass_rate": 0.68,
+    "source_correct_rate": 0.76,
+    "avg_term_coverage": 0.706,
+    "avg_source_group_coverage": 0.76,
+    "out_of_scope_accuracy": 0.0,
+    "elapsed_seconds": 40.262,
+    "avg_latency_seconds": 1.61
+  },
+  "results": [
+    {
+      "case_id": "life-0301",
+      "question": "请问在深圳，非机动车驾驶人和乘坐人都要戴头盔吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市现行规定，关于非机动车驾驶人和乘坐人佩戴头盔的要求，主要针对电动自行车，具体如下：\n\n1. 电动自行车驾驶人应当佩戴安全头盔 [1][2]。\n2. 驾驶安装有固定安全座椅附载儿童的，应当确保乘坐人（即该儿童）佩戴安全头盔 [1][2]。\n3. 电动自行车驾驶人或乘坐人未佩戴安全头盔的，由市公安交管部门责令改正，对驾驶人处二百元罚款 [1]。\n\n需要说明的是，上述规定明确要求佩戴头盔的“乘坐人”仅指附载于固定安全座椅上的儿童，并未规定其他类型的非机动车乘坐人（如普通自行车后座搭载的成年人）必须佩戴头盔。此外，即使法规未明确要求，骑行时佩戴安全头盔仍是保障自身安全的重要措施 [3]。\n\n参考资料：\n[1] 在深圳经济特区内，驾驶非机动车驾驶人和乘坐人不带头盔上路会被处罚吗？ 来源：深圳市公安局交通管理局，2023-08-30\n[2] 深圳市电动自行车管理规定（试行） 来源：深圳市司法局，2021-05-18\n[3] 当随意开车门碰上电动车随意通行，意外产生…… 来源：深圳市公安局交通警察局，2024-07-22",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳经济特区内，驾驶非机动车驾驶人和乘坐人不带头盔上路会被处罚吗？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10804964.html",
+          "publish_date": "2023-08-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/行人与非机动车",
+          "score": 0.9150674606655151
+        },
+        {
+          "index": 2,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "source_org": "深圳市司法局",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "publish_date": "2021-05-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/基础管理规定",
+          "score": 0.7836232396495121
+        },
+        {
+          "index": 3,
+          "title": "当随意开车门碰上电动车随意通行，意外产生……",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/JTAQ/DXAL/content/post_11450973.html",
+          "publish_date": "2024-07-22",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "典型事故案例/违法诱因事故",
+          "score": 0.7420402400190886
+        }
+      ]
+    },
+    {
+      "case_id": "life-0302",
+      "question": "请问在深圳，骑电动车带人没戴头盔被拦了怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.8,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《深圳市电动自行车管理规定（试行）》，电动自行车驾驶人或乘坐人未佩戴安全头盔的，由市公安交管部门责令其改正，对驾驶人处二百元罚款 [1][2]。您描述的“骑电动车带人没戴头盔”情形，属于乘坐人未佩戴安全头盔，依法会对驾驶人处以二百元罚款。\n\n被交警拦下后，您应当配合现场执法，按要求接受处罚并立即改正违法行为。需要注意的是，该规定并未因乘坐人未戴头盔而免除驾驶人的责任，罚款对象明确为驾驶人本人 [1][2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳经济特区内，驾驶非机动车驾驶人和乘坐人不带头盔上路会被处罚吗？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10804964.html",
+          "publish_date": "2023-08-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/行人与非机动车",
+          "score": 0.9065021677716605
+        },
+        {
+          "index": 2,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "source_org": "深圳市司法局",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "publish_date": "2021-05-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/基础管理规定",
+          "score": 0.8023843693364785
+        }
+      ]
+    },
+    {
+      "case_id": "life-0303",
+      "question": "请问在深圳，电动自行车加装彩灯上路会被处罚吗？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.4,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据《深圳经济特区道路交通安全违法行为处罚条例（2019修正）》第二章第九条规定，驾驶加装不符合国家技术标准的灯光装置的非机动车上道路行驶的，处五百元罚款，并由公安机关交通管理部门依法收缴加装的装置 [1]。因此，在深圳，电动自行车加装不符合国家技术标准的彩灯上路，会被处以罚款并收缴装置。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "如今深圳的电动自行车越来越多，有些年轻人为了追赶潮流、彰显个性，驾驶加装了一些“炫酷”却不符合国家技术标准的彩灯的电动自行车上路。请问交警要怎么处罚？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10684181.html",
+          "publish_date": "2023-06-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/改装管理",
+          "score": 0.9256703702758471
+        }
+      ]
+    },
+    {
+      "case_id": "life-0304",
+      "question": "请问在深圳，电动车改装电池还能上牌吗？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.8,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据深圳市现行规定，电动车改装电池后无法办理上牌。\n\n1. 合规上牌的核心条件之一是车辆必须与出厂合格证完全一致，无任何改装。官方已明确，加装、更换大容量电池等改装行为会导致车辆不合规，无法正常上路 [2]。\n2. 现行有效的《深圳市公安局交通管理局电动自行车登记实施办法》（深公交规〔2025〕3号，有效期至2026年7月31日）规范了登记管理工作，上牌车辆须符合国家标准 [3]。\n3. 此外，《深圳市电动自行车管理规定（试行）》也明确禁止对销售后的电动自行车加装、改装蓄电池等动力装置，或更换不符合国家标准的蓄电池 [5]。\n\n因此，改装过电池的电动自行车属于不合规车辆，一律无法上牌。请务必购买并保持车辆原厂合规状态。",
+      "sources": [
+        {
+          "index": 2,
+          "title": "重要提醒，购买电动自行车须合规，这几类车辆一律无法上牌",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12692/post_12692155.html",
+          "publish_date": "2026-03-19",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/电动自行车新国标",
+          "score": 0.8130668916549156
+        },
+        {
+          "index": 3,
+          "title": "深圳市公安局交通管理局电动自行车登记实施办法",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12286620.html",
+          "publish_date": "2025-07-18",
+          "effective_date": "2025-08-01",
+          "expire_date": "2026-07-31",
+          "status": "现行",
+          "category": "时效性更新库/现行更新",
+          "score": 0.7607030639202065
+        },
+        {
+          "index": 5,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "source_org": "深圳市司法局",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "publish_date": "2021-05-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/基础管理规定",
+          "score": 0.7348784540347617
+        }
+      ]
+    },
+    {
+      "case_id": "life-0305",
+      "question": "请问在深圳，买了不合规电动自行车能不能登记？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.8,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据深圳市现行规定，不合规的电动自行车不能登记上牌。\n\n具体依据如下：\n\n1. 登记的基本前提是车辆必须合规。根据《深圳市电动自行车管理规定（试行）》，市公安交管部门只对符合国家现行《电动自行车安全技术规范》规定，且具备强制性认证证书及产品合格证的电动自行车予以登记 [1]。\n\n2. 深圳市公安局发布的官方提醒明确指出，车辆合规才能顺利上牌，不合规车辆一律无法上牌 [4]。合规车辆必须同时满足新国标（GB 17761—2024）的技术要求（如最高车速≤25km/h、蓄电池电压≤48V等），具备CCC强制性认证，且与出厂合格证完全一致，无任何改装、解码 [4]。\n\n3. 当前有效的《深圳市公安局交通管理局电动自行车登记实施办法》（深公交规〔2025〕3号）自2025年8月1日起施行，有效期至2026年7月31日 [3]。该办法作为具体登记规范，其执行基础仍是车辆须符合国家相关标准。\n\n因此，如果您购买的电动自行车不符合上述合规要求，将无法办理登记上牌手续。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "source_org": "深圳市司法局",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "publish_date": "2021-05-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/基础管理规定",
+          "score": 0.8779418437738777
+        },
+        {
+          "index": 3,
+          "title": "深圳市公安局交通管理局电动自行车登记实施办法",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12286620.html",
+          "publish_date": "2025-07-18",
+          "effective_date": "2025-08-01",
+          "expire_date": "2026-07-31",
+          "status": "现行",
+          "category": "时效性更新库/现行更新",
+          "score": 0.8707021763872705
+        },
+        {
+          "index": 4,
+          "title": "重要提醒，购买电动自行车须合规，这几类车辆一律无法上牌",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12692/post_12692155.html",
+          "publish_date": "2026-03-19",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/电动自行车新国标",
+          "score": 0.8310139005330043
+        }
+      ]
+    },
+    {
+      "case_id": "life-0306",
+      "question": "请问在深圳，深圳电动自行车怎么上牌？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.6,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据深圳市现行规定，办理电动自行车登记上牌，主要依据《深圳市公安局交通管理局电动自行车登记实施办法》（深公交规〔2025〕3号），该办法自2025年8月1日起施行，有效期至2026年7月31日 [1][3]。\n\n1. 办理方式：可以通过市公安局交通管理局设立的登记办理点、互联网线上办理或便民代办服务点等方式申请 [1]。\n2. 所需材料：申请登记时，需要提交车辆出厂证明、合格证明或者进口凭证，以及法律、法规规定的其他证明、凭证。如果委托代理人申请，还需提交委托书及受委托人的身份证明 [1]。\n3. 办理流程：受理申请后，交通管理局会在三日内对材料的真实性、合法性、有效性进行审查，并对电动自行车进行查验。符合条件的，会发放全市统一式样的号牌、行驶证和电子登记证，号牌应当按要求安装在车辆后方指定位置 [1]。\n4. 其他要求：办理点会公布登记条件、程序、号牌收费标准等事项，并可能通过“线上+线下”方式对车主进行道路交通安全和消防安全教育 [1]。\n\n请注意，当前日期为2026年4月29日，上述《登记实施办法》仍在有效期内。如需了解更具体的线上办理渠道或材料细节，建议通过“深圳交警”官方平台查询或前往登记办理点咨询。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "深圳市公安局交通管理局电动自行车登记实施办法",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12286620.html",
+          "publish_date": "2025-07-18",
+          "effective_date": "2025-08-01",
+          "expire_date": "2026-07-31",
+          "status": "现行",
+          "category": "时效性更新库/现行更新",
+          "score": 0.8960322660925997
+        },
+        {
+          "index": 3,
+          "title": "《深圳市公安局交通管理局电动自行车登记实施办法》的政策解读",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12287147.html",
+          "publish_date": "2025-07-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "时效性更新库/现行更新",
+          "score": 0.8558551128691728
+        }
+      ]
+    },
+    {
+      "case_id": "life-0307",
+      "question": "请问在深圳，电动车改了速度还能正常骑吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.4,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据深圳现行规定，电动车改了速度不能正常骑，属于违法行为。\n\n1. 禁止对销售后的电动自行车实施拆除或者改动限速处理装置的行为 [4]。\n2. 驾驶改装、加装动力装置的非机动车上道路行驶的，处五百元罚款，并由公安机关交通管理部门依法收缴改装、加装的装置 [1]。\n3. 在本市行政区域禁止驾驶不符合国家安全技术规范等规定的电动自行车 [3]。\n\n因此，改动限速装置后上路，不仅面临罚款和装置被收缴，车辆本身也不符合上路要求。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "如今深圳的电动自行车越来越多，有些年轻人为了追赶潮流、彰显个性，驾驶加装了一些“炫酷”却不符合国家技术标准的彩灯的电动自行车上路。请问交警要怎么处罚？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10684181.html",
+          "publish_date": "2023-06-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/改装管理",
+          "score": 0.7897347948831205
+        },
+        {
+          "index": 3,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "source_org": "深圳市司法局",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "publish_date": "2021-05-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/基础管理规定",
+          "score": 0.7294214390576047
+        },
+        {
+          "index": 4,
+          "title": "禁止对销售后的电动自行车实施下列行为。",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12459757.html",
+          "publish_date": "2025-10-28",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/改装管理",
+          "score": 0.7217997871330374
+        }
+      ]
+    },
+    {
+      "case_id": "life-0308",
+      "question": "请问在深圳，门店帮我改装电动车出事故会不会有责任？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.4,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据深圳交警部门现行规定及最新执法实践，门店帮你改装电动车，一旦发生事故，门店经营者是会被追究事故责任的。\n\n具体依据和责任认定逻辑如下：\n\n1.  **门店非法改装行为明确被禁止**：根据《深圳市电动自行车管理规定（试行）》，禁止对销售后的电动自行车实施加装、改装动力装置，以及拆除或者改动限速处理装置等行为 [3][4]。驾驶此类改装车辆上路，驾驶人会被处以五百元罚款并收缴改装装置 [2]。\n\n2.  **门店可被纳入事故定责**：深圳交警已建立将非法改装门店纳入事故责任认定的机制。如果事故调查确认车辆存在非法改装，且该改装与事故的发生有因果关系，交警会依法认定门店经营者的责任 [1]。\n\n3.  **已有实际处罚案例**：2026年2月8日，深圳宝安区一起电动自行车碰撞行人事故中，经调查，涉事车辆由一家车行违法解除了限速系统。最终，交警认定门店经营者承担事故的次要责任，并对其处以行政拘留 [1]。该案例表明，门店的非法改装行为会被视为事故发生的过错原因之一，从而承担法律后果。\n\n因此，门店为你改装电动车不仅违法，而且一旦发生事故，门店经营者将面临被追责、承担事故赔偿责任乃至行政拘留的风险。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "深圳交警办理全省首例电动自行车非法改装门店纳入事故定责",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/szsgajjtjcjwzgkml/szsgajjtjcjwzgkml/qt/gzdt/content/post_12699744.html",
+          "publish_date": "2026-03-25",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "典型事故案例/本地典型案例",
+          "score": 0.9972035130446983
+        },
+        {
+          "index": 2,
+          "title": "如今深圳的电动自行车越来越多，有些年轻人为了追赶潮流、彰显个性，驾驶加装了一些“炫酷”却不符合国家技术标准的彩灯的电动自行车上路。请问交警要怎么处罚？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10684181.html",
+          "publish_date": "2023-06-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/改装管理",
+          "score": 0.8335304640749263
+        },
+        {
+          "index": 3,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "source_org": "深圳市司法局",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "publish_date": "2021-05-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/基础管理规定",
+          "score": 0.7473256587093637
+        },
+        {
+          "index": 4,
+          "title": "禁止对销售后的电动自行车实施下列行为。",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12459757.html",
+          "publish_date": "2025-10-28",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/改装管理",
+          "score": 0.7163315453354923
+        }
+      ]
+    },
+    {
+      "case_id": "life-0309",
+      "question": "请问在深圳，买电动自行车要注意哪些合规要求？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.8,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据深圳市现行规定，购买电动自行车时需注意以下合规要求：\n\n1. 车辆必须符合国家标准，即现行《电动自行车安全技术规范》（GB 17761—2024），且具备强制性产品认证（CCC认证）证书及产品合格证 [1][2]。\n2. 车辆具体技术参数须满足：最高设计车速不超过25km/h；整车质量（含电池）铅酸电池车型不超过63kg，其他电池车型不超过55kg；蓄电池标称电压不超过48V；电动机额定连续输出功率不超过400W [2]。\n3. 购买的车辆必须与出厂合格证完全一致，不得有任何改装或解码行为。禁止对车辆实施加装、改装电动机和蓄电池等动力装置，或更换不符合国家标准的动力装置 [1][2]。\n4. 注意区分电动自行车与电动摩托车。电动轻便摩托车和电动摩托车均属于机动车，在深圳区域禁行，若购买此类车辆将无法上牌且上路会涉嫌违法 [2]。\n5. 电动自行车实行登记制度，经市公安机关交通管理部门登记后，方可上道路行驶。只有符合上述条件的车辆才能办理登记上牌 [1][2]。\n\n请选择合规门店购买合规车辆，及时办理登记上牌手续，不购买超标车、不改装车辆 [2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "source_org": "深圳市司法局",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "publish_date": "2021-05-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/基础管理规定",
+          "score": 0.925950544591639
+        },
+        {
+          "index": 2,
+          "title": "重要提醒，购买电动自行车须合规，这几类车辆一律无法上牌",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12692/post_12692155.html",
+          "publish_date": "2026-03-19",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/电动自行车新国标",
+          "score": 0.895302838364635
+        }
+      ]
+    },
+    {
+      "case_id": "life-0310",
+      "question": "请问在深圳，电动自行车登记依据是什么？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.4,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "在深圳，电动自行车登记的主要依据是《深圳市电动自行车管理规定（试行）》和《深圳市公安局交通管理局电动自行车登记实施办法》。\n\n1.  **基础管理规定**：《深圳市电动自行车管理规定（试行）》第十一条明确规定，电动自行车实行登记制度，经市公安交管部门登记后，方可上道路行驶，并授权市公安交管部门另行制定具体登记办法 [2]。\n2.  **具体实施办法**：根据上述授权，深圳市公安局交通管理局制定了《深圳市公安局交通管理局电动自行车登记实施办法》（深公交规〔2025〕3号），该办法自2025年8月1日起施行，有效期至2026年7月31日，详细规定了登记工作的具体实施 [1][3]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "深圳市公安局交通管理局电动自行车登记实施办法",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12286620.html",
+          "publish_date": "2025-07-18",
+          "effective_date": "2025-08-01",
+          "expire_date": "2026-07-31",
+          "status": "现行",
+          "category": "时效性更新库/现行更新",
+          "score": 0.9803078132839529
+        },
+        {
+          "index": 2,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "source_org": "深圳市司法局",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "publish_date": "2021-05-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/基础管理规定",
+          "score": 0.925652361453849
+        },
+        {
+          "index": 3,
+          "title": "《深圳市公安局交通管理局电动自行车登记实施办法》的政策解读",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12287147.html",
+          "publish_date": "2025-07-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "时效性更新库/现行更新",
+          "score": 0.9010115355644007
+        }
+      ]
+    },
+    {
+      "case_id": "life-0311",
+      "question": "请问在深圳，电动平衡车可以上机动车道吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳现行法规，电动平衡车不得在机动车道内使用。\n\n依据《深圳经济特区道路交通安全违法行为处罚条例》第八条第二款，在机动车道内使用滑板、电动平衡车、旱冰鞋等工具或设备的，处一百元罚款 [1][3]。该条款将电动平衡车使用者按行人通行规则进行约束，并明确禁止其在机动车道内使用。\n\n因此，电动平衡车不具备上机动车道行驶的路权，违者将面临罚款处罚。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "驾驶电动平衡车不小心驶入机动车道会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11979062.html",
+          "publish_date": "2025-01-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.9110231512240133
+        },
+        {
+          "index": 3,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "source_org": "广东省人民政府门户网站（来源：广东人大网）",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "publish_date": "2024-09-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.765418931922099
+        }
+      ]
+    },
+    {
+      "case_id": "life-0312",
+      "question": "请问在深圳，我骑平衡车进机动车道会不会被罚？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《深圳经济特区道路交通安全违法行为处罚条例》（2019年修正）第八条第二款规定，在机动车道内使用电动平衡车等工具或设备的，处一百元罚款 [1]。因此，您在深圳骑平衡车进入机动车道会被处罚。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "驾驶电动平衡车不小心驶入机动车道会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11979062.html",
+          "publish_date": "2025-01-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.9310114234486012
+        }
+      ]
+    },
+    {
+      "case_id": "life-0313",
+      "question": "请问在深圳，深圳电动平衡车能不能当交通工具上路？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据您提供的官方依据，深圳电动平衡车不能作为交通工具在道路上行驶。\n\n具体规定和解释如下：\n\n1. 电动平衡车不被视为非机动车或机动车，不具备上路行驶的路权。在道路上使用电动平衡车的行为，会被按照行人违反道路通行规定进行管理。\n\n2. 如果您在机动车道内使用电动平衡车，将面临更严厉的处罚。根据《深圳经济特区道路交通安全违法行为处罚条例》（2019年修正）第八条第二款，在机动车道内使用滑板、电动平衡车、旱冰鞋等工具或者设备的，处一百元罚款 [2]。\n\n3. 此外，电动自行车等非机动车实行登记制度，经市公安局交通管理局登记后，方可上道路行驶 [4][5]。电动平衡车不属于电动自行车，无法办理登记，这也从侧面印证了其不能作为交通工具上路。\n\n综上，电动平衡车在深圳不具备合法的交通工具身份，不能在机动车道、非机动车道或人行道上作为代步工具使用。即使在非机动车道或人行道上使用，也可能因违反行人通行规定而受到警告或罚款。",
+      "sources": [
+        {
+          "index": 2,
+          "title": "驾驶电动平衡车不小心驶入机动车道会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11979062.html",
+          "publish_date": "2025-01-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.8220904625594359
+        },
+        {
+          "index": 4,
+          "title": "关于对电动自行车等非机动车实施通行管理措施的通告",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12694/post_12694657.html",
+          "publish_date": "2026-03-20",
+          "effective_date": "2026-04-01",
+          "expire_date": "2026-09-30",
+          "status": "现行",
+          "category": "时效性更新库/现行更新",
+          "score": 0.7265847441524729
+        },
+        {
+          "index": 5,
+          "title": "深圳市公安局交通管理局电动自行车登记实施办法",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12286620.html",
+          "publish_date": "2025-07-18",
+          "effective_date": "2025-08-01",
+          "expire_date": "2026-07-31",
+          "status": "现行",
+          "category": "时效性更新库/现行更新",
+          "score": 0.7015537595881792
+        }
+      ]
+    },
+    {
+      "case_id": "life-0314",
+      "question": "请问在深圳，深圳摩托车现在还能上路吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市公安局交通管理局发布的现行通告，自2026年1月1日起至2028年12月31日，深圳大部分区域和道路全天24小时禁止摩托车行驶。\n\n具体禁行范围如下：\n1. 福田、罗湖、南山、盐田、宝安、龙岗、龙华、坪山、光明区内的所有道路，除107国道（北起莞深交界处，南至新桥立交）和坪山大道（东起惠深交界处，西至白石路）外，每日0时至24时禁止摩托车行驶 [1]。\n2. 大鹏新区内的所有道路，除坪西路、鹏飞路、葵鹏路、南西路、海滨路、同富路、坪葵路、盐葵路外，每日0时至24时禁止摩托车行驶 [1]。\n\n不受上述禁行措施限制的摩托车包括：从事公共设施抢修、警用巡逻所使用的摩托车，经市残联备案的残疾人机动轮椅车，以及按照有关规定注册登记、纳入特种行业备案管理的摩托车 [1][2]。\n\n违反通告规定的，将按照道路交通管理法律法规予以处罚 [1]。\n\n请注意，即使是在上述允许通行的路段，仍需遵守现场的交通标志标线及交警指挥。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+          "publish_date": "2025-12-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "时效性更新库/现行更新",
+          "score": 0.9402432569522149
+        },
+        {
+          "index": 2,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "publish_date": "2025-12-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "时效性更新库/现行更新",
+          "score": 0.9068309207470592
+        }
+      ]
+    },
+    {
+      "case_id": "life-0315",
+      "question": "请问在深圳，深圳哪些路禁止摩托车行驶？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市公安局交通管理局于2025年12月18日发布的《关于禁止摩托车在部分道路行驶的通告》（自2026年1月1日起至2028年12月31日有效），深圳禁止摩托车行驶的道路范围如下 [1]：\n\n1. 福田、罗湖、南山、盐田、宝安、龙岗、龙华、坪山、光明区内的道路，除107国道（北起莞深交界处，南至新桥立交）和坪山大道（东起惠深交界处，西至白石路）以外，其他所有道路每日0时至24时禁止摩托车行驶 [1]。\n2. 大鹏新区内的道路，除坪西路、鹏飞路、葵鹏路、南西路、海滨路、同富路、坪葵路、盐葵路以外，其他所有道路每日0时至24时禁止摩托车行驶 [1]。\n\n需要特别说明的是，上述禁行范围不包含从事公共设施抢修、警用巡逻所使用的摩托车、经市残联备案的残疾人机动轮椅车，以及按规定注册登记并纳入特种行业备案管理的摩托车 [1]。违反通告规定的，将按道路交通管理法律法规予以处罚 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+          "publish_date": "2025-12-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "时效性更新库/现行更新",
+          "score": 1.006437067260264
+        }
+      ]
+    },
+    {
+      "case_id": "life-0316",
+      "question": "请问在深圳，外地摩托车能不能进深圳市区？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市现行有效的摩托车禁行通告，外地摩托车在深圳市区绝大多数道路全天禁止行驶。\n\n具体规定如下：福田、罗湖、南山、盐田、宝安、龙岗、龙华、坪山、光明区内的道路，除107国道（北起莞深交界处，南至新桥立交）和坪山大道（东起惠深交界处，西至白石路）以外，其他所有道路每日0时至24时禁止摩托车（含二轮、正三轮、侧三轮摩托车等）行驶 [1]。该通告未区分本地或外地号牌摩托车，因此外地摩托车同样适用上述禁行规定。\n\n本通告有效期自2026年1月1日起至2028年12月31日 [2]。当前日期2026年4月29日在此有效期内。\n\n需要特别说明的是，上述规定仅明确了禁止摩托车行驶的道路范围，并未设置针对外地摩托车的通行证申请渠道。知识库中提供的非深号牌车辆通行证申请指引仅适用于载客汽车，不适用于摩托车 [3][4]。\n\n因此，外地摩托车在深圳市区（上述各区除107国道和坪山大道外的所有道路）禁止通行。即使在未明确列入禁行的107国道和坪山大道，仍需遵守现场交通标志标线和交警指挥。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+          "publish_date": "2025-12-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "时效性更新库/现行更新",
+          "score": 0.8901024662170076
+        },
+        {
+          "index": 2,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "publish_date": "2025-12-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "时效性更新库/现行更新",
+          "score": 0.8182982429066571
+        },
+        {
+          "index": 3,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "publish_date": "2025-09-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.7737238025536493
+        },
+        {
+          "index": 4,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "publish_date": "2026-04-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.7462766844041148
+        }
+      ]
+    },
+    {
+      "case_id": "life-0317",
+      "question": "请问在深圳，摩托车禁行通告现在还有效吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市公安局交通管理局发布的通告，该摩托车禁行通告目前有效。\n\n通告明确，自2026年1月1日起至2028年12月31日有效 [1][2]。当前日期为2026年4月29日，处于通告的有效期内。\n\n禁行范围包括福田、罗湖、南山、盐田、宝安、龙岗、龙华、坪山、光明区内的道路，除107国道（北起莞深交界处，南至新桥立交）、坪山大道（东起惠深交界处，西至白石路）以外，其他所有道路每日0时至24时禁止摩托车行驶；大鹏新区内的道路，除坪西路、鹏飞路、葵鹏路、南西路、海滨路、同富路、坪葵路、盐葵路以外，其他所有道路每日0时至24时禁止摩托车行驶 [1]。从事公共设施抢修、警用巡逻所使用的摩托车、经市残联备案的残疾人机动轮椅车，以及按规定注册登记并纳入特种行业备案管理的车辆，不受上述禁行措施限制 [1][2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+          "publish_date": "2025-12-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "时效性更新库/现行更新",
+          "score": 0.984837440257705
+        },
+        {
+          "index": 2,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "publish_date": "2025-12-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "时效性更新库/现行更新",
+          "score": 0.8857109811327811
+        }
+      ]
+    },
+    {
+      "case_id": "life-0318",
+      "question": "请问在深圳，我骑摩托车去深圳会不会被限行？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市现行有效的摩托车禁行通告，您骑摩托车进入深圳会受到严格的限行管理。\n\n具体规定如下：\n\n1. 在福田、罗湖、南山、盐田、宝安、龙岗、龙华、坪山、光明区内的道路，除107国道（北起莞深交界处，南至新桥立交）和坪山大道（东起惠深交界处，西至白石路）以外，其他所有道路每日0时至24时禁止摩托车行驶 [1][2]。\n2. 在大鹏新区内的道路，除坪西路、鹏飞路、葵鹏路、南西路、海滨路、同富路、坪葵路、盐葵路以外，其他所有道路每日0时至24时禁止摩托车行驶 [2]。\n3. 该通告自2026年1月1日起至2028年12月31日有效 [2]。\n\n因此，您不能将摩托车驶入上述禁行区域内的绝大部分道路。即使是在允许通行的少数路段，也仍需遵守交通标志标线和现场交警的指挥。违反通告规定的，将按照道路交通管理法律法规予以处罚 [2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+          "publish_date": "2025-12-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "时效性更新库/现行更新",
+          "score": 0.9543475047992476
+        },
+        {
+          "index": 2,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "publish_date": "2025-12-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "时效性更新库/现行更新",
+          "score": 0.9225052687575513
+        }
+      ]
+    },
+    {
+      "case_id": "life-0319",
+      "question": "请问在深圳，危险品运输车在深圳哪些路不能走？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市公安局交通管理局发布的现行通告，危险货物运输车辆在深圳的禁行道路及时间如下：\n\n1. 每天0时至24时，禁止在全市长隧道、特长隧道通行 [1]。\n2. 每天0时至24时，禁止在外环高速长圳收费站出口东转南匝道上通行 [1]。\n3. 每天1时至6时，禁止非深圳核发号牌的危险货物运输车辆在全市除高速公路以外的所有道路通行 [1]。\n4. 此外，还需遵守广东省关于全省高速公路每天0时至6时禁止危险货物运输车辆通行的措施 [1]。\n\n上述措施依据《关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告》，自2025年10月31日起施行，有效期至2026年10月30日 [1]。通行时仍需注意遵守具体限行区域、交通标志标线及现场交警指挥。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+          "publish_date": "2025-10-26",
+          "effective_date": "2025-10-31",
+          "expire_date": "2026-10-30",
+          "status": "现行",
+          "category": "通行规则细则/危险货物运输车辆",
+          "score": 0.8850661222455936
+        }
+      ]
+    },
+    {
+      "case_id": "life-0320",
+      "question": "请问在深圳，深圳危险货物运输车辆今天限行吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据您提供的信息，今天是2026年4月29日，星期三，属于工作日。\n\n关于深圳危险货物运输车辆今天的限行情况，依据现行有效的官方通告，回答如下：\n\n1. 全天限行路段：根据通告，每天0时至24时，禁止危险货物运输车辆在全市长隧道、特长隧道，以及外环高速长圳收费站出口东转南匝道上通行 [1]。\n2. 非深圳号牌车辆限行：每天1时至6时，禁止非深圳核发号牌的危险货物运输车辆在全市除高速公路以外的所有道路通行 [1]。当前时间13:36，不在该时段内，因此非深圳号牌车辆目前不受此项限制。\n3. 高速公路凌晨禁行：根据通告要求，危险货物运输车辆还需遵守广东省关于全省高速公路每天0时至6时禁止通行的规定 [1]。当前时间不在该时段内，因此目前不受此项限制。\n\n综上，在您提问的当前时刻（13:36），危险货物运输车辆在深圳可以通行，但必须避开上述全天禁行的长隧道、特长隧道及指定匝道 [1]。同时，所有通行车辆仍需遵守现场交通标志标线和交警指挥。\n\n请注意，本回答依据的通告有效期至2026年10月30日 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+          "publish_date": "2025-10-26",
+          "effective_date": "2025-10-31",
+          "expire_date": "2026-10-30",
+          "status": "现行",
+          "category": "通行规则细则/危险货物运输车辆",
+          "score": 0.9066092103285752
+        }
+      ]
+    },
+    {
+      "case_id": "life-0321",
+      "question": "请问在深圳，危险货物运输车夜间可以进深圳市区吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市公安局交通管理局发布的通告，危险货物运输车辆在深圳市区夜间通行需遵守以下规定：\n\n1. 每天1时至6时，禁止非深圳核发号牌的危险货物运输车辆在全市除高速公路以外的所有道路通行 [1]。\n2. 每天0时至24时，禁止危险货物运输车辆在全市长隧道、特长隧道通行 [1]。\n3. 每天0时至6时，全省高速公路禁止危险货物运输车辆通行 [1]。\n\n因此，对于非深圳核发号牌的危险货物运输车，每天1时至6时禁止进入深圳市区（高速公路除外）。对于深圳核发号牌的危险货物运输车，该通告未在1时至6时时段对其在市区道路通行作出普遍性禁止规定，但仍需遵守长隧道、特长隧道全天禁行以及全省高速公路0时至6时禁行的规定，并服从具体限行区域、交通标志标线和现场交警指挥。\n\n以上规定依据自2025年10月31日起施行的通告，有效期至2026年10月30日 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+          "publish_date": "2025-10-26",
+          "effective_date": "2025-10-31",
+          "expire_date": "2026-10-30",
+          "status": "现行",
+          "category": "通行规则细则/危险货物运输车辆",
+          "score": 0.7814462984947256
+        }
+      ]
+    },
+    {
+      "case_id": "life-0322",
+      "question": "请问在深圳，危险品车走高速和市区道路有什么限制？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市现行有效的交通管理通告，危险货物运输车辆在高速和市区道路的通行限制如下：\n\n1.  **高速公路通行限制**\n    根据深圳市通告，危险货物运输车辆除需遵守本市规定外，还需遵守广东省关于全省高速公路每天0时至6时禁止危险货物运输车辆通行的措施 [1]。此外，深圳市部分高速公路路段有额外限制，例如外环高速长圳收费站出口东转南匝道全天24小时禁行 [1]。\n\n2.  **市区道路通行限制**\n    *   **非深圳号牌车辆**：每天1时至6时，禁止非深圳核发号牌的危险货物运输车辆在全市除高速公路以外的所有道路通行 [1]。\n    *   **长隧道及特长隧道**：每天0时至24时，禁止所有危险货物运输车辆在全市长隧道、特长隧道通行 [1]。\n    *   **其他货车限行路段**：危险货物运输车辆作为货车的一种，还需注意遵守深圳市对货车实施的限制通行措施。例如，深南大道、北环大道、滨海大道等多条市区主要道路全天24小时禁止大型货车驶入 [2]。危险货物运输车辆若属于大型货车，则同样受此限制。\n\n3.  **特别提醒**\n    *   以上所有限制均基于现行通告，有效期至2026年10月30日 [1]。\n    *   车辆在深圳通行时，除遵守上述通告外，还必须遵守交通标志标线及现场交警的指挥。\n    *   违反限行规定，例如运输危险化学品未经批准进入限制通行区域，将面临相应的行政处罚 [3]。\n\n请注意，当前日期为2026年4月29日，上述通告均在有效期内。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+          "publish_date": "2025-10-26",
+          "effective_date": "2025-10-31",
+          "expire_date": "2026-10-30",
+          "status": "现行",
+          "category": "通行规则细则/危险货物运输车辆",
+          "score": 0.8588933605001563
+        },
+        {
+          "index": 2,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "publish_date": "2025-11-23",
+          "effective_date": "2025-11-25",
+          "expire_date": "2026-11-24",
+          "status": "现行",
+          "category": "通行规则细则/货车通行",
+          "score": 0.7152126954681918
+        },
+        {
+          "index": 3,
+          "title": "道路交通安全违法行为记分管理办法",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712880.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.7066649934495768
+        }
+      ]
+    },
+    {
+      "case_id": "life-0323",
+      "question": "请问在深圳，深圳货车今天哪里限行？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据您提供的官方依据，今天是2026年4月29日，星期三，属于工作日。关于深圳货车今天的限行区域，具体规定如下：\n\n1. 全天禁行路段（0时至24时）\n大型货车全天禁止驶入以下区域及道路，包括但不限于：\n跨区域：深南大道（沿河立交至南海立交段）、笋岗路、北环大道（龙珠立交至上步立交段）、侨香路（香莲立交至深云路段）、滨海大道、滨河大道等。\n罗湖区：罗沙路、人民公园路、沙湾路（东湖水厂至沙湾特检站段）等。\n福田区：泥岗路（黄木岗立交至红岭立交段）、皇岗路、梅观路、彩田路、福龙路（香环立交至南坪立交段）等。\n南山区：龙珠大道（北环大道至沙河西路段）、南海大道（港湾大道至北环大道段）、沙河西路（北环大道以南段）等。\n宝安区：宝安大道、机场南路主道全路段、领航高架桥等。\n此外，宝安区辅七路（辅三路-辅一路）全天禁止大货车驶入。[1][2]\n\n2. 早晚高峰禁行路段（7时至9时30分、17时至20时）\n大型货车在早晚高峰时段禁止驶入以下路段：\n罗湖区：文锦北路（洪湖立交以北段）、东晓路（布心路以北段）。\n南山区：沙河西路（北环大道至松白公路段）、南山大道（北环大道至东滨路段）、科苑路（北环大道至东滨路段）等。\n宝安区：凯成二路（107国道至宝安大道段）、辅一路（经一路-辅七路）。\n龙岗区：五和大道（张衡路至贝尔路）、教育中路（振兴路至龙岗大道）等。\n龙华区：观平路（观光路至环观南路段）、龙华大道（观光路至清泉路段）等。\n坪山区：锦绣路（翠景路至宝梓南路段）、兰竹西路（龙坪路至荷康路）等。\n光明区：民生大道、光明大街、光明大道（南光高速至松白路除外）。[1][2]\n\n3. 其他特定时段禁行\n7时至9时30分禁行：龙岗区张衡路禁止大型货车驶入。\n17时至20时禁行：宝安区德政路（东往西方向石岩外环路至捷家宝路段）禁止大型货车驶入。[1]\n\n4. 轻型多用途货车限行\n工作日7时至9时30分、17时至20时，轻型多用途货车禁止驶入福田区的红荔路、笋岗路、红岭路（含红岭北路、红岭中路、红岭南路）、上步路、皇岗路、彩田路、新洲路、香梅路。[1]\n\n请注意，以上限行规定不适用于执行任务的军车、警车、消防车、救护车、工程救险车。本通告所称大型货车指重型或中型货车、牵引车、专项作业车。所有限行措施仍需受具体限行区域现场的交通标志标线和交警指挥约束。[1][2]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "publish_date": "2025-11-23",
+          "effective_date": "2025-11-25",
+          "expire_date": "2026-11-24",
+          "status": "现行",
+          "category": "通行规则细则/货车通行",
+          "score": 0.9082370094877841
+        },
+        {
+          "index": 2,
+          "title": "关于在宝安区部分道路对大货车实施限制通行交通管理措施的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12535583.html",
+          "publish_date": "2025-12-07",
+          "effective_date": "2025-12-08",
+          "expire_date": "2026-12-07",
+          "status": "现行",
+          "category": "通行规则细则/货车通行",
+          "score": 0.8948763050626704
+        }
+      ]
+    },
+    {
+      "case_id": "life-0324",
+      "question": "请问在深圳，货车早晚高峰能不能进深圳市区？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.8,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市现行货车限行通告，货车在早晚高峰时段（通常指工作日7时至9时30分、17时至20时）能否进入深圳市区，需按车型和具体区域、路段区分，不能一概而论。\n\n1. 对于大型货车：\n   （1）每天7时至9时30分、17时至20时，禁止驶入罗湖区、南山区、宝安区、龙岗区、龙华区、坪山区、光明区指定的多条路段，例如南山区的沙河西路（北环大道至松白公路段）、科苑路（北环大道至东滨路段）等 [1]。\n   （2）每天7时至22时，禁止驶入多个围合区域内的所有道路，包括东起沿河路、西至沙河东路、南起春风高架桥/滨河大道/滨海大道/福强路/福荣路、北至布心路/泥岗路/北环大道（不含部分边界道路）的围合区域 [1]。\n   （3）此外，部分路段全天24小时禁止大型货车驶入，如深南大道（沿河立交至南海立交段）、北环大道（龙珠立交至上步立交段）、滨海大道、滨河大道等 [1]。\n\n2. 对于小型货车：\n   在工作日7时至9时30分、17时至20时，禁止驶入东起沿河路、西至沙河东路、南起春风高架桥/滨河大道/滨海大道/福强路、北至布心路/泥岗路/北环大道（均不含边界道路）的围合区域，以及罗湖区、福田区、南山区的部分指定路段 [1]。\n\n综上，货车在早晚高峰进入深圳市区受到严格限制，具体能否通行取决于车辆类型、具体时间和具体道路/区域。即使未明确列入上述禁行范围，仍需遵守现场交通标志标线和交警指挥。当前日期为2026年4月29日（星期三），属于工作日，上述工作日限行措施适用。本通告有效期至2026年11月24日 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "publish_date": "2025-11-23",
+          "effective_date": "2025-11-25",
+          "expire_date": "2026-11-24",
+          "status": "现行",
+          "category": "通行规则细则/货车通行",
+          "score": 0.8343084973456927
+        }
+      ]
+    },
+    {
+      "case_id": "life-0325",
+      "question": "请问在深圳，大货车进宝安哪些路有限制？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据您提供的信息，关于大货车在宝安区的限行道路，依据如下：\n\n1. 全天24小时禁止大货车驶入的路段：\n   宝安区辅七路（辅三路-辅一路）[1]。\n   宝安大道 [2]。\n   东方大道（田园路至松岗大道段）[2]。\n   楼岗大道（107国道至松岗大道段）[2]。\n   松明大道（107国道至松瑞路段）[2]。\n   政丰北路（白石厦大道至福洲大道段）[2]。\n   宝石西路 [2]。\n   宝石南路（青年路以北段）[2]。\n   宝石东路（羊台山工业路以西段）[2]。\n   领航高架桥 [2]。\n   空港八道 [2]。\n   海秀路（湖滨西路-新安西路）[2]。\n   新湖路（湖滨西路-新安西路）[2]。\n   机场南路主道全路段 [2]。\n   以及G4（广深高速）和G15（机荷高速）鹤州出口往航站楼方向匝道、机场南路G4（广深高速）鹤州入口往福田方向和广州方向匝道、机荷高速溪之谷收费站及进出口匝道 [2]。\n\n2. 每天7时至9时30分、17时至20时禁止大货车驶入的路段：\n   宝安区辅一路（经一路-辅七路）[1]。\n   宝安区凯成二路（107国道至宝安大道段）[2]。\n\n3. 每天7时至24时禁止大型货车驶入的路段：\n   宝安区新安五路（翻身路至建安一路段）[2]。\n   新安一路（107国道至翻身路段）[2]。\n   新安二路（107国道至建安一路段）[2]。\n   红湖路（燕罗路-广田路）[2]。\n   青年路（宝石南路-洲石路）[2]。\n   海城路（宝安大道-宝源路）[2]。\n   金海路（兴业路-宝安大道）[2]。\n\n4. 每天17时至20时禁止大型货车驶入的路段：\n   宝安区德政路（东往西方向石岩外环路至捷家宝路段）[2]。\n\n请注意，以上限行规定不适用于执行任务的军车、警车、消防车、救护车、工程救险车 [1]。此外，即使未在上述禁止路段列表中，车辆仍需遵守具体限行区域、交通标志标线及现场交警的指挥。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "关于在宝安区部分道路对大货车实施限制通行交通管理措施的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12535583.html",
+          "publish_date": "2025-12-07",
+          "effective_date": "2025-12-08",
+          "expire_date": "2026-12-07",
+          "status": "现行",
+          "category": "通行规则细则/货车通行",
+          "score": 0.9762163598967148
+        },
+        {
+          "index": 2,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "publish_date": "2025-11-23",
+          "effective_date": "2025-11-25",
+          "expire_date": "2026-11-24",
+          "status": "现行",
+          "category": "通行规则细则/货车通行",
+          "score": 0.9189995955242035
+        }
+      ]
+    }
+  ]
+}

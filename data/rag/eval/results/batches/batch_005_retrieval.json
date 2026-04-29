@@ -1,0 +1,1322 @@
+{
+  "summary": {
+    "total_cases": 25,
+    "scored_cases": 25,
+    "out_of_scope_cases": 0,
+    "top_k": 5,
+    "use_vector": true,
+    "use_rerank": true,
+    "workers": 25,
+    "recall_at_1": 0.96,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 0.98,
+    "avg_source_group_coverage": 1.0,
+    "full_source_group_hit_rate": 1.0,
+    "miss_count": 0,
+    "elapsed_seconds": 22.156,
+    "avg_latency_seconds": 0.886
+  },
+  "results": [
+    {
+      "case_id": "life-0101",
+      "question": "不避让救护车、警车、消防车会被处罚吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2023-07-31__szjj__10748917__在深圳经济特区内，驾驶机动车没有避让正在执行任务救护车、警车、消防车，会被处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10748917.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "在深圳经济特区内，驾驶机动车没有避让正在执行任务救护车、警车、消防车，会被处罚吗？",
+          "document_id": "2023-07-31__szjj__10748917__在深圳经济特区内，驾驶机动车没有避让正在执行任务救护车、警车、消防车，会被处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10748917.html",
+          "score": 0.938468
+        },
+        {
+          "rank": 2,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.877403
+        },
+        {
+          "rank": 3,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.786928
+        },
+        {
+          "rank": 4,
+          "title": "关于印发《深圳市道路交通安全违法行为行政处罚裁量基准》的通知",
+          "document_id": "2025-04-18__szga__12134359__关于印发深圳市道路交通安全违法行为行政处罚裁量基准的通知",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12134359.html",
+          "score": 0.739445
+        },
+        {
+          "rank": 5,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.716389
+        }
+      ]
+    },
+    {
+      "case_id": "life-0102",
+      "question": "避让消防车产生交通违法记录能不能申请处理？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2023-07-31__szjj__10748917__在深圳经济特区内，驾驶机动车没有避让正在执行任务救护车、警车、消防车，会被处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10748917.html",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.858905
+        },
+        {
+          "rank": 2,
+          "title": "在深圳经济特区内，驾驶机动车没有避让正在执行任务救护车、警车、消防车，会被处罚吗？",
+          "document_id": "2023-07-31__szjj__10748917__在深圳经济特区内，驾驶机动车没有避让正在执行任务救护车、警车、消防车，会被处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10748917.html",
+          "score": 0.851232
+        },
+        {
+          "rank": 3,
+          "title": "道路交通安全违法行为处理程序规定",
+          "document_id": "2021-12-25__govcn__5712868__道路交通安全违法行为处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712868.htm",
+          "score": 0.662403
+        },
+        {
+          "rank": 4,
+          "title": "驾驶证被依法扣押后能申请补发吗？",
+          "document_id": "2026-02-20__szjj__12633743__驾驶证被依法扣押后能申请补发吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633743.html",
+          "score": 0.620935
+        },
+        {
+          "rank": 5,
+          "title": "道路交通安全违法行为记分管理办法",
+          "document_id": "2021-12-27__govcn__5712880__道路交通安全违法行为记分管理办法",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712880.htm",
+          "score": 0.605483
+        }
+      ]
+    },
+    {
+      "case_id": "life-0103",
+      "question": "开车手持手机打电话会被处罚吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2024-09-30__szjj__11577543__我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11577543.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+          "document_id": "2024-09-30__szjj__11577543__我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11577543.html",
+          "score": 0.846569
+        },
+        {
+          "rank": 2,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.717734
+        },
+        {
+          "rank": 3,
+          "title": "道路交通安全违法行为记分管理办法",
+          "document_id": "2021-12-27__govcn__5712880__道路交通安全违法行为记分管理办法",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712880.htm",
+          "score": 0.715297
+        },
+        {
+          "rank": 4,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.683454
+        },
+        {
+          "rank": 5,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.627573
+        }
+      ]
+    },
+    {
+      "case_id": "life-0104",
+      "question": "开车看手机导航被交警看到会怎样？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2024-09-30__szjj__11577543__我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11577543.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+          "document_id": "2024-09-30__szjj__11577543__我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11577543.html",
+          "score": 0.73688
+        },
+        {
+          "rank": 2,
+          "title": "在深圳经济特区内，驾驶机动车在城市快速干道上行驶低于规定的最低时速时会被交警处罚吗？",
+          "document_id": "2025-12-30__szjj__12576483__在深圳经济特区内，驾驶机动车在城市快速干道上行驶低于规定的最低时速时会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12576483.html",
+          "score": 0.603943
+        },
+        {
+          "rank": 3,
+          "title": "在深圳经济特区内，驾驶机动车在车道减少的路段未交替通行会被交警处罚吗？",
+          "document_id": "2025-11-30__szjj__12521124__在深圳经济特区内，驾驶机动车在车道减少的路段未交替通行会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12521124.html",
+          "score": 0.575712
+        },
+        {
+          "rank": 4,
+          "title": "驾驶机动车遇到前方车辆排队等候时，我在人行横道上排队停车会被交警处罚吗？",
+          "document_id": "2025-06-30__szjj__12248817__驾驶机动车遇到前方车辆排队等候时，我在人行横道上排队停车会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12248817.html",
+          "score": 0.574029
+        },
+        {
+          "rank": 5,
+          "title": "我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "document_id": "2024-06-30__szjj__11394968__我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11394968.html",
+          "score": 0.566486
+        }
+      ]
+    },
+    {
+      "case_id": "life-0105",
+      "question": "驾驶机动车时拿着手机接电话可以吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2024-09-30__szjj__11577543__我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11577543.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+          "document_id": "2024-09-30__szjj__11577543__我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11577543.html",
+          "score": 0.770193
+        },
+        {
+          "rank": 2,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.72347
+        },
+        {
+          "rank": 3,
+          "title": "道路交通安全违法行为记分管理办法",
+          "document_id": "2021-12-27__govcn__5712880__道路交通安全违法行为记分管理办法",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712880.htm",
+          "score": 0.720746
+        },
+        {
+          "rank": 4,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "document_id": "2026-04-22__szga__12747262__关于公布启用60套交通技术监控设备的公告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "score": 0.676434
+        },
+        {
+          "rank": 5,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.607171
+        }
+      ]
+    },
+    {
+      "case_id": "life-0106",
+      "question": "等红灯时手持手机算违法吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2024-09-30__szjj__11577543__我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11577543.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+          "document_id": "2024-09-30__szjj__11577543__我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11577543.html",
+          "score": 0.763036
+        },
+        {
+          "rank": 2,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.696546
+        },
+        {
+          "rank": 3,
+          "title": "道路交通安全违法行为记分管理办法",
+          "document_id": "2021-12-27__govcn__5712880__道路交通安全违法行为记分管理办法",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712880.htm",
+          "score": 0.695973
+        },
+        {
+          "rank": 4,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "document_id": "2026-04-22__szga__12747262__关于公布启用60套交通技术监控设备的公告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "score": 0.65483
+        },
+        {
+          "rank": 5,
+          "title": "在深圳驾驶机动车“闯红灯”会被如何处罚？",
+          "document_id": "2025-03-30__szjj__12091270__在深圳驾驶机动车闯红灯会被如何处罚？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12091270.html",
+          "score": 0.645001
+        }
+      ]
+    },
+    {
+      "case_id": "life-0107",
+      "question": "深圳开车用电子设备有什么处罚？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2024-09-30__szjj__11577543__我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11577543.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+          "document_id": "2024-09-30__szjj__11577543__我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11577543.html",
+          "score": 0.921538
+        },
+        {
+          "rank": 2,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "document_id": "2026-04-22__szga__12747262__关于公布启用60套交通技术监控设备的公告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "score": 0.879348
+        },
+        {
+          "rank": 3,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "document_id": "2026-04-22__szga__12747262__关于公布启用60套交通技术监控设备的公告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "score": 0.826645
+        },
+        {
+          "rank": 4,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "document_id": "2026-04-22__szga__12747262__关于公布启用60套交通技术监控设备的公告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "score": 0.773178
+        },
+        {
+          "rank": 5,
+          "title": "关于印发《深圳市道路交通安全违法行为行政处罚裁量基准》的通知",
+          "document_id": "2025-04-18__szga__12134359__关于印发深圳市道路交通安全违法行为行政处罚裁量基准的通知",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12134359.html",
+          "score": 0.732337
+        }
+      ]
+    },
+    {
+      "case_id": "life-0108",
+      "question": "深圳开车不礼让行人会处罚吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-28__szjj__12658815__在深圳经济特区内，驾驶机动车没有礼让行人，会被处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12658815.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "在深圳经济特区内，驾驶机动车没有礼让行人，会被处罚吗？",
+          "document_id": "2026-02-28__szjj__12658815__在深圳经济特区内，驾驶机动车没有礼让行人，会被处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12658815.html",
+          "score": 0.908656
+        },
+        {
+          "rank": 2,
+          "title": "驾驶机动车遇到前方车辆排队等候时，我在人行横道上排队停车会被交警处罚吗？",
+          "document_id": "2025-06-30__szjj__12248817__驾驶机动车遇到前方车辆排队等候时，我在人行横道上排队停车会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12248817.html",
+          "score": 0.806581
+        },
+        {
+          "rank": 3,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.760153
+        },
+        {
+          "rank": 4,
+          "title": "在深圳经济特区内，驾驶机动车没有避让正在执行任务救护车、警车、消防车，会被处罚吗？",
+          "document_id": "2023-07-31__szjj__10748917__在深圳经济特区内，驾驶机动车没有避让正在执行任务救护车、警车、消防车，会被处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10748917.html",
+          "score": 0.729699
+        },
+        {
+          "rank": 5,
+          "title": "驾驶电动平衡车不小心驶入机动车道会被交警处罚吗？",
+          "document_id": "2025-01-30__szjj__11979062__驾驶电动平衡车不小心驶入机动车道会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11979062.html",
+          "score": 0.713631
+        }
+      ]
+    },
+    {
+      "case_id": "life-0109",
+      "question": "斑马线前没让行人会被罚吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-28__szjj__12658815__在深圳经济特区内，驾驶机动车没有礼让行人，会被处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12658815.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "在深圳经济特区内，驾驶机动车没有礼让行人，会被处罚吗？",
+          "document_id": "2026-02-28__szjj__12658815__在深圳经济特区内，驾驶机动车没有礼让行人，会被处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12658815.html",
+          "score": 0.826447
+        },
+        {
+          "rank": 2,
+          "title": "驾驶机动车遇到前方车辆排队等候时，我在人行横道上排队停车会被交警处罚吗？",
+          "document_id": "2025-06-30__szjj__12248817__驾驶机动车遇到前方车辆排队等候时，我在人行横道上排队停车会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12248817.html",
+          "score": 0.740453
+        },
+        {
+          "rank": 3,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "document_id": "2026-03-05__szjj__12669062__关于公布启用64套交通技术监控设备的公告",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "score": 0.684603
+        },
+        {
+          "rank": 4,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "document_id": "2026-04-22__szga__12747262__关于公布启用60套交通技术监控设备的公告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "score": 0.674806
+        },
+        {
+          "rank": 5,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.665556
+        }
+      ]
+    },
+    {
+      "case_id": "life-0110",
+      "question": "行人正在过马路，我开过去算不礼让吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-28__szjj__12658815__在深圳经济特区内，驾驶机动车没有礼让行人，会被处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12658815.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "在深圳经济特区内，驾驶机动车没有礼让行人，会被处罚吗？",
+          "document_id": "2026-02-28__szjj__12658815__在深圳经济特区内，驾驶机动车没有礼让行人，会被处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12658815.html",
+          "score": 0.821385
+        },
+        {
+          "rank": 2,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "document_id": "2026-04-22__szga__12747262__关于公布启用60套交通技术监控设备的公告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "score": 0.770769
+        },
+        {
+          "rank": 3,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "document_id": "2026-04-22__szga__12747262__关于公布启用60套交通技术监控设备的公告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "score": 0.767321
+        },
+        {
+          "rank": 4,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "document_id": "2026-04-22__szga__12747262__关于公布启用60套交通技术监控设备的公告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "score": 0.766592
+        },
+        {
+          "rank": 5,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.76502
+        }
+      ]
+    },
+    {
+      "case_id": "life-0111",
+      "question": "不礼让行人的处罚依据是什么？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-28__szjj__12658815__在深圳经济特区内，驾驶机动车没有礼让行人，会被处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12658815.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "在深圳经济特区内，驾驶机动车没有礼让行人，会被处罚吗？",
+          "document_id": "2026-02-28__szjj__12658815__在深圳经济特区内，驾驶机动车没有礼让行人，会被处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12658815.html",
+          "score": 0.832835
+        },
+        {
+          "rank": 2,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.725143
+        },
+        {
+          "rank": 3,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.722411
+        },
+        {
+          "rank": 4,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.718316
+        },
+        {
+          "rank": 5,
+          "title": "关于印发《深圳市道路交通安全违法行为行政处罚裁量基准》的通知",
+          "document_id": "2025-04-18__szga__12134359__关于印发深圳市道路交通安全违法行为行政处罚裁量基准的通知",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12134359.html",
+          "score": 0.697545
+        }
+      ]
+    },
+    {
+      "case_id": "life-0112",
+      "question": "深圳变道不打转向灯会处罚吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-10-30__szjj__12465082__在深圳经济特区内，驾驶机动车变更车道时不打转向灯会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12465082.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "在深圳经济特区内，驾驶机动车变更车道时不打转向灯会被交警处罚吗？",
+          "document_id": "2025-10-30__szjj__12465082__在深圳经济特区内，驾驶机动车变更车道时不打转向灯会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12465082.html",
+          "score": 0.931885
+        },
+        {
+          "rank": 2,
+          "title": "我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "document_id": "2024-06-30__szjj__11394968__我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11394968.html",
+          "score": 0.851909
+        },
+        {
+          "rank": 3,
+          "title": "在深圳经济特区内，驾驶机动车在车道减少的路段未交替通行会被交警处罚吗？",
+          "document_id": "2025-11-30__szjj__12521124__在深圳经济特区内，驾驶机动车在车道减少的路段未交替通行会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12521124.html",
+          "score": 0.76977
+        },
+        {
+          "rank": 4,
+          "title": "在深圳驾驶机动车“闯红灯”会被如何处罚？",
+          "document_id": "2025-03-30__szjj__12091270__在深圳驾驶机动车闯红灯会被如何处罚？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12091270.html",
+          "score": 0.733767
+        },
+        {
+          "rank": 5,
+          "title": "在深圳经济特区内，驾驶机动车没有礼让行人，会被处罚吗？",
+          "document_id": "2026-02-28__szjj__12658815__在深圳经济特区内，驾驶机动车没有礼让行人，会被处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12658815.html",
+          "score": 0.715688
+        }
+      ]
+    },
+    {
+      "case_id": "life-0113",
+      "question": "我变道忘了打灯被拍了怎么办？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-10-30__szjj__12465082__在深圳经济特区内，驾驶机动车变更车道时不打转向灯会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12465082.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "在深圳经济特区内，驾驶机动车变更车道时不打转向灯会被交警处罚吗？",
+          "document_id": "2025-10-30__szjj__12465082__在深圳经济特区内，驾驶机动车变更车道时不打转向灯会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12465082.html",
+          "score": 0.849611
+        },
+        {
+          "rank": 2,
+          "title": "驾驶机动车在高速公路上行驶时发生故障了，只打开了双闪灯忘记放警告标志会被交警处罚吗？",
+          "document_id": "2026-03-30__szjj__12710521__驾驶机动车在高速公路上行驶时发生故障了，只打开了双闪灯忘记放警告标志会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12710521.html",
+          "score": 0.69948
+        },
+        {
+          "rank": 3,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.674887
+        },
+        {
+          "rank": 4,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "document_id": "2025-05-30__szjj__12196485__我的机动车粤B123XX或驾驶证在办理车管相关业务时，提示机动车_驾驶证状态为违法未处理",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "score": 0.643533
+        },
+        {
+          "rank": 5,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.635666
+        }
+      ]
+    },
+    {
+      "case_id": "life-0114",
+      "question": "开车变道必须提前打灯吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-10-30__szjj__12465082__在深圳经济特区内，驾驶机动车变更车道时不打转向灯会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12465082.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "在深圳经济特区内，驾驶机动车变更车道时不打转向灯会被交警处罚吗？",
+          "document_id": "2025-10-30__szjj__12465082__在深圳经济特区内，驾驶机动车变更车道时不打转向灯会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12465082.html",
+          "score": 0.837139
+        },
+        {
+          "rank": 2,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.76278
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.711902
+        },
+        {
+          "rank": 4,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.658635
+        },
+        {
+          "rank": 5,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.61186
+        }
+      ]
+    },
+    {
+      "case_id": "life-0115",
+      "question": "小孩可以坐副驾驶吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-08-30__szjj__12350471__在深圳经济特区内，不满12周岁的小孩坐在副驾驶位置会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12350471.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "在深圳经济特区内，不满12周岁的小孩坐在副驾驶位置会被交警处罚吗？",
+          "document_id": "2025-08-30__szjj__12350471__在深圳经济特区内，不满12周岁的小孩坐在副驾驶位置会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12350471.html",
+          "score": 0.868041
+        },
+        {
+          "rank": 2,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.781201
+        },
+        {
+          "rank": 3,
+          "title": "校车安全管理条例",
+          "document_id": "2012-04-05__moe__t20220422_620488__校车安全管理条例",
+          "source_url": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyxzfg/202204/t20220422_620488.html",
+          "score": 0.718304
+        },
+        {
+          "rank": 4,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.676345
+        },
+        {
+          "rank": 5,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.632939
+        }
+      ]
+    },
+    {
+      "case_id": "life-0116",
+      "question": "不满12周岁坐副驾驶深圳会罚吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-08-30__szjj__12350471__在深圳经济特区内，不满12周岁的小孩坐在副驾驶位置会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12350471.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "在深圳经济特区内，不满12周岁的小孩坐在副驾驶位置会被交警处罚吗？",
+          "document_id": "2025-08-30__szjj__12350471__在深圳经济特区内，不满12周岁的小孩坐在副驾驶位置会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12350471.html",
+          "score": 0.946722
+        },
+        {
+          "rank": 2,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.786313
+        },
+        {
+          "rank": 3,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.702664
+        },
+        {
+          "rank": 4,
+          "title": "在深圳经济特区内，驾驶机动车在车道减少的路段未交替通行会被交警处罚吗？",
+          "document_id": "2025-11-30__szjj__12521124__在深圳经济特区内，驾驶机动车在车道减少的路段未交替通行会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12521124.html",
+          "score": 0.65322
+        },
+        {
+          "rank": 5,
+          "title": "在深圳经济特区内，驾驶机动车在城市快速干道上行驶低于规定的最低时速时会被交警处罚吗？",
+          "document_id": "2025-12-30__szjj__12576483__在深圳经济特区内，驾驶机动车在城市快速干道上行驶低于规定的最低时速时会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12576483.html",
+          "score": 0.64954
+        }
+      ]
+    },
+    {
+      "case_id": "life-0117",
+      "question": "带孩子坐前排副驾驶可以吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-08-30__szjj__12350471__在深圳经济特区内，不满12周岁的小孩坐在副驾驶位置会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12350471.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "在深圳经济特区内，不满12周岁的小孩坐在副驾驶位置会被交警处罚吗？",
+          "document_id": "2025-08-30__szjj__12350471__在深圳经济特区内，不满12周岁的小孩坐在副驾驶位置会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12350471.html",
+          "score": 0.821114
+        },
+        {
+          "rank": 2,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.725866
+        },
+        {
+          "rank": 3,
+          "title": "校车安全管理条例",
+          "document_id": "2012-04-05__moe__t20220422_620488__校车安全管理条例",
+          "source_url": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyxzfg/202204/t20220422_620488.html",
+          "score": 0.653344
+        },
+        {
+          "rank": 4,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.636465
+        },
+        {
+          "rank": 5,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.608683
+        }
+      ]
+    },
+    {
+      "case_id": "life-0118",
+      "question": "堵车时停在人行横道上会被处罚吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-06-30__szjj__12248817__驾驶机动车遇到前方车辆排队等候时，我在人行横道上排队停车会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12248817.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "驾驶机动车遇到前方车辆排队等候时，我在人行横道上排队停车会被交警处罚吗？",
+          "document_id": "2025-06-30__szjj__12248817__驾驶机动车遇到前方车辆排队等候时，我在人行横道上排队停车会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12248817.html",
+          "score": 0.892696
+        },
+        {
+          "rank": 2,
+          "title": "在深圳经济特区内，驾驶机动车没有礼让行人，会被处罚吗？",
+          "document_id": "2026-02-28__szjj__12658815__在深圳经济特区内，驾驶机动车没有礼让行人，会被处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12658815.html",
+          "score": 0.819537
+        },
+        {
+          "rank": 3,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.769286
+        },
+        {
+          "rank": 4,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.75956
+        },
+        {
+          "rank": 5,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.742108
+        }
+      ]
+    },
+    {
+      "case_id": "life-0119",
+      "question": "前面排队我车停在斑马线上怎么办？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-06-30__szjj__12248817__驾驶机动车遇到前方车辆排队等候时，我在人行横道上排队停车会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12248817.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "驾驶机动车遇到前方车辆排队等候时，我在人行横道上排队停车会被交警处罚吗？",
+          "document_id": "2025-06-30__szjj__12248817__驾驶机动车遇到前方车辆排队等候时，我在人行横道上排队停车会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12248817.html",
+          "score": 0.813787
+        },
+        {
+          "rank": 2,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.720347
+        },
+        {
+          "rank": 3,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.706972
+        },
+        {
+          "rank": 4,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.682637
+        },
+        {
+          "rank": 5,
+          "title": "行人行至有交通信号灯的斑马线，因未留意交通信号灯，导致闯红灯，会被交警处罚吗？",
+          "document_id": "2023-12-31__szjj__11073089__行人行至有交通信号灯的斑马线，因未留意交通信号灯，导致闯红灯，会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11073089.html",
+          "score": 0.63921
+        }
+      ]
+    },
+    {
+      "case_id": "life-0120",
+      "question": "人行横道上排队停车算违法吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-06-30__szjj__12248817__驾驶机动车遇到前方车辆排队等候时，我在人行横道上排队停车会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12248817.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "驾驶机动车遇到前方车辆排队等候时，我在人行横道上排队停车会被交警处罚吗？",
+          "document_id": "2025-06-30__szjj__12248817__驾驶机动车遇到前方车辆排队等候时，我在人行横道上排队停车会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12248817.html",
+          "score": 0.921633
+        },
+        {
+          "rank": 2,
+          "title": "在深圳经济特区内，驾驶机动车没有礼让行人，会被处罚吗？",
+          "document_id": "2026-02-28__szjj__12658815__在深圳经济特区内，驾驶机动车没有礼让行人，会被处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12658815.html",
+          "score": 0.859487
+        },
+        {
+          "rank": 3,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.779224
+        },
+        {
+          "rank": 4,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.759595
+        },
+        {
+          "rank": 5,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.757286
+        }
+      ]
+    },
+    {
+      "case_id": "life-0121",
+      "question": "高速堵车能不能走应急车道？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2024-01-30__szjj__11124673__我在高速路上遇上堵车走应急车道会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11124673.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "我在高速路上遇上堵车走应急车道会被交警处罚吗？",
+          "document_id": "2024-01-30__szjj__11124673__我在高速路上遇上堵车走应急车道会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11124673.html",
+          "score": 0.833227
+        },
+        {
+          "rank": 2,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.746983
+        },
+        {
+          "rank": 3,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.732655
+        },
+        {
+          "rank": 4,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.730803
+        },
+        {
+          "rank": 5,
+          "title": "道路交通安全违法行为记分管理办法",
+          "document_id": "2021-12-27__govcn__5712880__道路交通安全违法行为记分管理办法",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712880.htm",
+          "score": 0.719046
+        }
+      ]
+    },
+    {
+      "case_id": "life-0122",
+      "question": "我在高速路上堵车走了应急车道会被罚吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2024-01-30__szjj__11124673__我在高速路上遇上堵车走应急车道会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11124673.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "我在高速路上遇上堵车走应急车道会被交警处罚吗？",
+          "document_id": "2024-01-30__szjj__11124673__我在高速路上遇上堵车走应急车道会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11124673.html",
+          "score": 0.891327
+        },
+        {
+          "rank": 2,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.791408
+        },
+        {
+          "rank": 3,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.77186
+        },
+        {
+          "rank": 4,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.748072
+        },
+        {
+          "rank": 5,
+          "title": "驾驶机动车在高速公路上行驶时发生故障了，只打开了双闪灯忘记放警告标志会被交警处罚吗？",
+          "document_id": "2026-03-30__szjj__12710521__驾驶机动车在高速公路上行驶时发生故障了，只打开了双闪灯忘记放警告标志会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12710521.html",
+          "score": 0.71153
+        }
+      ]
+    },
+    {
+      "case_id": "life-0123",
+      "question": "应急车道什么时候可以走？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2024-01-30__szjj__11124673__我在高速路上遇上堵车走应急车道会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11124673.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "我在高速路上遇上堵车走应急车道会被交警处罚吗？",
+          "document_id": "2024-01-30__szjj__11124673__我在高速路上遇上堵车走应急车道会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11124673.html",
+          "score": 0.823254
+        },
+        {
+          "rank": 2,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.763229
+        },
+        {
+          "rank": 3,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.729608
+        },
+        {
+          "rank": 4,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.721312
+        },
+        {
+          "rank": 5,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.696661
+        }
+      ]
+    },
+    {
+      "case_id": "life-0124",
+      "question": "赶时间走高速应急车道可以吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2024-01-30__szjj__11124673__我在高速路上遇上堵车走应急车道会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11124673.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "我在高速路上遇上堵车走应急车道会被交警处罚吗？",
+          "document_id": "2024-01-30__szjj__11124673__我在高速路上遇上堵车走应急车道会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11124673.html",
+          "score": 0.840213
+        },
+        {
+          "rank": 2,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.769748
+        },
+        {
+          "rank": 3,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.748743
+        },
+        {
+          "rank": 4,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.741719
+        },
+        {
+          "rank": 5,
+          "title": "道路交通安全违法行为记分管理办法",
+          "document_id": "2021-12-27__govcn__5712880__道路交通安全违法行为记分管理办法",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712880.htm",
+          "score": 0.740397
+        }
+      ]
+    },
+    {
+      "case_id": "life-0125",
+      "question": "高速上车坏了只开双闪不放警告牌会处罚吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-03-30__szjj__12710521__驾驶机动车在高速公路上行驶时发生故障了，只打开了双闪灯忘记放警告标志会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12710521.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "驾驶机动车在高速公路上行驶时发生故障了，只打开了双闪灯忘记放警告标志会被交警处罚吗？",
+          "document_id": "2026-03-30__szjj__12710521__驾驶机动车在高速公路上行驶时发生故障了，只打开了双闪灯忘记放警告标志会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12710521.html",
+          "score": 0.79041
+        },
+        {
+          "rank": 2,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.756352
+        },
+        {
+          "rank": 3,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.684187
+        },
+        {
+          "rank": 4,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.655901
+        },
+        {
+          "rank": 5,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.650546
+        }
+      ]
+    }
+  ]
+}

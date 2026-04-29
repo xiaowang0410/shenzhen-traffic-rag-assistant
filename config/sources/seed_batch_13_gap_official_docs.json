@@ -1,0 +1,100 @@
+{
+  "batch_name": "seed_batch_13_gap_official_docs",
+  "documents": [
+    {
+      "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+      "source_code": "szgov",
+      "source_org": "深圳市公安局交通管理局",
+      "source_url": "https://www.sz.gov.cn/zfgb/2025/gb1397/content/post_12554074.html",
+      "publish_date": "2025-12-18",
+      "effective_date": "2026-01-01",
+      "expire_date": "2028-12-31",
+      "status": "现行",
+      "category": "通行规则细则",
+      "subcategory": "摩托车通行",
+      "tags": [
+        "摩托车",
+        "禁摩",
+        "限行",
+        "通行管理",
+        "政府公报"
+      ]
+    },
+    {
+      "title": "重要提醒，购买电动自行车须合规，这几类车辆一律无法上牌",
+      "source_code": "szga",
+      "source_org": "深圳市公安局",
+      "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12692/post_12692155.html",
+      "publish_date": "2026-03-19",
+      "effective_date": null,
+      "expire_date": null,
+      "status": "现行",
+      "category": "车辆与驾驶人管理",
+      "subcategory": "电动自行车新国标",
+      "tags": [
+        "电动自行车",
+        "新国标",
+        "上牌",
+        "合规购买",
+        "车辆标准"
+      ]
+    },
+    {
+      "title": "关于公布启用60套交通技术监控设备的公告",
+      "source_code": "szga",
+      "source_org": "深圳市公安局",
+      "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+      "publish_date": "2026-04-22",
+      "effective_date": null,
+      "expire_date": null,
+      "status": "现行",
+      "category": "交管政务与便民规则",
+      "subcategory": "电子抓拍与取证",
+      "tags": [
+        "交通技术监控",
+        "电子警察",
+        "抓拍",
+        "执法取证",
+        "设备公示"
+      ]
+    },
+    {
+      "title": "雨天安全行车攻略",
+      "source_code": "szjj",
+      "source_org": "深圳市公安局交通管理局",
+      "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12406/post_12406195.html",
+      "publish_date": "2025-09-22",
+      "effective_date": null,
+      "expire_date": null,
+      "status": "现行",
+      "category": "应急与特殊天气交通规范",
+      "subcategory": "暴雨台风通行",
+      "tags": [
+        "雨天行车",
+        "暴雨",
+        "积水路段",
+        "安全行车",
+        "应急提醒"
+      ]
+    },
+    {
+      "title": "关于继续执行机动车违反停放、临时停车规定分档处罚具体执行标准的通告",
+      "source_code": "szjj",
+      "source_org": "深圳市公安局交通警察局",
+      "source_url": "https://szjj.sz.gov.cn/ZWGK/TZGG/GGQT/content/post_10672866.html",
+      "publish_date": "2023-06-28",
+      "effective_date": "2023-07-01",
+      "expire_date": "2026-06-30",
+      "status": "现行",
+      "category": "交通违法判定与处罚",
+      "subcategory": "特殊场景违法",
+      "tags": [
+        "违停",
+        "临时停车",
+        "分档处罚",
+        "严管路",
+        "停车"
+      ]
+    }
+  ]
+}

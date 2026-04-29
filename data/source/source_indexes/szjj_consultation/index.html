@@ -1,0 +1,346 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>网上深圳交警</title>
+    <meta name="Keywords" content="深圳公安交警,深圳交警,交警门户网站,szjj.sz.gov.cn,深圳市公安局交通管理局" />
+<meta name="Description" content="广东省深圳市公安局交通管理局互联网门户网站由广东省深圳市公安局交通管理局主办，向市民提供办事指南、网上办事、警民互动等服务。" />
+<meta name="SiteName" content="深圳市公安局交通管理局网站">
+<meta name="SiteDomain" content="szjj.sz.gov.cn">
+<meta name="SiteIDCode" content="4403000014">
+<meta name="ColumnName" content="征集调查">
+<meta name="ColumnDescription" content="提供深圳交通管理业务工作网上征集调查内容信息">
+<meta name="ColumnKeywords" content="征集调查、互联网网民调查">
+<meta name="ColumnType" content="征集调查">
+
+    <meta http-equiv="Content-Type" content="text/html;"/>
+    <link href="static/css/css.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="static/css/heafoo_20180726.css" />
+    <script src="static/js/jquery.min.js"></script>
+    <script type="text/javascript" src="static/js/heafoo_20180726.js"></script>
+    <script language="javascript" src="static/js/page_util.js"></script>
+    <style type="text/css">
+        html,body{height:100%;min-height:100%;position:relative;font-family: "微软雅黑";}
+        .main	{width:965px; clear:both; background:#fff; overflow:hidden; padding:5px 0;}
+        .title		{background:url(static/images/mail003.gif) repeat-x 0 0; height:27px; font-size:14px; color:#1e4b8f; font-weight:bold; border-top:2px solid #82adbd;}
+        .n a,.g a,.z a,.w a {color:#999999;}
+        .curindex {padding:5px 5px 3px 30px; width:96%; color:#333333; background:url(static/images/icon5.gif) no-repeat 8px center;line-height:40px;}
+        .container{
+            width:980px;
+            margin-left:auto;
+            margin-right:auto;
+            text-align:center;
+            background-color:white;
+        }
+        .table_tr a{font-size:14px;}
+        .left_nav_bg a{font-size:14px;}
+        .current{background-color: #4587e1;}
+    </style>
+</head>
+<body>
+<div class="szjj_header">
+        <script language="JavaScript" type="text/javascript">header()</script>
+</div>
+<table cellspacing="0" cellpadding="0" width="1200" border="0" align="center" style=" background-color:#fff; margin:auto;">
+    <tr>
+        <td class="curindex"> 当前位置：
+            <a href="https://szjj.sz.gov.cn/">首页</a>&nbsp;&gt;&nbsp;<a href="http://szjj.sz.gov.cn/WSBS/#page4">公众参与</a>&nbsp;&gt;&nbsp;<a href="https://szjj.sz.gov.cn/GZCY/WSDC/">民意征集</a>&nbsp;&gt;&nbsp;<a href="https://szjj.sz.gov.cn/GZCY/WSDC/ZJDC/">征集调查</a>
+        </td>
+    </tr>
+    <tr style="height:570px;vertical-align:top;">
+        <td align="center"><table border="0" cellpadding="0" cellspacing="0" width="100%">
+            <tr>
+                <td width="234" valign="top" style="height:570px;vertical-align:top;"><table cellspacing="0" cellpadding="0" width="200" border="0" bgcolor="#82adbd">
+                    <tr>
+                        <td><img src="static/images/xxgk_1.jpg" width="233" height="33" /></td>
+                    </tr>
+                    <tr>
+                        <td bgcolor="#ffffff">
+                            <table cellspacing="0" cellpadding="0" width="100%" border="0" id="sideMenu">
+
+                                <script>
+                                            //二级栏目
+                                            var  url1 = "/postmeta/i/49126.json";
+                                            $.ajax({
+                                                type: "get",
+                                                url: url1,
+                                                async: false,
+                                                dataType: "json",
+                                                success: function(datas) {
+                                                    var len = datas.children.length;
+                                                    for (var i =0;i<len;i++){
+                                                        var tp = datas.children[i];
+                                                        if(tp.jump_url){
+                                                            var _html2="";
+                                                            _html2+='<tr><td height="30" align="left" style="PADDING-LEFT: 30px; color:#fefefe; background:url(static/images/xxgk_2.jpg); cursor:pointer;font-size:14px;" onClick="gotoDataList(\''+tp.jump_url+'\', \''+tp.id+'\', \'123194\', \'0\'); return false;">';
+                                                            _html2+='<img src="static/images/icon4.gif" width="7" height="7" />'+tp.name+'</td></tr>';
+                                                            _html2+='<tr id="Tip'+tp.id+'" style="display:none;"><td><table bgcolor="#e2f5ff" cellspacing="0" cellpadding="0" width="100%" border="0" class="left_nav_bg"></table></td></tr>';
+                                                            _html2+='<tr><td bgcolor="#FFFFFF" height="1px"></td></tr>';
+                                                            $('#sideMenu').append(_html2);
+                                                        }else{
+                                                            var _html3="";
+                                                            _html3+='<tr><td height="30" align="left" style="PADDING-LEFT: 30px; color:#fefefe; background:url(static/images/xxgk_2.jpg); cursor:pointer;font-size:14px;" onClick="gotoDataList(\'../../../'+tp.pub_point+'\', \''+tp.id+'\', \'123194\', \'0\'); return false;">';
+                                                            _html3+='<img src="static/images/icon4.gif" width="7" height="7" />'+tp.name+'</td></tr>';
+                                                            _html3+='<tr id="Tip'+tp.id+'" style="display:none;"><td><table bgcolor="#e2f5ff" cellspacing="0" cellpadding="0" width="100%" border="0" class="left_nav_bg"></table></td></tr>';
+                                                            _html3+='<tr><td bgcolor="#FFFFFF" height="1px"></td></tr>';
+                                                            $('#sideMenu').append(_html3);
+                                                        }
+                                                    }
+                                                }
+                                            });
+
+
+                                </script>
+
+                                <!--依申请公开End-->
+                            </table>
+                        </td>
+                    </tr>
+                </table></td>
+                <td width="8px"></td>
+                <td valign="top">
+
+                    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+                        <tr class="table_tr">
+                            <td>
+                                <table id="mytable" cellpadding="5" cellspacing="1" border="0" width="100%" bgcolor="#82adbd">
+                                    <tr style="background:url(static/images/mail003.gif) repeat-x;height:30px;font-size:14px;">
+                                        <td align="center" width="30">序号</td>
+                                        <td align="center">名称</td>
+                                        <td align="center" width="120">发文日期</td>
+                                    </tr>
+
+                                                                                                                <tr bgcolor="#ffffff" style="position:relation;height:30px;font-size:14px;">
+                                            <td align="center" width="35px">1</td>
+                                            <td align="left" style="padding-left:20px"><a href="https://szjj.sz.gov.cn/hdjlpt/yjzj/answer/48999" target="_blank" title="关于公开征求《深圳市公安局交通管理局关于实施有轨电车备案管理的通告（征求意见稿）》意见的通告">关于公开征求《深圳市公安局交通管理局关于实施有轨电车备案管理的通告（征求意见稿）》意见的通告</a></td>
+                                            <td align="center">2026年02月14日</td>
+                                        </tr>                                                                            <tr bgcolor="#ffffff" style="position:relation;height:30px;font-size:14px;">
+                                            <td align="center" width="35px">2</td>
+                                            <td align="left" style="padding-left:20px"><a href="https://szjj.sz.gov.cn/hdjlpt/yjzj/answer/48965" target="_blank" title="关于公开征求《深圳市公安局交通管理局关于对电动自行车等非机动车实施通行管理措施的通告（征求意见稿）》意见的通告">关于公开征求《深圳市公安局交通管理局关于对电动自行车等非机动车实施通行管理措施的通告（征求意见稿）》意见的通告</a></td>
+                                            <td align="center">2026年02月11日</td>
+                                        </tr>                                                                            <tr bgcolor="#ffffff" style="position:relation;height:30px;font-size:14px;">
+                                            <td align="center" width="35px">3</td>
+                                            <td align="left" style="padding-left:20px"><a href="https://ga.sz.gov.cn/hdjlpt/yjzj/answer/45595" target="_blank" title="深圳市公安局关于公开征求《无人驾驶航空器编队飞行表演安全规范》地方标准意见的通告">深圳市公安局关于公开征求《无人驾驶航空器编队飞行表演安全规范》地方标准意见的通告</a></td>
+                                            <td align="center">2025年08月20日</td>
+                                        </tr>                                                                            <tr bgcolor="#ffffff" style="position:relation;height:30px;font-size:14px;">
+                                            <td align="center" width="35px">4</td>
+                                            <td align="left" style="padding-left:20px"><a href="https://ga.sz.gov.cn/hdjlpt/yjzj/answer/45438" target="_blank" title="深圳市公安局关于公开征求《城市轨道交通警用信息化系统技术规范》地方标准意见的通告">深圳市公安局关于公开征求《城市轨道交通警用信息化系统技术规范》地方标准意见的通告</a></td>
+                                            <td align="center">2025年08月13日</td>
+                                        </tr>                                                                            <tr bgcolor="#ffffff" style="position:relation;height:30px;font-size:14px;">
+                                            <td align="center" width="35px">5</td>
+                                            <td align="left" style="padding-left:20px"><a href="https://szjj.sz.gov.cn/hdjlpt/yjzj/answer/43479" target="_blank" title="关于公开征求《深圳市公安局交通警察局关于对电动自行车等非机动车实施通行管理措施的通告(征求意见稿)》意见的通告">关于公开征求《深圳市公安局交通警察局关于对电动自行车等非机动车实施通行管理措施的通告(征求意见稿)》意见的通告</a></td>
+                                            <td align="center">2025年04月30日</td>
+                                        </tr>                                                                            <tr bgcolor="#ffffff" style="position:relation;height:30px;font-size:14px;">
+                                            <td align="center" width="35px">6</td>
+                                            <td align="left" style="padding-left:20px"><a href="https://ga.sz.gov.cn/hdjlpt/yjzj/answer/41808" target="_blank" title="深圳市公安局关于公开征求《反恐怖防范管理规范 第1部分：总则》地方标准意见的通告">深圳市公安局关于公开征求《反恐怖防范管理规范 第1部分：总则》地方标准意见的通告</a></td>
+                                            <td align="center">2025年03月04日</td>
+                                        </tr>                                                                            <tr bgcolor="#ffffff" style="position:relation;height:30px;font-size:14px;">
+                                            <td align="center" width="35px">7</td>
+                                            <td align="left" style="padding-left:20px"><a href="https://szjj.sz.gov.cn/hdjlpt/yjzj/answer/35036" target="_blank" title="关于公开征求《深圳市公安局交通警察局关于对电动自行车等非机动车实施通行管理措施的通告(征求意见稿)》意见的通告">关于公开征求《深圳市公安局交通警察局关于对电动自行车等非机动车实施通行管理措施的通告(征求意见稿)》意见的通告</a></td>
+                                            <td align="center">2024年03月16日</td>
+                                        </tr>                                                                            <tr bgcolor="#ffffff" style="position:relation;height:30px;font-size:14px;">
+                                            <td align="center" width="35px">8</td>
+                                            <td align="left" style="padding-left:20px"><a href="https://szjj.sz.gov.cn/hdjlpt/yjzj/answer/34548" target="_blank" title="深圳市公安局交通警察局关于征求《深圳市电动自行车管理规定（修订征求意见稿）》意见的公告">深圳市公安局交通警察局关于征求《深圳市电动自行车管理规定（修订征求意见稿）》意见的公告</a></td>
+                                            <td align="center">2024年02月08日</td>
+                                        </tr>                                                                            <tr bgcolor="#ffffff" style="position:relation;height:30px;font-size:14px;">
+                                            <td align="center" width="35px">9</td>
+                                            <td align="left" style="padding-left:20px"><a href="https://szjj.sz.gov.cn/hdjlpt/yjzj/answer/32854" target="_blank" title="深圳市公安局交通警察局关于征求《深圳市道路交通安全违法行为行政处罚裁量基准》（征求意见稿）意见建议的公告">深圳市公安局交通警察局关于征求《深圳市道路交通安全违法行为行政处罚裁量基准》（征求意见稿）意见建议的公告</a></td>
+                                            <td align="center">2023年11月29日</td>
+                                        </tr>                                                                            <tr bgcolor="#ffffff" style="position:relation;height:30px;font-size:14px;">
+                                            <td align="center" width="35px">10</td>
+                                            <td align="left" style="padding-left:20px"><a href="https://szjj.sz.gov.cn/hdjlpt/yjzj/answer/31601" target="_blank" title="深圳市公安局交通警察局关于对《深圳市公安局交通警察局智能网联汽车登记备案办法（试行）》（征求意见稿）公开征求意见的通告">深圳市公安局交通警察局关于对《深圳市公安局交通警察局智能网联汽车登记备案办法（试行）》（征求意见稿）公开征求意见的通告</a></td>
+                                            <td align="center">2023年10月16日</td>
+                                        </tr>                                                                            <tr bgcolor="#ffffff" style="position:relation;height:30px;font-size:14px;">
+                                            <td align="center" width="35px">11</td>
+                                            <td align="left" style="padding-left:20px"><a href="http://ga.sz.gov.cn/hdjlpt/yjzj/answer/30361" target="_blank" title="深圳市公安局关于对《深圳经济特区道路交通安全管理条例（修正案起草稿）》公开征求意见的通告">深圳市公安局关于对《深圳经济特区道路交通安全管理条例（修正案起草稿）》公开征求意见的通告</a></td>
+                                            <td align="center">2023年08月15日</td>
+                                        </tr>                                                                            <tr bgcolor="#ffffff" style="position:relation;height:30px;font-size:14px;">
+                                            <td align="center" width="35px">12</td>
+                                            <td align="left" style="padding-left:20px"><a href="https://szjj.sz.gov.cn/hdjlpt/yjzj/answer/24928" target="_blank" title="关于征求《深圳市公安局交通警察局关于对我市电动自行车及其他非机动车实施限制通行管理措施的通告（征求意见稿）》意见的通告">关于征求《深圳市公安局交通警察局关于对我市电动自行车及其他非机动车实施限制通行管理措施的通告（征求意见稿）》意见的通告</a></td>
+                                            <td align="center">2022年11月17日</td>
+                                        </tr>                                                                            <tr bgcolor="#ffffff" style="position:relation;height:30px;font-size:14px;">
+                                            <td align="center" width="35px">13</td>
+                                            <td align="left" style="padding-left:20px"><a href="https://szjj.sz.gov.cn/hdjlpt/yjzj/answer/20600" target="_blank" title="深圳市公安局交通警察局关于征求深圳市2022年—2023年机动车驾驶人考场建设使用规划意见的公告">深圳市公安局交通警察局关于征求深圳市2022年—2023年机动车驾驶人考场建设使用规划意见的公告</a></td>
+                                            <td align="center">2022年06月17日</td>
+                                        </tr>                                                                            <tr bgcolor="#ffffff" style="position:relation;height:30px;font-size:14px;">
+                                            <td align="center" width="35px">14</td>
+                                            <td align="left" style="padding-left:20px"><a href="https://szjj.sz.gov.cn/hdjlpt/yjzj/answer/20285" target="_blank" title="深圳市公安局交通警察局关于修订道路交通违法行为举报奖励实施办法公开征求意见的公告">深圳市公安局交通警察局关于修订道路交通违法行为举报奖励实施办法公开征求意见的公告</a></td>
+                                            <td align="center">2022年06月08日</td>
+                                        </tr>                                                                            <tr bgcolor="#ffffff" style="position:relation;height:30px;font-size:14px;">
+                                            <td align="center" width="35px">15</td>
+                                            <td align="left" style="padding-left:20px"><a href="https://szjj.sz.gov.cn/hdjlpt/yjzj/answer/19629" target="_blank" title="深圳市公安局交通警察局关于修订道路交通违法行为举报奖励实施办法公开征求意见的公告">深圳市公安局交通警察局关于修订道路交通违法行为举报奖励实施办法公开征求意见的公告</a></td>
+                                            <td align="center">2022年05月12日</td>
+                                        </tr>                                                                            <tr bgcolor="#ffffff" style="position:relation;height:30px;font-size:14px;">
+                                            <td align="center" width="35px">16</td>
+                                            <td align="left" style="padding-left:20px"><a href="http://ga.sz.gov.cn/hdjlpt/yjzj/answer/19068" target="_blank" title="关于对2022年交通违法举报奖励修订版公开征求意见的公告">关于对2022年交通违法举报奖励修订版公开征求意见的公告</a></td>
+                                            <td align="center">2022年04月21日</td>
+                                        </tr>                                                                            <tr bgcolor="#ffffff" style="position:relation;height:30px;font-size:14px;">
+                                            <td align="center" width="35px">17</td>
+                                            <td align="left" style="padding-left:20px"><a href="https://szjj.sz.gov.cn/hdjlpt/yjzj/answer/16562" target="_blank" title="关于对调整有奖举报事项公开征求意见的公告">关于对调整有奖举报事项公开征求意见的公告</a></td>
+                                            <td align="center">2021年12月24日</td>
+                                        </tr>                                                                            <tr bgcolor="#ffffff" style="position:relation;height:30px;font-size:14px;">
+                                            <td align="center" width="35px">18</td>
+                                            <td align="left" style="padding-left:20px"><a href="https://szjj.sz.gov.cn/hdjlpt/yjzj/answer/16201" target="_blank" title="关于征求《禁止摩托车在我市部分道路行驶的通告（征求意见稿）》意见的通告">关于征求《禁止摩托车在我市部分道路行驶的通告（征求意见稿）》意见的通告</a></td>
+                                            <td align="center">2021年12月08日</td>
+                                        </tr>                                                                            <tr bgcolor="#ffffff" style="position:relation;height:30px;font-size:14px;">
+                                            <td align="center" width="35px">19</td>
+                                            <td align="left" style="padding-left:20px"><a href="https://szjj.sz.gov.cn/hdjlpt/yjzj/answer/15749" target="_blank" title="关于征求调整福田、罗湖、盐田、南山区电动自行车通行范围意见的通告">关于征求调整福田、罗湖、盐田、南山区电动自行车通行范围意见的通告</a></td>
+                                            <td align="center">2021年11月18日</td>
+                                        </tr>                                                                            <tr bgcolor="#ffffff" style="position:relation;height:30px;font-size:14px;">
+                                            <td align="center" width="35px">20</td>
+                                            <td align="left" style="padding-left:20px"><a href="https://szjj.sz.gov.cn/hdjlpt/yjzj/answer/15148" target="_blank" title="深圳市交通运输局 深圳市公安局交通警察局关于公开征求取消南山区高新园片区部分宜停车泊位意见的通告">深圳市交通运输局 深圳市公安局交通警察局关于公开征求取消南山区高新园片区部分宜停车泊位意见的通告</a></td>
+                                            <td align="center">2021年10月25日</td>
+                                        </tr>                                    
+
+
+                                </table>
+                            </td>
+                        </tr>
+                        <tr id="fenye">
+                            <td align="center" height="40">
+                                                                    <a class="first" style="border:1px solid #333;margin-right:5px;padding:2px;" href="https://szjj.sz.gov.cn/GZCY/WSDC/ZJDC/index.html">
+                                        第一页
+                                    </a>
+                                                                    <a class="current" style="border:1px solid #333;margin-right:5px;padding:2px;" href="https://szjj.sz.gov.cn/GZCY/WSDC/ZJDC/index.html">
+                                        1
+                                    </a>
+                                                                    <a class="normal" style="border:1px solid #333;margin-right:5px;padding:2px;" href="https://szjj.sz.gov.cn/GZCY/WSDC/ZJDC/index_2.html">
+                                        2
+                                    </a>
+                                                                    <a class="next" style="border:1px solid #333;margin-right:5px;padding:2px;" href="https://szjj.sz.gov.cn/GZCY/WSDC/ZJDC/index_2.html">
+                                        下一页
+                                    </a>
+                                                                    <a class="last" style="border:1px solid #333;margin-right:5px;padding:2px;" href="https://szjj.sz.gov.cn/GZCY/WSDC/ZJDC/index_2.html">
+                                        最后一页
+                                    </a>
+                                                            <td>
+                        </tr>
+                    </table>
+                     <script type="text/javascript">
+                       var total_page = Math.ceil(23/20); 
+                        if (total_page <= 1) {
+                            $("#fenye").hide();
+                        }
+                    </script> 
+                </td>
+                <td width="8px"></td>
+            </tr>
+        </table></td>
+    </tr>
+    <tr>
+        <td style="height:20px;"></td>
+    </tr>
+</table>
+<div class="footerBox">
+    <script language="JavaScript" type="text/javascript">footer()</script>		
+</div>
+<!--<script>
+	var winHeight=$(document).height();
+	var Height=$(".szjj_header").height()+$("body table").eq(0).height()+$(".footerBox").height();
+	if(Height<winHeight){
+		$(".footerBox").css({"position":"absolute","bottom":"0","width":"100%"});
+	}
+</script>-->
+<script>
+    window.onload=function showtable(){
+        var tablename=document.getElementById("mytable");
+        var li=tablename.getElementsByTagName("tr");
+        for (var i=1;i<li.length;i++){
+            //li[i].style.backgroundColor="#FFFFFF";
+            li[i].onmouseover=function(){
+                this.style.backgroundColor="#99CCFF";
+            }
+            li[i].onmouseout=function(){
+                this.style.backgroundColor="#FFFFFF"
+            }
+        }
+        var chid="123196";
+        if(chid==null)
+            return;
+        var oCurrTip = document.getElementById("Tip"+chid);
+        if(oCurrTip!=null)
+            oCurrTip.style.display = "";
+    }
+    function gotoDataList(_sUrl, _sId1, _sId2, _sId3)
+    {
+        var sURL = _sUrl;
+        var sId = _sId1;
+        var sMin = sId - 35;
+        var sMax = sId + 35;
+
+        var oCurrTip = document.getElementById("Tip"+sId);
+        var oParentTip = document.getElementById("Tip"+_sId2);
+        var oPsPip = document.getElementById("Tip"+_sId3);
+        var sStr  = oCurrTip.innerText;
+
+        var sNum=1;
+        sNum = isIE()?1:100;
+
+        if (sStr.length>sNum)
+        {
+            if (oCurrTip.style.display == "none")
+            {
+                oCurrTip.style.display = "";
+                if(oParentTip!=null)
+                {
+                    oParentTip.style.display = "";
+                }
+                if(oPsPip!=null)
+                {
+                    oPsPip.style.display = "";
+                }
+            }
+            else
+            {
+                oCurrTip.style.display = "none";
+            }
+        }
+        else
+        {
+            var lk = sURL.replace(/^\s+|\s+$/g,"");
+			
+                if(lk.indexOf("http")>=0){
+                    if(lk.indexOf("stc.gov.cn")>=0 || lk.indexOf("szjj.sz.gov.cn")>=0){
+                        window.location = sURL;
+                    }
+                    else{
+                        if(confirm("您访问的链接即将离开‘深圳市公安局交通管理局’，是否继续？")){
+                            window.location = sURL;
+                        }
+                    }
+                }else{
+                    window.location = sURL;
+                }
+        }
+    }
+    function isIE()
+    {
+        if (window.navigator.userAgent.toLowerCase().indexOf("msie")>=1)
+            return true;
+        else
+            return false;
+    }
+
+    if(!isIE())
+    {
+        HTMLElement.prototype.__defineGetter__("innerText",
+            function()
+            {
+                var anyString = "";
+                var childS = this.childNodes;
+
+                for(var i=0; i<childS.length; i++)
+                {
+                    if(childS[i].nodeType==1)
+                        anyString += childS[i].innerText;
+                    else if(childS[i].nodeType==3)
+                        anyString += childS[i].nodeValue;
+                }
+                return anyString;
+            });
+        HTMLElement.prototype.__defineSetter__("innerText", function(sText){this.textContent=sText;});
+    }
+</script>
+</body>
+</html>

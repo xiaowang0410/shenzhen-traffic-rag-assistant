@@ -1,0 +1,44 @@
+{
+  "source_id": "szjj_faq_vehicle",
+  "source_name": "深圳交警业务知识库-机动车",
+  "source_org": "深圳市公安局交通警察局",
+  "index_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/",
+  "fetched_at": "2026-04-29T10:19:41.763684",
+  "page_hash": "670f9165aec57dca2eb86df219cc2a9feccd8f1f92802030054edea552bd5654",
+  "item_count": 3,
+  "new_item_count": 0,
+  "dropped_from_snapshot_count": 17,
+  "items": [
+    {
+      "title": "20 2026-04 我外地车的行驶证丢了，可以在深圳车管所线下... 答：不可以，申请补换领机动车行驶证应向登记地车辆管理所申请。可通过\"交管12123\"进行线上申请。 根据《机动车登记规定》（公安部令第164 号）第五十二条规定：机动车登记证书、行驶证灭失、丢失或者损毁的，机动车所有人应当向登记地车辆管理所申请补领、换领。申请时，机动车所有人应当确认申请信息并提交身份证明。 relaceHTML(12744695);",
+      "url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12744695.html",
+      "publish_date": "2022-08-03",
+      "summary": null,
+      "fingerprint": "9a1c3830b0bad9fe",
+      "source_id": "szjj_faq_vehicle",
+      "source_name": "深圳交警业务知识库-机动车",
+      "source_org": "深圳市公安局交通警察局"
+    },
+    {
+      "title": "02 2026-04 异地车辆可以在深圳进行车辆检验？ 答：根据《机动车登记规定》（公安部令第164号）第五十四条规定： 机动车所有人可以在机动车检验有效期满前三个月内向车辆管理所申请检验合格标志。除大型载客汽车、校车以外的机动车因故不能在登记地检验的，机动车所有人可以向车辆所在地车辆管理所申请检验合格标志。 申请前，机动车所有人应当将涉及该车的道路交通安全违法行为和交通事故处理完毕。申请时，机动车所有人应当确认申请信息并提交行驶证、机动车交通事故责任强制保险凭证、车船税纳税或者免税证明、机动车安全技术检验合格证明。 车辆管理所应当自受理之日起一日内，审查提交的证明、凭证，核发检验合格标志。 relaceHTML(12717837);",
+      "url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12717837.html",
+      "publish_date": "2026-04-02",
+      "summary": null,
+      "fingerprint": "c362ca1f6efd6c69",
+      "source_id": "szjj_faq_vehicle",
+      "source_name": "深圳交警业务知识库-机动车",
+      "source_org": "深圳市公安局交通警察局"
+    },
+    {
+      "title": "20 2026-03 临时号牌如何正确粘贴？ 答：需按规定粘贴或携带。 临牌应粘贴在车内前风窗玻璃左下角或右下角不影响驾驶人视线的位置，载客汽车的另一张应粘贴在车内后风窗玻璃左下角。 温馨提示： 机动车办理登记后，机动车所有人收到机动车号牌之日起三日后，临时行驶车号牌作废，不得继续使用。 relaceHTML(12670598);",
+      "url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12670598.html",
+      "publish_date": "2026-03-20",
+      "summary": null,
+      "fingerprint": "4c45480756ce4f40",
+      "source_id": "szjj_faq_vehicle",
+      "source_name": "深圳交警业务知识库-机动车",
+      "source_org": "深圳市公安局交通警察局"
+    }
+  ],
+  "fetch_method": "curl"
+}

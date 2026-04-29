@@ -1,0 +1,1185 @@
+{
+  "summary": {
+    "total_cases": 25,
+    "answer_scored_cases": 25,
+    "out_of_scope_cases": 0,
+    "top_k": 5,
+    "use_vector": true,
+    "use_rerank": true,
+    "workers": 25,
+    "answer_pass_rate": 0.76,
+    "source_correct_rate": 0.84,
+    "avg_term_coverage": 0.7733,
+    "avg_source_group_coverage": 0.84,
+    "out_of_scope_accuracy": 0.0,
+    "elapsed_seconds": 31.18,
+    "avg_latency_seconds": 1.247
+  },
+  "results": [
+    {
+      "case_id": "life-0176",
+      "question": "事故鉴定结果出来我不认可还能申请吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据现行规定，您对事故鉴定结果不认可，是可以申请重新鉴定的，但必须严格遵守法定的时限和条件。\n\n1. 申请时限：您应当自公安机关交通管理部门送达鉴定意见之日起三日内提出书面申请。逾期提交的，将不予受理。[1][3]\n2. 申请条件：申请重新检验、鉴定，需经县级以上公安机关交通管理部门负责人批准。如果鉴定意见不存在程序违法、检材虚假等可能影响公正客观的情形，原办案单位将作出不准予重新鉴定的决定，并在三日内书面通知您。[1][3]\n3. 次数限制：同一事故的同一检验、鉴定事项，重新检验、鉴定以一次为限。[3]\n\n请注意，您需要提交书面申请，并说明异议的理由和主要证据。[1][3]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "当事人对事故检验鉴定结论不服该如何处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10090253.html",
+          "publish_date": "2022-09-07",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/检验鉴定与扣车扣证",
+          "score": 0.8909994371013049
+        },
+        {
+          "index": 3,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.81294917020646
+        }
+      ]
+    },
+    {
+      "case_id": "life-0177",
+      "question": "车辆事故鉴定结论有问题怎么处理？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《道路交通事故处理程序规定》，当事人对检验报告、鉴定意见有异议的，应当自公安机关交通管理部门送达之日起三日内提出书面申请，要求重新检验、鉴定。经县级以上公安机关交通管理部门负责人批准，原办案单位应当重新委托检验、鉴定。[1][3]\n\n如果检验报告、鉴定意见不存在程序违法、鉴定机构或人员无资质、依据明显不足、故意虚假鉴定等法定情形，经批准后，原办案单位将作出不准予重新检验、鉴定的决定，并在作出决定之日起三日内书面通知申请人。[1][3]\n\n需要注意，同一交通事故的同一检验、鉴定事项，重新检验、鉴定以一次为限。[3]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "当事人对事故检验鉴定结论不服该如何处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10090253.html",
+          "publish_date": "2022-09-07",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/检验鉴定与扣车扣证",
+          "score": 0.8358690892378594
+        },
+        {
+          "index": 3,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.7843062712510713
+        }
+      ]
+    },
+    {
+      "case_id": "life-0178",
+      "question": "交通事故赔偿谈不拢怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据您的问题，当交通事故赔偿谈不拢时，有以下几种法定的处理途径：\n\n1.  **申请公安机关交通管理部门调解**：您可以请求处理该事故的交通管理部门进行调解。交通警察可以根据事故认定书确定的过错大小，提出赔偿比例和数额的建议，供双方协商；若协商不成，可针对争议事项进行调解 [4]。经调解未达成协议，或者调解书生效后一方不履行的，您可以再向人民法院提起民事诉讼 [1]。\n\n2.  **申请人民调解组织调解**：在深圳，当事人还可以向有关部门设在交通警察大队的人民调解组织申请调解。经调解达成协议的，可以向人民法院申请司法确认；调解不成的，可以依法提起诉讼 [2]。根据相关程序规定，申请人民调解委员会调解未达成协议的，当事人也可在调解终止之日起三日内，一致书面申请公安机关交通管理部门进行调解 [3]。\n\n3.  **直接向人民法院提起民事诉讼**：对损害赔偿的争议，当事人可以不经过调解，直接向人民法院提起民事诉讼 [1][3]。\n\n4.  **涉及保险赔偿的争议处理**：如果争议是与保险公司就机动车交通事故责任强制保险的赔偿发生的，可以依法申请仲裁或者向人民法院提起诉讼 [5]。此外，在仅造成财产损失的交通事故中，无责任或负部分责任的一方，也可以直接向对方车辆的保险公司索赔 [2]。\n\n综上，您可以根据自身情况，选择调解或诉讼等方式解决赔偿争议。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9404184.html",
+          "publish_date": "2021-11-29",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.922531109718902
+        },
+        {
+          "index": 2,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.8696045116461493
+        },
+        {
+          "index": 3,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8412114163599975
+        },
+        {
+          "index": 4,
+          "title": "交通事故处理流程",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "publish_date": "2021-03-17",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故处理流程",
+          "score": 0.8096264912956039
+        },
+        {
+          "index": 5,
+          "title": "机动车交通事故责任强制保险条例",
+          "source_org": "国务院",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413475081cf7&title=%E6%9C%BA%E5%8A%A8%E8%BD%A6%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E8%B4%A3%E4%BB%BB%E5%BC%BA%E5%88%B6%E4%BF%9D%E9%99%A9%E6%9D%A1%E4%BE%8B",
+          "publish_date": "2019-03-02",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.786233557561528
+        }
+      ]
+    },
+    {
+      "case_id": "life-0179",
+      "question": "对方不赔交通事故损失怎么处理？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行规定，对方不赔偿交通事故损失，您可以按以下途径处理：\n\n1. 请求公安机关交通管理部门调解。您可以向处理事故的交通警察部门申请调解，由交通警察根据事故认定书所确定的过错，提出赔偿比例和数额建议，组织双方协商 [3]。如果调解后对方仍不履行，您可以再向法院起诉 [1]。\n\n2. 申请人民调解委员会调解。您也可以向设在交通警察大队的人民调解组织申请调解。如果达成协议，双方认为有必要，可共同向人民法院申请司法确认；如果调解不成，您可以直接向法院提起诉讼 [2][4]。\n\n3. 直接向人民法院提起民事诉讼。对损害赔偿的争议，您可以直接向法院起诉，无需经过调解程序 [1][4]。\n\n4. 向对方保险公司索赔。如果事故仅造成财产损失，您作为无责任或负部分责任一方，可以向对方购买机动车第三者责任保险的保险公司直接索赔，对方当事人应当予以配合 [2]。\n\n请注意，以上途径您可以视情况选择，但最终赔偿责任的认定和金额，仍需依据事故认定书、实际损失及相关法律规定来确定 [3][5]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9404184.html",
+          "publish_date": "2021-11-29",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.9025241038892783
+        },
+        {
+          "index": 2,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.8078652510058899
+        },
+        {
+          "index": 3,
+          "title": "交通事故处理流程",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "publish_date": "2021-03-17",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故处理流程",
+          "score": 0.7773353930139539
+        },
+        {
+          "index": 4,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.776989289909464
+        },
+        {
+          "index": 5,
+          "title": "最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "source_org": "最高人民法院",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff808181799def980179b09032ff17a9&title=%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E6%8D%9F%E5%AE%B3%E8%B5%94%E5%81%BF%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A",
+          "publish_date": "2020-12-29",
+          "effective_date": "2021-01-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.7302279929162185
+        }
+      ]
+    },
+    {
+      "case_id": "life-0180",
+      "question": "交通事故损害赔偿有争议能找交警调解吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行规定，当事人对交通事故损害赔偿有争议，可以请求公安机关交通管理部门（即交警部门）调解。\n\n具体处理方式如下：\n1. 当事人可以请求交警部门调解，也可以直接向人民法院提起民事诉讼 [1]。\n2. 如果各方当事人一致请求交警部门调解，应当在收到交通事故认定书之日起10日内提出书面调解申请 [2]。\n3. 交警部门调解的期限为10日。调解达成协议的，会制作调解书，经各方签字后生效；调解未达成协议的，会制作调解终结书 [2]。\n4. 如果当事人已向人民法院提起民事诉讼，交警部门不再受理调解申请；调解期间当事人提起诉讼的，调解终止 [2]。\n5. 此外，当事人也可以向设在交通警察大队的人民调解组织申请调解 [3]。\n\n因此，交通事故损害赔偿有争议是可以找交警调解的，但需注意申请时限、方式以及与其他救济途径（如诉讼）之间的互斥关系。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9404184.html",
+          "publish_date": "2021-11-29",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.9814209450873506
+        },
+        {
+          "index": 2,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.9495317626391752
+        },
+        {
+          "index": 3,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.9137182452351595
+        }
+      ]
+    },
+    {
+      "case_id": "life-0181",
+      "question": "交警调解交通事故赔偿期限是多久？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 1.0,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据现行法规，交警调解交通事故赔偿的期限为10日。具体规定如下：\n\n1. 调解期限：公安机关交通管理部门调解交通事故损害赔偿争议的期限为10日。调解达成协议的，制作调解书；未达成协议的，制作调解终结书 [1][2]。\n2. 起算时间：调解自调解开始之日起计算。调解开始日期根据事故后果确定：\n   - 造成人员死亡的，从办理丧葬事宜结束之日起开始；\n   - 造成人员受伤的，从治疗终结之日起开始；\n   - 因伤致残的，从定残之日起开始；\n   - 造成财产损失的，从确定损失之日起开始 [1][2][3]。\n3. 特殊情形：如果公安机关交通管理部门受理调解申请时，已超过上述规定的开始时间，则调解自受理调解申请之日起开始 [2][3]。\n\n请注意，当事人申请调解需在收到道路交通事故认定书（或相关证明、复核结论）之日起10日内，各方一致提出书面申请 [1][2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.9466373759854403
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8739879690033012
+        },
+        {
+          "index": 3,
+          "title": "公安机关交通管理部门受理调解申请后，应当按照下列规定日期开始调解。",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12696422.html",
+          "publish_date": "2026-03-23",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8171804054848384
+        }
+      ]
+    },
+    {
+      "case_id": "life-0182",
+      "question": "事故赔偿调解从什么时候开始？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.25,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据事故造成的后果不同，调解开始的时间也不同，具体规定如下 [1][2][3]：\n\n1. 造成人员死亡的，调解从规定的办理丧葬事宜时间结束之日起开始。\n2. 造成人员受伤的，调解从治疗终结之日起开始。\n3. 因伤致残的，调解从定残之日起开始。\n4. 造成财产损失的，调解从确定损失之日起开始。\n\n如果公安机关交通管理部门受理调解申请时，已经超过了上述规定的时间，那么调解自受理调解申请之日起开始 [2][3]。调解开始后，公安机关交通管理部门应当在十日内制作调解书或调解终结书 [1][2][3]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.9357083754770948
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8956066942534858
+        },
+        {
+          "index": 3,
+          "title": "公安机关交通管理部门受理调解申请后，应当按照下列规定日期开始调解。",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12696422.html",
+          "publish_date": "2026-03-23",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.872365600168231
+        }
+      ]
+    },
+    {
+      "case_id": "life-0183",
+      "question": "道路交通事故认定书里面应该写什么？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行有效的《道路交通事故处理程序规定》第六十四条，道路交通事故认定书应当载明以下内容：\n\n1. 道路交通事故当事人、车辆、道路和交通环境等基本情况；\n2. 道路交通事故发生经过；\n3. 道路交通事故证据及事故形成原因分析；\n4. 当事人导致道路交通事故的过错及责任或者意外原因；\n5. 作出道路交通事故认定的公安机关交通管理部门名称和日期。\n\n此外，道路交通事故认定书应当由交通警察签名或者盖章，并加盖公安机关交通管理部门道路交通事故处理专用章。[1][2]\n\n需要说明的是，对于交通肇事逃逸案件尚未侦破时，应受害方申请制作的认定书，还需载明事故发生的时间、地点、受害人情况及调查得到的事实，以及受害方当事人的责任。[1]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8923777867269401
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故认定书应当载明以下内容。",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12652648.html",
+          "publish_date": "2026-02-25",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8873013905220066
+        }
+      ]
+    },
+    {
+      "case_id": "life-0184",
+      "question": "事故认定书需要包含哪些内容？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行有效的《道路交通事故处理程序规定》第六十四条，道路交通事故认定书应当载明以下内容 [2]：\n\n1. 道路交通事故当事人、车辆、道路和交通环境等基本情况；\n2. 道路交通事故发生经过；\n3. 道路交通事故证据及事故形成原因分析；\n4. 当事人导致道路交通事故的过错及责任或者意外原因；\n5. 作出道路交通事故认定的公安机关交通管理部门名称和日期。\n\n此外，道路交通事故认定书应当由交通警察签名或者盖章，并加盖公安机关交通管理部门道路交通事故处理专用章 [1][2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故认定书应当载明以下内容。",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12652648.html",
+          "publish_date": "2026-02-25",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8803550978449917
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8791339904792123
+        }
+      ]
+    },
+    {
+      "case_id": "life-0185",
+      "question": "拿到事故认定书要看哪些信息？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "拿到道路交通事故认定书后，应当重点核对以下信息：\n\n1. 认定书是否载明了法定必备内容，包括：当事人、车辆、道路和交通环境等基本情况；事故发生经过；事故证据及形成原因分析；当事人导致事故的过错及责任或者意外原因；作出认定的公安机关交通管理部门名称和日期。[1][2]\n2. 认定书是否有交通警察签名或者盖章，并加盖公安机关交通管理部门道路交通事故处理专用章。[1][2]\n3. 认定书是否告知了您申请复核、申请调解和提起民事诉讼的权利及相应期限。[1]\n4. 注意送达时间，认定书应当在制作后三日内送达当事人。[1]\n\n您收到认定书后，有权查阅、复制、摘录公安机关交通管理部门处理事故的证据材料，但涉及国家秘密、商业秘密、个人隐私或者证人要求保密的内容除外。[1]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8783863741695611
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故认定书应当载明以下内容。",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12652648.html",
+          "publish_date": "2026-02-25",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.861141511075962
+        }
+      ]
+    },
+    {
+      "case_id": "life-0186",
+      "question": "哪些交通事故可以走简易程序？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.3333,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据现行规定，可以适用简易程序处理的交通事故包括以下两类，但有交通肇事、危险驾驶犯罪嫌疑的除外 [1][2]：\n\n1. 财产损失事故；\n2. 受伤当事人伤势轻微，且各方当事人一致同意适用简易程序处理的伤人事故。\n\n适用简易程序时，可以由一名交通警察处理 [1][2]。处理过程中，交通警察应在固定现场证据后，责令当事人撤离现场，恢复交通；拒不撤离的，予以强制撤离 [2]。对于未造成人身伤亡、事实清楚且机动车可以移动的事故，交通警察也可以适用简易程序处理，并当场出具事故认定书 [3]。\n\n此外，若当事人为未成年人、精神病人等无民事行为能力人或限制民事行为能力人，适用简易程序时应当通知其监护人或者近亲属到场 [4]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "公安机关交通管理部门可以适用简易程序处理以下道路交通事故，但有交通肇事、危险驾驶犯罪嫌疑的除外。",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12521043.html",
+          "publish_date": "2025-11-28",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8565053104958558
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8518275557248314
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7594884509306927
+        },
+        {
+          "index": 4,
+          "title": "交通事故处理流程",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "publish_date": "2021-03-17",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故处理流程",
+          "score": 0.7160925179582971
+        }
+      ]
+    },
+    {
+      "case_id": "life-0187",
+      "question": "轻微事故交警能不能简易处理？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行规定，交通警察可以对符合条件的轻微事故适用简易程序处理。\n\n具体来说，可以适用简易程序处理的道路交通事故包括两类 [1][2]：\n1. 财产损失事故；\n2. 受伤当事人伤势轻微，且各方当事人一致同意适用简易程序处理的伤人事故。\n\n适用简易程序时，可以由一名交通警察处理 [1][2]。处理流程上，交通警察在固定现场证据后，会责令当事人撤离现场恢复交通，并根据证据认定责任，当场制作道路交通事故认定书；不具备当场制作条件的，应在三日内制作 [1]。\n\n需要特别注意的是，如果事故存在交通肇事、危险驾驶犯罪嫌疑，则不能适用简易程序 [2]。此外，对于造成人员伤亡和财产损失需要勘验、检查现场的，应按照勘查现场工作规范进行，不适用简易程序 [3]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8279920535555929
+        },
+        {
+          "index": 2,
+          "title": "公安机关交通管理部门可以适用简易程序处理以下道路交通事故，但有交通肇事、危险驾驶犯罪嫌疑的除外。",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12521043.html",
+          "publish_date": "2025-11-28",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8184230321613777
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7378849440555135
+        }
+      ]
+    },
+    {
+      "case_id": "life-0188",
+      "question": "交通事故简易程序适用条件是什么？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行规定，公安机关交通管理部门可以适用简易程序处理的道路交通事故需满足以下条件，但有交通肇事、危险驾驶犯罪嫌疑的除外 [1][2]：\n\n1. 财产损失事故 [1][2]。\n2. 受伤当事人伤势轻微，且各方当事人一致同意适用简易程序处理的伤人事故 [1][2]。\n\n适用简易程序的，可以由一名交通警察处理 [1][2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "公安机关交通管理部门可以适用简易程序处理以下道路交通事故，但有交通肇事、危险驾驶犯罪嫌疑的除外。",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12521043.html",
+          "publish_date": "2025-11-28",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8324274505967362
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.820308833342245
+        }
+      ]
+    },
+    {
+      "case_id": "life-0189",
+      "question": "哪些交通事故不能由交警调解？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行《道路交通事故处理程序规定》[1]及深圳市公安局交通警察局的官方说明[3]，有下列情形之一的，不适用交警调解：\n\n1. 当事人对道路交通事故认定有异议的 [1][3]。\n2. 当事人拒绝在道路交通事故认定书上签名的 [1][3]。\n3. 当事人不同意调解的 [1][3]。\n\n此外，根据《中华人民共和国道路交通安全法实施条例》第九十六条，当事人向人民法院提起民事诉讼的，公安机关交通管理部门不再受理调解申请；调解期间当事人向人民法院提起民事诉讼的，调解终止 [4]。\n\n在上述不适用调解的情形下，交通警察可以在道路交通事故认定书上载明有关情况后，将认定书送达当事人 [1][3]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.836652359840766
+        },
+        {
+          "index": 3,
+          "title": "有下列情形之一的，不适用调解，交通警察可以在道路事故认定书上载明有关情况后，将道路交通事故认定书送达当事人。",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12617525.html",
+          "publish_date": "2026-01-26",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8094384307807461
+        },
+        {
+          "index": 4,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.8065257834601994
+        }
+      ]
+    },
+    {
+      "case_id": "life-0190",
+      "question": "事故不适用调解时交警会怎么处理？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 1.0,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据《道路交通事故处理程序规定》第二十六条，有下列情形之一的，不适用调解，交通警察可以在道路交通事故认定书上载明有关情况后，将道路交通事故认定书送达当事人：（一）当事人对道路交通事故认定有异议的；（二）当事人拒绝在道路交通事故认定书上签名的；（三）当事人不同意调解的。[1]\n\n同时，根据深圳市公安局交通警察局发布的处理流程，当事人申请超过法定时限或者对道路交通事故认定有异议的，公安机关交通管理部门会制作《道路交通事故处理（不调解）通知书》，说明不予调解的理由和依据，送达当事人并告知其可以向人民法院提起民事诉讼或者申请人民调解委员会进行调解。[3]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8782817623804522
+        },
+        {
+          "index": 3,
+          "title": "交通事故处理流程",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "publish_date": "2021-03-17",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故处理流程",
+          "score": 0.7293236168225932
+        }
+      ]
+    },
+    {
+      "case_id": "life-0191",
+      "question": "发生交通事故交强险怎么赔？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行法律法规，交强险的赔偿规则主要如下：\n\n1. 赔偿对象与范围：交强险保障的是被保险机动车发生道路交通事故造成的本车人员、被保险人以外的受害人的人身伤亡和财产损失。保险公司在交强险责任限额范围内予以赔偿 [2]。\n2. 特殊情形下的赔偿：\n   即使存在驾驶人未取得驾驶资格、醉酒、服用国家管制精神药品或麻醉药品等情形，导致第三人人身损害的，当事人仍可请求保险公司在交强险责任限额范围内予以赔偿，人民法院应予支持 [1]。\n   但需注意，在上述特殊情形下，保险公司对于垫付的抢救费用有权向致害人追偿；对于造成的财产损失，保险公司不承担赔偿责任 [2]。\n3. 投保人自身损害：投保人允许的驾驶人驾驶机动车致使投保人遭受损害的，除投保人为本车上人员外，当事人请求承保交强险的保险公司在责任限额范围内予以赔偿的，人民法院应予支持 [1]。\n4. 多名被侵权人：同一交通事故有多个被侵权人同时起诉的，法院按照各被侵权人的损失比例确定交强险的赔偿数额 [1]。\n5. 车辆所有权变动或改装：机动车所有权在交强险合同有效期内发生变动，或机动车在合同有效期内发生改装、使用性质改变等导致危险程度增加的情形，发生交通事故后，保险公司不能以此为由免除赔偿责任，仍应在责任限额内赔偿 [1]。\n6. 机动车与非机动车/行人事故：在广东省内，机动车与非机动车驾驶人、行人之间发生事故，先由保险公司在交强险责任限额内赔偿。不足部分，再根据非机动车驾驶人、行人的事故责任大小，由机动车一方按不同比例承担赔偿责任 [3]。\n\n请注意，以上赔偿均以交强险责任限额为限。具体赔偿金额需根据事故责任、受害人损失及当地交强险限额标准确定。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "source_org": "最高人民法院",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff808181799def980179b09032ff17a9&title=%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E6%8D%9F%E5%AE%B3%E8%B5%94%E5%81%BF%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A",
+          "publish_date": "2020-12-29",
+          "effective_date": "2021-01-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.7624756850134458
+        },
+        {
+          "index": 2,
+          "title": "机动车交通事故责任强制保险条例",
+          "source_org": "国务院",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413475081cf7&title=%E6%9C%BA%E5%8A%A8%E8%BD%A6%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E8%B4%A3%E4%BB%BB%E5%BC%BA%E5%88%B6%E4%BF%9D%E9%99%A9%E6%9D%A1%E4%BE%8B",
+          "publish_date": "2019-03-02",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.7524598667543911
+        },
+        {
+          "index": 3,
+          "title": "广东省道路交通安全条例",
+          "source_org": "广东省交通运输厅（来源：广东省人民代表大会常务委员会）",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "publish_date": "2023-01-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/广东地方性法规",
+          "score": 0.7388955685041972
+        }
+      ]
+    },
+    {
+      "case_id": "life-0192",
+      "question": "交通事故有人受伤保险公司先赔吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行法律法规，交通事故中有人受伤，保险公司是否“先赔”需区分抢救费用与整体赔偿两种情况。\n\n1. 关于抢救费用的支付或垫付\n肇事车辆参加机动车第三者责任强制保险（交强险）的，因抢救受伤人员需要保险公司支付抢救费用的，由公安机关交通管理部门通知保险公司。保险公司在接到通知并核对后，应当及时向医疗机构支付或垫付抢救费用 [2][4]。医疗机构不得因抢救费用未及时支付而拖延救治 [3]。如果抢救费用超过交强险责任限额、车辆未参保或肇事后逃逸，则由道路交通事故社会救助基金先行垫付 [3]。\n\n2. 关于人身伤亡、财产损失的整体赔偿\n机动车发生交通事故造成人身伤亡、财产损失的，由保险公司在交强险责任限额范围内予以赔偿；不足的部分，再按照事故当事人的过错责任划分承担 [3][5]。这意味着，在交强险责任限额内的赔偿，保险公司是法定的第一顺位赔偿主体。即使驾驶人存在未取得驾驶资格、醉酒等特定违法情形，造成第三人人身损害的，当事人仍可请求保险公司在交强险责任限额范围内予以赔偿 [1]。\n\n综上，对于受伤人员的抢救费用，保险公司在接到公安交管部门通知后有义务及时支付或垫付；对于事故造成的整体人身伤亡损失，保险公司应在交强险责任限额内先行赔偿，不足部分再按责任划分。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "source_org": "最高人民法院",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff808181799def980179b09032ff17a9&title=%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E6%8D%9F%E5%AE%B3%E8%B5%94%E5%81%BF%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A",
+          "publish_date": "2020-12-29",
+          "effective_date": "2021-01-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.7868111823919117
+        },
+        {
+          "index": 2,
+          "title": "机动车交通事故责任强制保险条例",
+          "source_org": "国务院",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413475081cf7&title=%E6%9C%BA%E5%8A%A8%E8%BD%A6%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E8%B4%A3%E4%BB%BB%E5%BC%BA%E5%88%B6%E4%BF%9D%E9%99%A9%E6%9D%A1%E4%BE%8B",
+          "publish_date": "2019-03-02",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.7850499135457275
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7830444382250235
+        },
+        {
+          "index": 4,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7782848100343608
+        },
+        {
+          "index": 5,
+          "title": "广东省道路交通安全条例",
+          "source_org": "广东省交通运输厅（来源：广东省人民代表大会常务委员会）",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "publish_date": "2023-01-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/广东地方性法规",
+          "score": 0.7722189592683788
+        }
+      ]
+    },
+    {
+      "case_id": "life-0193",
+      "question": "交强险赔完不够的部分谁承担？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《中华人民共和国道路交通安全法》第七十六条，机动车发生交通事故造成人身伤亡、财产损失的，先由保险公司在交强险责任限额范围内予以赔偿；不足的部分，再按照事故责任划分来承担赔偿责任 [3]。\n\n具体不足部分的承担规则，在《广东省道路交通安全条例》第四十六条中有明确规定。以机动车与非机动车驾驶人、行人之间发生事故为例：\n1. 非机动车驾驶人、行人无事故责任的，由机动车一方承担赔偿责任 [1]。\n2. 非机动车驾驶人、行人负次要责任的，由机动车一方承担百分之八十的赔偿责任 [1]。\n3. 非机动车驾驶人、行人负同等责任的，由机动车一方承担百分之六十的赔偿责任 [1]。\n\n此外，如果涉及抢救费用超过交强险责任限额、机动车未投保交强险或肇事后逃逸等情况，根据《机动车交通事故责任强制保险条例》第二十四条，可由道路交通事故社会救助基金先行垫付部分或全部抢救费用，之后救助基金管理机构有权向事故责任人追偿 [4]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "广东省道路交通安全条例",
+          "source_org": "广东省交通运输厅（来源：广东省人民代表大会常务委员会）",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "publish_date": "2023-01-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/广东地方性法规",
+          "score": 0.7574080543621098
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7427948311778285
+        },
+        {
+          "index": 4,
+          "title": "机动车交通事故责任强制保险条例",
+          "source_org": "国务院",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413475081cf7&title=%E6%9C%BA%E5%8A%A8%E8%BD%A6%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E8%B4%A3%E4%BB%BB%E5%BC%BA%E5%88%B6%E4%BF%9D%E9%99%A9%E6%9D%A1%E4%BE%8B",
+          "publish_date": "2019-03-02",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.7230248054202834
+        }
+      ]
+    },
+    {
+      "case_id": "life-0194",
+      "question": "机动车和行人发生事故赔偿责任怎么分？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.75,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据现行法律法规，机动车与行人发生交通事故的赔偿责任划分遵循以下原则：\n\n首先，由保险公司在机动车第三者责任强制保险责任限额范围内予以赔偿。不足的部分，再按以下规则确定赔偿责任 [2][4]。\n\n具体责任划分如下：\n\n1. 行人没有过错的，由机动车一方承担全部赔偿责任 [2][3]。\n2. 有证据证明行人有过错的，根据过错程度适当减轻机动车一方的赔偿责任 [2][3]。广东省的地方性法规对此有更具体的比例划分：行人负次要责任的，机动车一方承担80%的赔偿责任；负同等责任的，承担60%；负主要责任的，承担40% [4]。\n3. 机动车一方没有过错的，承担不超过百分之十的赔偿责任 [2][3]。广东省条例进一步明确，行人负事故全部责任时，机动车一方承担不超过10%的赔偿责任 [4]。\n4. 交通事故的损失是由行人故意碰撞机动车造成的，机动车一方不承担赔偿责任 [2][3][4]。\n\n需要特别说明的是，如果行人碰撞的是处于静止状态的机动车，且机动车一方无事故责任的，机动车一方不承担赔偿责任 [4]。",
+      "sources": [
+        {
+          "index": 2,
+          "title": "机动车发生交通事故造成人身伤亡、财产损失的，由保险公司在机动车第三者责任强制保险责任限额范围内予以赔偿；不足的部分，按照那些规定承担赔偿责任？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10384185.html",
+          "publish_date": "2023-01-16",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.8054124026117206
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.802145888215551
+        },
+        {
+          "index": 4,
+          "title": "广东省道路交通安全条例",
+          "source_org": "广东省交通运输厅（来源：广东省人民代表大会常务委员会）",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "publish_date": "2023-01-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/广东地方性法规",
+          "score": 0.7692496596950154
+        }
+      ]
+    },
+    {
+      "case_id": "life-0195",
+      "question": "交通肇事罪什么情况会立案？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行有效的官方依据，交通肇事罪的立案标准如下：\n\n1. 死亡一人或者重伤三人以上，负事故全部或者主要责任的 [1]。\n2. 死亡三人以上，负事故同等责任的 [1]。\n3. 造成公共财产或者他人财产直接损失，负事故全部或者主要责任，无能力赔偿数额在三十万元以上的 [1]。\n\n此外，交通肇事致一人以上重伤，负事故全部或者主要责任，并具有以下情形之一的，也以交通肇事罪定罪处罚 [1]：\n1. 酒后、吸食毒品后驾驶机动车辆的；\n2. 无驾驶资格驾驶机动车辆的；\n3. 明知是安全装置不全或者安全机件失灵的机动车辆而驾驶的；\n4. 明知是无牌证或者已报废的机动车辆而驾驶的；\n5. 严重超载驾驶的；\n6. 为逃避法律追究逃离事故现场的。\n\n上述依据来源于深圳市公安局交通警察局发布的《交通肇事罪的立案标准和量刑标准》，发布日期为2022年4月12日，目前处于现行有效状态 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "交通肇事罪的立案标准和量刑标准？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9692735.html",
+          "publish_date": "2022-04-12",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故责任划分规则",
+          "score": 0.7998234986900936
+        }
+      ]
+    },
+    {
+      "case_id": "life-0196",
+      "question": "严重交通事故会不会构成交通肇事罪？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据您提供的官方依据，严重交通事故在符合特定条件时，会构成交通肇事罪。\n\n构成交通肇事罪需满足“发生重大事故”的要件，具体立案标准依据事故后果和责任划分确定。根据最高人民法院的司法解释，交通肇事具有下列情形之一的，处三年以下有期徒刑或者拘役 [1]：\n\n1. 死亡一人或者重伤三人以上，负事故全部或者主要责任的；\n2. 死亡三人以上，负事故同等责任的；\n3. 造成公共财产或者他人财产直接损失，负事故全部或者主要责任，无能力赔偿数额在三十万元以上的。\n\n此外，交通肇事致一人以上重伤，负事故全部或者主要责任，并具有酒后驾车、无证驾驶、驾驶安全装置不全车辆、驾驶无牌证或报废车辆、严重超载、为逃避法律追究逃离事故现场等情形之一的，也以交通肇事罪定罪处罚 [1]。\n\n因此，严重交通事故是否构成交通肇事罪，关键在于事故造成的后果（人员伤亡或重大财产损失）以及当事人在事故中承担的责任是否达到上述法定标准。构成犯罪后，将依法追究刑事责任，并由公安机关交通管理部门吊销机动车驾驶证 [2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "交通肇事罪的立案标准和量刑标准？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9692735.html",
+          "publish_date": "2022-04-12",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故责任划分规则",
+          "score": 0.775657171441444
+        },
+        {
+          "index": 2,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.713867482930324
+        }
+      ]
+    },
+    {
+      "case_id": "life-0197",
+      "question": "交通肇事罪量刑标准是什么？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行法律法规，交通肇事罪的量刑标准主要依据《刑法》第一百三十三条及相关司法解释确定，具体如下：\n\n1. 基本量刑：违反交通运输管理法规，因而发生重大事故，致人重伤、死亡或者使公私财产遭受重大损失的，处三年以下有期徒刑或者拘役。[1]\n\n2. 加重情节：交通运输肇事后逃逸或者有其他特别恶劣情节的，处三年以上七年以下有期徒刑。[1]\n\n3. 特别加重情节：因逃逸致人死亡的，处七年以上有期徒刑。[1]\n\n关于“重大事故”的具体立案标准，根据最高人民法院的司法解释，交通肇事具有下列情形之一的，处三年以下有期徒刑或者拘役：\n（1）死亡一人或者重伤三人以上，负事故全部或者主要责任的；\n（2）死亡三人以上，负事故同等责任的；\n（3）造成公共财产或者他人财产直接损失，负事故全部或者主要责任，无能力赔偿数额在三十万元以上的。[1]\n\n此外，交通肇事致一人以上重伤，负事故全部或者主要责任，并具有酒后驾车、无驾驶资格、明知车辆安全装置不全或为报废车而驾驶、严重超载、为逃避法律追究逃离事故现场等情形之一的，以交通肇事罪定罪处罚。[1]\n\n需要注意的是，构成交通肇事罪除追究刑事责任外，还将由公安机关交通管理部门吊销机动车驾驶证；若造成交通事故后逃逸，则终生不得重新取得机动车驾驶证。[2]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "交通肇事罪的立案标准和量刑标准？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9692735.html",
+          "publish_date": "2022-04-12",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故责任划分规则",
+          "score": 0.8348914307544797
+        },
+        {
+          "index": 2,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.6558208526021835
+        }
+      ]
+    },
+    {
+      "case_id": "life-0198",
+      "question": "驾驶证快到期了怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行规定，您应当在驾驶证有效期满前九十日内办理换证 [1][2][3]。申请时需确认申请信息，并提交机动车驾驶人的身份证明以及医疗机构出具的有关身体条件的证明 [2][3]。\n\n如果您因服兵役、出国（境）等原因无法在规定时间内办理，可以在驾驶证有效期内或者有效期届满一年内，向驾驶证核发地车辆管理所申请延期办理，延期期限最长不超过三年，但延期期间不得驾驶机动车 [2][3]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "驾驶证期满换证业务允许提前多长时间办理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+          "publish_date": "2026-02-05",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.8370300708020085
+        },
+        {
+          "index": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "publish_date": "2025-03-04",
+          "effective_date": "2025-01-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.8155249774589474
+        },
+        {
+          "index": 3,
+          "title": "机动车驾驶证申领和使用规定",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.8135249774589474
+        }
+      ]
+    },
+    {
+      "case_id": "life-0199",
+      "question": "驾驶证期满换证可以提前多久？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《机动车驾驶证申领和使用规定》（公安部令第172号）第六十三条，机动车驾驶人应当于机动车驾驶证有效期满前九十日内申请换证。[1][2]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "驾驶证期满换证业务允许提前多长时间办理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+          "publish_date": "2026-02-05",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.8587955410968576
+        },
+        {
+          "index": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "publish_date": "2025-03-04",
+          "effective_date": "2025-01-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.802034032904123
+        }
+      ]
+    },
+    {
+      "case_id": "life-0200",
+      "question": "我的驾驶证还有两个月到期能换证吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "可以办理。根据现行规定，机动车驾驶人应当在驾驶证有效期满前九十日内申请换证。您的驾驶证还有两个月到期，属于期满前九十日内的范围，符合办理条件。[1][2][3]\n\n申请时需确认申请信息，并提交以下证明、凭证：\n1. 机动车驾驶人的身份证明；\n2. 医疗机构出具的有关身体条件的证明。[2][3]\n\n您可以向驾驶证核发地或核发地以外的车辆管理所申请换证。[1][2][3]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "驾驶证期满换证业务允许提前多长时间办理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+          "publish_date": "2026-02-05",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.8689396031670015
+        },
+        {
+          "index": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "publish_date": "2025-03-04",
+          "effective_date": "2025-01-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.8226755491774017
+        },
+        {
+          "index": 3,
+          "title": "机动车驾驶证申领和使用规定",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.8206755491774017
+        }
+      ]
+    }
+  ]
+}

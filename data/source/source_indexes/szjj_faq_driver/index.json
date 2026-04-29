@@ -1,0 +1,44 @@
+{
+  "source_id": "szjj_faq_driver",
+  "source_name": "深圳交警业务知识库-驾驶证",
+  "source_org": "深圳市公安局交通警察局",
+  "index_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/",
+  "fetched_at": "2026-04-29T10:19:41.015758",
+  "page_hash": "c7df4053d086b563e780dcb20e2c606a95c43e1b2e2b1dbd4cd5211d5424b8d6",
+  "item_count": 3,
+  "new_item_count": 0,
+  "dropped_from_snapshot_count": 17,
+  "items": [
+    {
+      "title": "20 2026-04 办理驾驶证审验业务，需要先处理交通违法记录... 答：需要，否则审验不予通过。 根据《机动车驾驶证申领和使用规定》（公安部令第172号）第七十三条规定： 机动车驾驶证审验内容包括：（一）道路交通安全违法行为、交通事故处理情况；（二）身体条件情况；（三）道路交通安全违法行为记分及记满12分后参加学习和考试情况。对道路交通安全违法行为或者交通事故未处理完毕的、身体条件不符合驾驶许可条件的、未按照规定参加学习、教育和考试的，不予通过审验。 relaceHTML(12744610);",
+      "url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12744610.html",
+      "publish_date": "2022-08-03",
+      "summary": null,
+      "fingerprint": "9afdcce91b815c7a",
+      "source_id": "szjj_faq_driver",
+      "source_name": "深圳交警业务知识库-驾驶证",
+      "source_org": "深圳市公安局交通警察局"
+    },
+    {
+      "title": "02 2026-04 可以初次申领的驾驶证准驾车型有哪些？ 答：初次申领机动车驾驶证的，可以申请以下准驾车型。 根据《机动车驾驶证申领和使用规定》（公安部令第172号）第十六条规定：初次申领机动车驾驶证的，可以申请准驾车型为城市公交车、大型货车、小型汽车、小型自动挡汽车、低速载货汽车、三轮汽车、残疾人专用小型自动挡载客汽车、普通三轮摩托车、普通二轮摩托车、轻便摩托车、轮式专用机械车、无轨电车、有轨电车的机动车驾驶证。 relaceHTML(12717662);",
+      "url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12717662.html",
+      "publish_date": "2026-04-02",
+      "summary": null,
+      "fingerprint": "bb016e358d433af2",
+      "source_id": "szjj_faq_driver",
+      "source_name": "深圳交警业务知识库-驾驶证",
+      "source_org": "深圳市公安局交通警察局"
+    },
+    {
+      "title": "27 2026-03 第一次驾驶证到期了，换发的驾驶证有效期为多... 答：长期有效。 根据《机动车驾驶证申领和使用规定》（公安部令第172号） 第六十二条有关规定：机动车驾驶人在机动车驾驶证的六年有效期内，每个记分周期均未记满12分的，换发十年有效期的机动车驾驶证；在机动车驾驶证的十年有效期内，每个记分周期均未记满12分的，换发长期有效的机动车驾驶证。 relaceHTML(12706656);",
+      "url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12706656.html",
+      "publish_date": "2026-03-27",
+      "summary": null,
+      "fingerprint": "21f4e9a00dc6797d",
+      "source_id": "szjj_faq_driver",
+      "source_name": "深圳交警业务知识库-驾驶证",
+      "source_org": "深圳市公安局交通警察局"
+    }
+  ],
+  "fetch_method": "curl"
+}

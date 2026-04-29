@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shenzhen-traffic-kb"
+version = "0.1.0"
+description = "Official-source Shenzhen traffic law knowledge base and RAG assistant."
+readme = "docs/rag_design.md"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=1.0.0",
+    "fastapi>=0.115.0",
+    "requests>=2.31.0",
+    "PyYAML>=6.0.0",
+    "uvicorn[standard]>=0.30.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["RagService*", "KnowledgeBase*", "RetrieveService*", "LlmService*", "QaService*", "ApiService*", "Evaluation*"]
+
+[tool.pyright]
+include = ["RagService", "KnowledgeBase", "RetrieveService", "LlmService", "QaService", "ApiService", "Evaluation", "main.py"]
+pythonVersion = "3.12"
+typeCheckingMode = "basic"
+
+[tool.ruff]
+src = ["RagService", "KnowledgeBase", "RetrieveService", "LlmService", "QaService", "ApiService", "Evaluation"]
+line-length = 120

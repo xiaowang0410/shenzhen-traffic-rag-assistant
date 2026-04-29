@@ -1,0 +1,1113 @@
+{
+  "summary": {
+    "total_cases": 25,
+    "answer_scored_cases": 25,
+    "out_of_scope_cases": 0,
+    "top_k": 5,
+    "use_vector": true,
+    "use_rerank": true,
+    "workers": 25,
+    "answer_pass_rate": 0.56,
+    "source_correct_rate": 0.56,
+    "avg_term_coverage": 0.6133,
+    "avg_source_group_coverage": 0.56,
+    "out_of_scope_accuracy": 0.0,
+    "elapsed_seconds": 34.316,
+    "avg_latency_seconds": 1.373
+  },
+  "results": [
+    {
+      "case_id": "life-0451",
+      "question": "请问在深圳，小剐蹭堵路了应该先拍照还是等交警？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 1.0,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据现行规定，在深圳发生仅造成轻微财产损失且基本事实清楚的小剐蹭事故，当事人应当先拍照固定证据，然后立即撤离现场，再协商处理。\n\n具体处理流程如下：\n1. 确保安全后，先对事故现场进行拍照或采用其他方式固定证据 [1][2]。\n2. 完成证据固定后，立即将车辆移至不妨碍交通的地点，再协商损害赔偿事宜 [1][3]。\n3. 如果应当自行撤离而未撤离，造成交通堵塞的，交通警察将责令撤离，并可对驾驶人处以200元罚款 [1]。\n\n请注意，上述流程适用于未造成人身伤亡、基本事实清楚的轻微财产损失事故。如果事故不符合自行协商条件（例如涉及人身伤亡、无证驾驶等），则应当保护现场并立即报警等候处理 [2][3]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.7939185049838016
+        },
+        {
+          "index": 2,
+          "title": "交通事故处理流程",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "publish_date": "2021-03-17",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故处理流程",
+          "score": 0.7449985050165316
+        },
+        {
+          "index": 3,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "publish_date": "2021-12-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.6723877766320209
+        }
+      ]
+    },
+    {
+      "case_id": "life-0452",
+      "question": "请问在深圳，财产损失事故撤离现场有什么要求？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.75,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "在深圳发生财产损失事故，撤离现场的要求如下：\n\n1. 机动车与机动车、机动车与非机动车之间发生财产损失事故，当事人应当在确保安全的前提下，采取现场拍照或标划现场位置等方式固定证据后，立即撤离现场，将车辆移至不妨碍交通的地点，再协商处理损害赔偿事宜 [1]。\n2. 非机动车与非机动车或行人之间发生财产损失事故，当事人应当先撤离现场，再协商处理损害赔偿事宜 [1]。\n3. 仅造成轻微财产损失且基本事实清楚的，当事人应当先撤离现场再进行协商处理 [2][3]。\n4. 对应当自行撤离现场而未撤离的，交通警察会责令当事人撤离现场；造成交通堵塞的，对驾驶人处以200元罚款 [1]。交通警察在处理时，也会在固定证据后责令撤离，拒不撤离的将强制撤离 [1]。\n\n请注意，上述要求不包含有《道路交通事故处理程序规定》第十三条第一款所列情形（如涉及人身伤亡等）的事故。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.9303362050891342
+        },
+        {
+          "index": 2,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "publish_date": "2021-12-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8132021361770871
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7775445530477156
+        }
+      ]
+    },
+    {
+      "case_id": "life-0453",
+      "question": "请问在深圳，交通事故当时没报警，后来还能报警吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "可以。根据《道路交通事故处理程序规定》第十八条，发生道路交通事故后当事人未报警，在事故现场撤离后又报警请求处理的，公安机关交通管理部门应当予以记录，并在三日内作出是否受理的决定。经核查事故事实存在的，应当受理；经核查无法证明事故事实存在，或者不属于其管辖的，应当书面告知当事人并说明理由 [1][3]。深圳交警的办事指引也明确，事后报警的，交警部门会在三日内根据当事人提供的证据或线索进行核查，并据此决定受理或不予受理 [2]。因此，事后报警是允许的，但能否受理取决于能否核查确认事故事实存在。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "发生道路交通事故后当事人未报警，在事故现场撤离后，当事人事后报警的应该怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10157150.html",
+          "publish_date": "2022-10-09",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.870507455411393
+        },
+        {
+          "index": 2,
+          "title": "交通事故处理流程",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "publish_date": "2021-03-17",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故处理流程",
+          "score": 0.8419676739994885
+        },
+        {
+          "index": 3,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8336981756894988
+        }
+      ]
+    },
+    {
+      "case_id": "life-0454",
+      "question": "请问在深圳，事故现场撤了以后才想报警怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《道路交通事故处理程序规定》第十八条，发生道路交通事故后当事人未报警，在事故现场撤离后，当事人又报警请求公安机关交通管理部门处理的，公安机关交通管理部门应当按照规定记录，并在三日内作出是否接受案件的决定。经核查事故事实存在的，应当受理并制作受案登记表；经核查无法证明事故事实存在，或不属于其管辖的，应当书面告知当事人并说明理由。[1][2]\n\n深圳市公安局交通警察局进一步明确，核查工作将根据当事人提供的证据或案件线索，对事发地点道路情况、事故车辆情况等进行核查，并查找询问当事人和证人。若无法证明事故事实存在或不属于管辖，将制作《不予受理告知书》并送达当事人。[3]\n\n因此，事故现场撤离后仍可报警，但需尽快提供相关证据线索，以便交警部门在三日内核查并决定是否受理。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "发生道路交通事故后当事人未报警，在事故现场撤离后，当事人事后报警的应该怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10157150.html",
+          "publish_date": "2022-10-09",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.9351240135640744
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.9259146747692472
+        },
+        {
+          "index": 3,
+          "title": "交通事故处理流程",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "publish_date": "2021-03-17",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故处理流程",
+          "score": 0.9107428085379043
+        }
+      ]
+    },
+    {
+      "case_id": "life-0455",
+      "question": "请问在深圳，小事故私了后反悔还能找交警吗？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.25,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据您提供的情况，如果小事故私了后一方反悔，您仍然可以寻求交警部门介入处理。\n\n依据《道路交通事故处理程序规定》第二十条，对于可以自行协商处理的财产损失事故，如果当事人对事实及成因有争议，可以通过互联网共同申请公安机关交通管理部门在线确定责任；当事人报警的，交通警察可以到场调查处理 [1]。这意味着，即使双方曾尝试私了，一旦产生争议，交警部门仍可介入。\n\n此外，如果对方反悔的具体行为属于“无正当理由未在约定的期限内办理定损、理赔手续”，并因此导致您无法获得保险理赔，您可以向深圳市公安机关交通管理部门报案。根据《深圳经济特区道路交通安全管理条例》第六十五条，交警部门会责令其改正 [3]。若经责令改正而拒不改正，当事人还可能面临五千元以上二万元以下的罚款，并可能被录入个人信用征信系统 [2][3]。\n\n需要提醒您，向交警部门寻求帮助时，您需要提供事故相关证据，例如现场照片、视频、自行协商协议书等，以便交警调查处理。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.7079467074580856
+        },
+        {
+          "index": 2,
+          "title": "关于印发《深圳市道路交通安全违法行为行政处罚裁量基准》的通知",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12134359.html",
+          "publish_date": "2025-04-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/深圳处罚标准",
+          "score": 0.6986442311883593
+        },
+        {
+          "index": 3,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.6583104613663333
+        }
+      ]
+    },
+    {
+      "case_id": "life-0456",
+      "question": "请问在深圳，不服道路交通事故认定书怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.75,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据现行规定，如果您对深圳的道路交通事故认定书有异议，可以采取以下方式：\n\n1. 提出书面复核申请。您可以在道路交通事故认定书送达之日起三日内，向作出认定的公安机关交通管理部门或其上一级部门提出书面复核申请。复核申请需载明复核请求、理由和主要证据，且同一事故的复核以一次为限。逾期提交的，将不予受理。[1]\n\n2. 复核审查后的处理。上一级公安机关交通管理部门经审查，如认为原认定存在事实不清、主要证据不足、适用法律错误、责任划分不公正或调查认定程序违法等情形，会作出责令重新调查、认定的复核结论。原办案单位应在十日内重新调查并作出认定，撤销原认定书。[1]\n\n3. 关于损害赔偿的争议。交通事故认定书是处理事故的证据。对于损害赔偿的争议，您可以请求公安机关交通管理部门调解，也可以直接向人民法院提起民事诉讼。[3]\n\n请注意，以上复核程序有严格的时间限制，务必在收到认定书后的三日内提出。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.7951816185908352
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7634326713318123
+        }
+      ]
+    },
+    {
+      "case_id": "life-0457",
+      "question": "请问在深圳，交通事故责任认定不服可以申请复核吗？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 1.0,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "可以申请复核。\n\n根据现行规定，当事人对道路交通事故认定有异议的，可以提出书面复核申请。具体要求和程序如下：\n\n1. 申请时限：应当自道路交通事故认定书送达之日起三日内提出书面复核申请。逾期提交的，不予受理 [2]。\n2. 申请形式：必须提交书面申请，并载明复核请求及其理由和主要证据 [2]。\n3. 受理机关：可以向作出认定的公安机关交通管理部门提出，由其移送上一级部门；也可以直接向上一级公安机关交通管理部门提出 [2]。\n4. 复核次数：同一事故的复核以一次为限，复核结论为最终认定 [2]。\n5. 审查与结论：上一级公安机关交通管理部门自受理之日起三十日内进行审查，并作出维持或责令重新调查、认定的复核结论 [2]。\n\n需要特别说明的是，您提到的“责任认定不服申请复核”在深圳的官方办事问答中曾表述为“重新认定”，并提到需在“法定的15日期限内申请”[1]。但该问答的发布日期较早（2022年5月13日），而作为现行部门规章的《道路交通事故处理程序规定》（2021年12月25日发布，2018年5月1日生效）明确规定了“三日内”的申请期限 [2]。根据优先以正式通告（此处为部门规章）为准的规则，申请复核的时限应以“三日”为准。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "申请交通事故责任重新认定需具备哪些条件？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9779063.html",
+          "publish_date": "2022-05-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8609284286416891
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8391323661906367
+        }
+      ]
+    },
+    {
+      "case_id": "life-0458",
+      "question": "请问在深圳，事故复核多久出结论？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.75,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据《道路交通事故处理程序规定》，上一级公安机关交通管理部门自受理复核申请之日起三十日内作出复核结论 [1]。复核结论作出后，应当在三日内送达各方当事人 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8743315576697679
+        }
+      ]
+    },
+    {
+      "case_id": "life-0459",
+      "question": "请问在深圳，申请交通事故责任重新认定需要什么条件？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.25,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据深圳市公安局交通警察局及国家相关规定，申请交通事故责任重新认定（即复核）需满足以下条件：\n\n1. 前提条件：必须已收到由公安机关交通管理部门作出的道路交通事故责任认定书，这是申请重新认定的首要条件 [1]。\n2. 实质条件：当事人对认定不服，必须提出事实依据和正当理由，不能仅凭主观认为认定不当。理由是否成立由重新认定机关审查 [1]。\n3. 时限条件：申请必须在收到认定书后的法定期限内提出。依据深圳市公安局交通警察局的规定，该期限为15日 [1]。\n4. 管辖机关：重新认定应向作出原认定的区（县）级交通事故责任认定委员会的上一级，即地（市）级交通事故责任认定委员会提出 [1]。\n5. 次数限制：重新认定只有一次机会，其作出的决定为最终认定，当事人不得再次申请 [1]。\n\n此外，根据国家《道路交通事故处理程序规定》，上一级公安机关交通管理部门在复核中，若发现原认定存在事实不清、主要证据不足、适用法律错误、责任划分不公正或调查认定违反法定程序等情形，会责令原办案单位重新调查认定 [2]。当事人也可委托代理人申请复核，但需提交载明委托事项和期限的授权委托书 [3]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "申请交通事故责任重新认定需具备哪些条件？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9779063.html",
+          "publish_date": "2022-05-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.9173534504240687
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.7248523378303664
+        },
+        {
+          "index": 3,
+          "title": "交通事故处理流程",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "publish_date": "2021-03-17",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故处理流程",
+          "score": 0.7010333887135537
+        }
+      ]
+    },
+    {
+      "case_id": "life-0460",
+      "question": "请问在深圳，事故责任认定书我觉得不公平怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.25,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "如果您对深圳交警出具的事故责任认定书有异议，认为不公平，可以依法申请复核。具体条件和流程如下：\n\n1. 申请复核的期限：您必须在收到道路交通事故认定书之日起的法定期限内提出申请。根据规定，这个期限是15日 [2]。\n2. 申请复核的机关：您需要向作出该认定书的区（县）级公安机关交通管理部门的上一级机关，即地（市）级交通事故责任认定委员会提出重新认定申请 [2]。\n3. 申请复核的材料与理由：您必须提交由公安机关交通管理部门作出的道路交通事故责任认定书原件，并且应当提出具体的事实依据和正当理由，不能仅凭主观感觉认为认定不当 [2]。\n4. 复核的终局性：请注意，重新认定只有一次机会。上一级机关作出的重新认定决定，即为该事故责任的最终认定，您不能再对此决定再次申请重新认定 [2]。\n\n另外，根据规定，如果您对事故认定有异议，该事故将不适用调解程序，交通警察可以在认定书上载明情况后直接送达给您 [5]。",
+      "sources": [
+        {
+          "index": 2,
+          "title": "申请交通事故责任重新认定需具备哪些条件？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9779063.html",
+          "publish_date": "2022-05-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8066616690883203
+        },
+        {
+          "index": 5,
+          "title": "有下列情形之一的，不适用调解，交通警察可以在道路事故认定书上载明有关情况后，将道路交通事故认定书送达当事人。",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12617525.html",
+          "publish_date": "2026-01-26",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.7586132324287209
+        }
+      ]
+    },
+    {
+      "case_id": "life-0461",
+      "question": "请问在深圳，对交通事故检验鉴定结论不服怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《道路交通事故处理程序规定》第五十六条，当事人对检验报告、鉴定意见有异议，应当自公安机关交通管理部门送达之日起三日内书面提出重新检验、鉴定的申请。经县级以上公安机关交通管理部门负责人批准，原办案单位应当重新委托检验、鉴定。[1][2]\n\n如果检验报告、鉴定意见不存在程序违法、检材虚假、鉴定人应回避未回避等可能影响公正客观的情形，经县级以上公安机关交通管理部门负责人批准，原办案单位将作出不准予重新检验、鉴定的决定，并在作出决定之日起三日内书面通知申请人。[1][2]\n\n需要注意，同一交通事故的同一检验、鉴定事项，重新检验、鉴定以一次为限。[2]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "当事人对事故检验鉴定结论不服该如何处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10090253.html",
+          "publish_date": "2022-09-07",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/检验鉴定与扣车扣证",
+          "score": 0.8691694121032584
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.7704843368136862
+        }
+      ]
+    },
+    {
+      "case_id": "life-0462",
+      "question": "请问在深圳，事故鉴定结果出来我不认可还能申请吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行规定，您对事故检验鉴定结论不认可，是可以申请重新检验、鉴定的，但必须严格遵守法定的时限和程序。\n\n1. 申请时限：您应当自公安机关交通管理部门向您送达检验报告、鉴定意见之日起三日内，提出书面申请。逾期提出申请的，将不予受理。[1][2]\n2. 申请条件：您需要有具体的事实依据和正当理由，不能仅凭主观认为结论不当而申请。[3]\n3. 审批与结果：您的书面申请需经县级以上公安机关交通管理部门负责人批准。如果批准，原办案单位会重新委托检验、鉴定。如果您的申请不符合法定情形（例如检验鉴定程序合法、客观公正），经批准后，原办案单位会作出不准予重新检验、鉴定的决定，并在作出决定之日起三日内书面通知您。[1][2]\n4. 次数限制：请注意，同一交通事故的同一检验、鉴定事项，重新检验、鉴定以一次为限。[2]\n\n另外需要说明的是，上述规定针对的是“检验报告、鉴定意见”。如果您是对最终的“道路交通事故认定书”有异议，则适用复核程序，需在认定书送达之日起三日内提出书面复核申请，且同一事故复核也以一次为限。[2]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "当事人对事故检验鉴定结论不服该如何处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10090253.html",
+          "publish_date": "2022-09-07",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/检验鉴定与扣车扣证",
+          "score": 0.8752811603591235
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.821584602422617
+        },
+        {
+          "index": 3,
+          "title": "申请交通事故责任重新认定需具备哪些条件？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9779063.html",
+          "publish_date": "2022-05-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8133233191968756
+        }
+      ]
+    },
+    {
+      "case_id": "life-0463",
+      "question": "请问在深圳，车辆事故鉴定结论有问题怎么处理？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《道路交通事故处理程序规定》第五十六条，当事人对检验报告、鉴定意见有异议，应当自公安机关交通管理部门送达之日起三日内提出书面申请，要求重新检验、鉴定。经县级以上公安机关交通管理部门负责人批准，原办案单位应当重新委托检验、鉴定。[1][3]\n\n如果检验报告、鉴定意见存在程序违法或违反相关专业技术要求等可能影响其公正、客观的情形，公安机关交通管理部门也应当在收到之日起三日内主动重新委托检验、鉴定。[2][3]\n\n如果经审查，检验报告、鉴定意见不存在上述法定情形，经县级以上公安机关交通管理部门负责人批准，原办案单位将作出不准予重新检验、鉴定的决定，并在作出决定之日起三日内书面通知申请人。[1][3]\n\n需要注意，同一交通事故的同一检验、鉴定事项，重新检验、鉴定以一次为限。[3]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "当事人对事故检验鉴定结论不服该如何处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10090253.html",
+          "publish_date": "2022-09-07",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/检验鉴定与扣车扣证",
+          "score": 0.8179482369894527
+        },
+        {
+          "index": 2,
+          "title": "交通事故处理流程",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "publish_date": "2021-03-17",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故处理流程",
+          "score": 0.7799362747655794
+        },
+        {
+          "index": 3,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.7603083614916173
+        }
+      ]
+    },
+    {
+      "case_id": "life-0464",
+      "question": "请问在深圳，交通事故赔偿谈不拢怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "在深圳，如果交通事故赔偿谈不拢，当事人有以下几种处理途径：\n\n1. 申请公安机关交通管理部门调解。根据《中华人民共和国道路交通安全法》第七十四条，当事人可以请求公安机关交通管理部门调解。申请调解应当在收到道路交通事故认定书或相关复核结论之日起十日内，由各方一致书面提出。经调解未达成协议或调解书生效后不履行的，当事人可以向人民法院提起民事诉讼。[1][3]\n\n2. 申请人民调解组织调解。根据《深圳经济特区道路交通安全管理条例》第六十七条，当事人可以向有关部门设在交通警察大队的人民调解组织申请调解。经调解达成协议的，可以向人民法院申请司法确认；调解不成的，可以依法提起诉讼。[2] 根据《道路交通事故处理程序规定》，申请人民调解委员会调解未达成协议的，当事人可以直接提起民事诉讼，或在人民调解委员会作出终止调解之日起三日内，一致书面申请公安机关交通管理部门进行调解。[3]\n\n3. 直接向人民法院提起民事诉讼。当事人可以不经过调解，直接向法院提起诉讼，这是法律赋予的权利。[1][3]\n\n此外，如果事故仅造成财产损失，无责任或负部分责任的一方，除了向对方当事人请求赔偿外，还可以向对方机动车第三者责任保险的保险公司索赔，对方应当予以配合。[2]\n\n需要提醒的是，以上途径均需在法定时效内进行，具体操作时应以交警现场处理意见和相关法律文书为准。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9404184.html",
+          "publish_date": "2021-11-29",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.9081045343214058
+        },
+        {
+          "index": 2,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.8612213741000184
+        },
+        {
+          "index": 3,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8332644734634054
+        }
+      ]
+    },
+    {
+      "case_id": "life-0465",
+      "question": "请问在深圳，对方不赔交通事故损失怎么处理？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据您的问题，在深圳发生交通事故后对方不赔偿，您可以采取以下途径解决：\n\n1. 请求公安机关交通管理部门调解。您可以向处理事故的交通警察部门申请调解，由交通警察根据事故认定书确定的过错大小，提出赔偿比例和数额建议，组织双方协商 [3]。如果调解未达成协议，或者调解书生效后对方不履行，您可以再向人民法院提起民事诉讼 [1]。\n\n2. 申请人民调解委员会调解。您也可以向设在交通警察大队的人民调解组织申请调解 [2]。如果达成调解协议，双方认为有必要的，可以共同向人民法院申请司法确认，以赋予协议强制执行力 [2][4]。如果调解不成，您可以直接向人民法院提起民事诉讼，或者在人民调解委员会作出终止调解之日起三日内，一致书面申请公安机关交通管理部门进行调解 [4]。\n\n3. 直接向人民法院提起民事诉讼。这是解决损害赔偿争议的最终法律途径，您可以不经调解直接向法院起诉 [1][4]。\n\n4. 向对方保险公司索赔。如果事故仅造成财产损失，且您是无责任或负部分责任的一方，您可以直接向对方购买机动车第三者责任保险的保险公司索赔，对方当事人应当予以配合 [2]。\n\n此外，如果对方存在无正当理由未在约定期限内办理定损、理赔手续，导致您无法获得保险理赔的情况，您可以向市公安机关交通管理部门报案。经责令改正而拒不改正的，对方将面临五千元以上二万元以下的罚款，并可能被录入个人信用征信系统 [5]。\n\n请注意，以上途径您可以视情况选择，最终的权利主张和责任认定需以有权机关的决定或裁判为准。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9404184.html",
+          "publish_date": "2021-11-29",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.8767819993215842
+        },
+        {
+          "index": 2,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.798146230770653
+        },
+        {
+          "index": 3,
+          "title": "交通事故处理流程",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "publish_date": "2021-03-17",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故处理流程",
+          "score": 0.7813687013473882
+        },
+        {
+          "index": 4,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.7665863891785011
+        },
+        {
+          "index": 5,
+          "title": "关于印发《深圳市道路交通安全违法行为行政处罚裁量基准》的通知",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12134359.html",
+          "publish_date": "2025-04-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/深圳处罚标准",
+          "score": 0.7654596301343363
+        }
+      ]
+    },
+    {
+      "case_id": "life-0466",
+      "question": "请问在深圳，交通事故损害赔偿有争议能找交警调解吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "可以。根据现行规定，当事人对交通事故损害赔偿有争议，可以请求公安机关交通管理部门（即交警部门）调解，也可以直接向人民法院提起民事诉讼 [1]。\n\n申请交警调解需要注意以下几点：\n1. 申请调解需要各方当事人一致同意，并在收到交通事故认定书之日起10日内提出书面申请 [2][4]。\n2. 如果当事人已经向人民法院提起民事诉讼，交警部门将不再受理调解申请；调解期间若有一方提起诉讼，调解也会终止 [2]。\n3. 交警部门调解的期限为10日。调解达成协议的，会制作调解书，经各方签字后生效；调解不成的，会制作调解终结书，当事人可再向法院起诉 [2][4]。\n4. 此外，当事人也可以选择向设在交警大队的人民调解组织申请调解，调解协议可申请司法确认 [3][4]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9404184.html",
+          "publish_date": "2021-11-29",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.9540679081411916
+        },
+        {
+          "index": 2,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.9251871521171868
+        },
+        {
+          "index": 3,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.8975391409111807
+        },
+        {
+          "index": 4,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.874723639069067
+        }
+      ]
+    },
+    {
+      "case_id": "life-0467",
+      "question": "请问在深圳，交警调解交通事故赔偿期限是多久？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.75,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据现行规定，在深圳，交警调解交通事故损害赔偿的期限为10日。该期限自调解开始之日起计算，公安机关交通管理部门应在该期限内制作调解书或调解终结书 [1][2][3]。\n\n调解的开始日期，根据事故后果不同，按以下方式确定 [1][2][3]：\n1. 造成人员死亡的，从办理丧葬事宜结束之日起开始。\n2. 造成人员受伤的，从治疗终结之日起开始。\n3. 因伤致残的，从定残之日起开始。\n4. 造成财产损失的，从确定损失之日起开始。\n\n需要特别注意的是，如果公安机关交通管理部门受理调解申请的时间，已经晚于上述规定的开始日期，则调解自受理调解申请之日起开始 [2][3]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.8872652592474813
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8598234136004861
+        },
+        {
+          "index": 3,
+          "title": "公安机关交通管理部门受理调解申请后，应当按照下列规定日期开始调解。",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12696422.html",
+          "publish_date": "2026-03-23",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8291196185006686
+        }
+      ]
+    },
+    {
+      "case_id": "life-0468",
+      "question": "请问在深圳，事故赔偿调解从什么时候开始？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.5,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据《道路交通事故处理程序规定》第九十条，公安机关交通管理部门受理调解申请后，调解开始日期按以下情形确定 [2][3]：\n\n1. 造成人员死亡的，从规定的办理丧葬事宜时间结束之日起开始。\n2. 造成人员受伤的，从治疗终结之日起开始。\n3. 因伤致残的，从定残之日起开始。\n4. 造成财产损失的，从确定损失之日起开始。\n\n如果公安机关交通管理部门受理调解申请时，已超过上述规定的时间，调解则自受理调解申请之日起开始 [2][3]。",
+      "sources": [
+        {
+          "index": 2,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8672886103927919
+        },
+        {
+          "index": 3,
+          "title": "公安机关交通管理部门受理调解申请后，应当按照下列规定日期开始调解。",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12696422.html",
+          "publish_date": "2026-03-23",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.833915198588908
+        }
+      ]
+    },
+    {
+      "case_id": "life-0469",
+      "question": "请问在深圳，道路交通事故认定书里面应该写什么？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行有效的官方依据，在深圳，道路交通事故认定书应当载明以下内容：\n\n1. 道路交通事故当事人、车辆、道路和交通环境等基本情况；\n2. 道路交通事故发生经过；\n3. 道路交通事故证据及事故形成原因分析；\n4. 当事人导致道路交通事故的过错及责任或者意外原因；\n5. 作出道路交通事故认定的公安机关交通管理部门名称和日期。\n\n此外，道路交通事故认定书应当由交通警察签名或者盖章，并加盖公安机关交通管理部门道路交通事故处理专用章。[1][2]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故认定书应当载明以下内容。",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12652648.html",
+          "publish_date": "2026-02-25",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8762816585174144
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.849236067852611
+        }
+      ]
+    },
+    {
+      "case_id": "life-0470",
+      "question": "请问在深圳，事故认定书需要包含哪些内容？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行规定，深圳道路交通事故认定书应当载明以下内容：\n\n1. 道路交通事故当事人、车辆、道路和交通环境等基本情况；\n2. 道路交通事故发生经过；\n3. 道路交通事故证据及事故形成原因分析；\n4. 当事人导致道路交通事故的过错及责任或者意外原因；\n5. 作出道路交通事故认定的公安机关交通管理部门名称和日期。\n\n此外，认定书应当由交通警察签名或者盖章，并加盖公安机关交通管理部门道路交通事故处理专用章。[1][2]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故认定书应当载明以下内容。",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12652648.html",
+          "publish_date": "2026-02-25",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8568534446889762
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8282058888585633
+        }
+      ]
+    },
+    {
+      "case_id": "life-0471",
+      "question": "请问在深圳，拿到事故认定书要看哪些信息？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "拿到深圳的道路交通事故认定书后，应重点核对以下五项法定内容，并注意相关程序权利 [1][2]：\n\n1. 当事人、车辆、道路和交通环境等基本情况。\n2. 道路交通事故发生经过。\n3. 道路交通事故证据及事故形成原因分析。\n4. 当事人导致道路交通事故的过错及责任或者意外原因。\n5. 作出认定的公安机关交通管理部门名称和日期。\n\n此外，还应检查认定书是否由交通警察签名或盖章，并加盖公安机关交通管理部门道路交通事故处理专用章 [1][2]。\n\n根据规定，认定书应当在制作后三日内送达当事人，并告知申请复核、调解和提起民事诉讼的权利及期限 [2]。当事人收到认定书后，有权查阅、复制、摘录相关证据材料（涉及保密等法定情形的除外）[2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故认定书应当载明以下内容。",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12652648.html",
+          "publish_date": "2026-02-25",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8493709798455666
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8452113356550179
+        }
+      ]
+    },
+    {
+      "case_id": "life-0472",
+      "question": "请问在深圳，哪些交通事故可以走简易程序？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行规定，在深圳，公安机关交通管理部门可以适用简易程序处理以下两类道路交通事故，但有交通肇事、危险驾驶犯罪嫌疑的除外 [1][2]：\n\n1. 财产损失事故；\n2. 受伤当事人伤势轻微，各方当事人一致同意适用简易程序处理的伤人事故。\n\n适用简易程序的，可以由一名交通警察处理 [1][2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "公安机关交通管理部门可以适用简易程序处理以下道路交通事故，但有交通肇事、危险驾驶犯罪嫌疑的除外。",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12521043.html",
+          "publish_date": "2025-11-28",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8250892805005485
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8148201121198153
+        }
+      ]
+    },
+    {
+      "case_id": "life-0473",
+      "question": "请问在深圳，轻微事故交警能不能简易处理？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳现行官方依据，轻微事故在符合条件时，交警可以适用简易程序处理。\n\n具体适用情形包括：\n1. 财产损失事故；\n2. 受伤当事人伤势轻微，且各方当事人一致同意适用简易程序处理的伤人事故。\n但有交通肇事、危险驾驶犯罪嫌疑的除外。[1][2]\n\n适用简易程序时，可以由一名交通警察处理。[1][2] 交警在固定现场证据后，会责令当事人撤离现场恢复交通，并根据证据认定责任，当场制作道路交通事故认定书；不具备当场制作条件的，应在三日内制作。[2]\n\n对于未造成人身伤亡、事实清楚且机动车可以移动的事故，交警也可以适用简易程序处理，并当场出具事故认定书。[3]\n\n请注意，以上依据的发布日期分别为2025年11月28日[1]、2021年12月25日[2]和2004年4月30日[3]，均为现行有效规定。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "公安机关交通管理部门可以适用简易程序处理以下道路交通事故，但有交通肇事、危险驾驶犯罪嫌疑的除外。",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12521043.html",
+          "publish_date": "2025-11-28",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.7865451572571387
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.782901871692387
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7322148227482592
+        }
+      ]
+    },
+    {
+      "case_id": "life-0474",
+      "question": "请问在深圳，交通事故简易程序适用条件是什么？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行规定，在深圳，交通事故简易程序的适用条件如下：\n\n1. 财产损失事故 [1][2]。\n2. 受伤当事人伤势轻微，且各方当事人一致同意适用简易程序处理的伤人事故 [1][2]。\n\n需要特别注意的是，有交通肇事、危险驾驶犯罪嫌疑的，不适用简易程序 [2]。\n\n适用简易程序时，可以由一名交通警察处理 [1][2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8220249538072439
+        },
+        {
+          "index": 2,
+          "title": "公安机关交通管理部门可以适用简易程序处理以下道路交通事故，但有交通肇事、危险驾驶犯罪嫌疑的除外。",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12521043.html",
+          "publish_date": "2025-11-28",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8177612499604633
+        }
+      ]
+    },
+    {
+      "case_id": "life-0475",
+      "question": "请问在深圳，哪些交通事故不能由交警调解？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.3333,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据《道路交通事故处理程序规定》，在调解过程中，出现以下三种情形之一的，公安机关交通管理部门应当终止调解：\n\n1. 调解期间有一方当事人向人民法院提起民事诉讼的；\n2. 一方当事人无正当理由不参加调解的；\n3. 一方当事人调解过程中退出调解的。[1]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.7425087105765642
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "batch_name": "seed_batch_07_enterprise_core_fill",
+  "documents": [
+    {
+      "title": "道路交通安全违法行为记分管理办法",
+      "source_code": "govcn",
+      "source_org": "中华人民共和国公安部",
+      "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712880.htm",
+      "publish_date": "2021-12-27",
+      "effective_date": "2022-04-01",
+      "expire_date": null,
+      "status": "现行",
+      "category": "基础法规条例",
+      "subcategory": "部门规章与程序规定",
+      "tags": [
+        "国家法规",
+        "交通违法",
+        "记分管理",
+        "驾驶证",
+        "公安部令"
+      ]
+    },
+    {
+      "title": "机动车驾驶证申领和使用规定",
+      "source_code": "govcn",
+      "source_org": "中华人民共和国公安部",
+      "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+      "publish_date": "2021-12-27",
+      "effective_date": "2022-04-01",
+      "expire_date": null,
+      "status": "现行",
+      "category": "车辆与驾驶人管理",
+      "subcategory": "驾驶证管理",
+      "tags": [
+        "驾驶证",
+        "申领",
+        "使用",
+        "记分",
+        "审验",
+        "公安部令"
+      ]
+    },
+    {
+      "title": "机动车登记规定",
+      "source_code": "govcn",
+      "source_org": "中华人民共和国公安部",
+      "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+      "publish_date": "2021-12-27",
+      "effective_date": "2022-05-01",
+      "expire_date": null,
+      "status": "现行",
+      "category": "车辆与驾驶人管理",
+      "subcategory": "机动车登记年检报废",
+      "tags": [
+        "机动车登记",
+        "车辆管理",
+        "注册登记",
+        "变更登记",
+        "转让登记",
+        "公安部令"
+      ]
+    },
+    {
+      "title": "深圳经济特区道路交通安全违法行为处罚条例",
+      "source_code": "gdgov",
+      "source_org": "广东省人民政府门户网站（来源：广东人大网）",
+      "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+      "publish_date": "2024-09-04",
+      "effective_date": null,
+      "expire_date": null,
+      "status": "现行",
+      "category": "基础法规条例",
+      "subcategory": "深圳地方性条例",
+      "tags": [
+        "深圳",
+        "道路交通安全",
+        "违法行为",
+        "处罚",
+        "经济特区法规"
+      ]
+    },
+    {
+      "title": "广东省道路交通安全条例",
+      "source_code": "gdtd",
+      "source_org": "广东省交通运输厅（来源：广东省人民代表大会常务委员会）",
+      "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+      "publish_date": "2023-01-13",
+      "effective_date": null,
+      "expire_date": null,
+      "status": "现行",
+      "category": "基础法规条例",
+      "subcategory": "广东地方性法规",
+      "tags": [
+        "广东",
+        "道路交通安全",
+        "地方性法规",
+        "机动车",
+        "非机动车"
+      ]
+    },
+    {
+      "title": "《电动自行车安全技术规范》（GB 17761—2024）强制性国家标准主要技术内容问答",
+      "source_code": "samr",
+      "source_org": "国家市场监督管理总局",
+      "source_url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/xwxcs/art/2025/art_c035a1dc43f7458694f27863280fb800.html",
+      "publish_date": "2025-01-16",
+      "effective_date": null,
+      "expire_date": null,
+      "status": "现行",
+      "category": "车辆与驾驶人管理",
+      "subcategory": "电动自行车新国标",
+      "tags": [
+        "电动自行车",
+        "新国标",
+        "GB 17761-2024",
+        "强制性国家标准",
+        "安全技术规范"
+      ]
+    },
+    {
+      "title": "广东省公安厅关于道路交通安全违法行为涉行政拘留、吊销驾驶证行政处罚裁量规则",
+      "source_code": "gdga",
+      "source_org": "广东省公安厅",
+      "source_url": "https://gdga.gd.gov.cn/gkmlpt/content/2/2864/post_2864814.html",
+      "publish_date": "2020-01-14",
+      "effective_date": "2020-03-01",
+      "expire_date": null,
+      "status": "现行",
+      "category": "交通违法判定与处罚",
+      "subcategory": "行政拘留吊销裁量",
+      "tags": [
+        "广东",
+        "交通违法",
+        "行政拘留",
+        "吊销驾驶证",
+        "处罚裁量"
+      ]
+    }
+  ]
+}

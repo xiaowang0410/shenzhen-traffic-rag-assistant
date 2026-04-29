@@ -1,0 +1,1322 @@
+{
+  "summary": {
+    "total_cases": 25,
+    "scored_cases": 25,
+    "out_of_scope_cases": 0,
+    "top_k": 5,
+    "use_vector": true,
+    "use_rerank": true,
+    "workers": 25,
+    "recall_at_1": 0.6,
+    "recall_at_3": 0.88,
+    "recall_at_5": 0.96,
+    "mrr": 0.7267,
+    "avg_source_group_coverage": 0.92,
+    "full_source_group_hit_rate": 0.92,
+    "miss_count": 1,
+    "elapsed_seconds": 21.975,
+    "avg_latency_seconds": 0.879
+  },
+  "results": [
+    {
+      "case_id": "life-0226",
+      "question": "我的车要年审，需要走什么流程？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-12-04__szjj__12532513__想在深圳办理机动车年审，办理流程是什么？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12532513.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.707046
+        },
+        {
+          "rank": 2,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.705046
+        },
+        {
+          "rank": 3,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.692679
+        },
+        {
+          "rank": 4,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.674043
+        },
+        {
+          "rank": 5,
+          "title": "办理驾驶证审验业务，需要先处理交通违法记录吗？",
+          "document_id": "2026-04-20__szjj__12744610__办理驾驶证审验业务，需要先处理交通违法记录吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12744610.html",
+          "score": 0.658304
+        }
+      ]
+    },
+    {
+      "case_id": "life-0227",
+      "question": "电子行驶证怎么申领？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-12-20__szjj__12555427__电子行驶证怎么申领？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12555427.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "电子行驶证怎么申领？",
+          "document_id": "2025-12-20__szjj__12555427__电子行驶证怎么申领？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12555427.html",
+          "score": 0.932104
+        },
+        {
+          "rank": 2,
+          "title": "电子驾驶证如何线上申领？",
+          "document_id": "2026-03-05__szjj__12670465__电子驾驶证如何线上申领？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12670465.html",
+          "score": 0.790047
+        },
+        {
+          "rank": 3,
+          "title": "我外地车的行驶证丢了，可以在深圳车管所线下补证吗？",
+          "document_id": "2026-04-20__szjj__12744695__我外地车的行驶证丢了，可以在深圳车管所线下补证吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12744695.html",
+          "score": 0.643509
+        },
+        {
+          "rank": 4,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.630363
+        },
+        {
+          "rank": 5,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.624662
+        }
+      ]
+    },
+    {
+      "case_id": "life-0228",
+      "question": "深圳车辆可以申请电子行驶证吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-12-20__szjj__12555427__电子行驶证怎么申领？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12555427.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "电子行驶证怎么申领？",
+          "document_id": "2025-12-20__szjj__12555427__电子行驶证怎么申领？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12555427.html",
+          "score": 0.846246
+        },
+        {
+          "rank": 2,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.750465
+        },
+        {
+          "rank": 3,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.745522
+        },
+        {
+          "rank": 4,
+          "title": "深圳市公安局交通管理局电动自行车登记实施办法",
+          "document_id": "2025-07-18__szga__12286620__深圳市公安局交通管理局电动自行车登记实施办法",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12286620.html",
+          "score": 0.720312
+        },
+        {
+          "rank": 5,
+          "title": "我外地车的行驶证丢了，可以在深圳车管所线下补证吗？",
+          "document_id": "2026-04-20__szjj__12744695__我外地车的行驶证丢了，可以在深圳车管所线下补证吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12744695.html",
+          "score": 0.65991
+        }
+      ]
+    },
+    {
+      "case_id": "life-0229",
+      "question": "手机上能不能办电子行驶证？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-12-20__szjj__12555427__电子行驶证怎么申领？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12555427.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "电子行驶证怎么申领？",
+          "document_id": "2025-12-20__szjj__12555427__电子行驶证怎么申领？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12555427.html",
+          "score": 0.848951
+        },
+        {
+          "rank": 2,
+          "title": "电子驾驶证如何线上申领？",
+          "document_id": "2026-03-05__szjj__12670465__电子驾驶证如何线上申领？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12670465.html",
+          "score": 0.735244
+        },
+        {
+          "rank": 3,
+          "title": "满分教育学习在哪里参加学习？",
+          "document_id": "2026-02-05__szjj__12633759__满分教育学习在哪里参加学习？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12633759.html",
+          "score": 0.707523
+        },
+        {
+          "rank": 4,
+          "title": "我外地车的行驶证丢了，可以在深圳车管所线下补证吗？",
+          "document_id": "2026-04-20__szjj__12744695__我外地车的行驶证丢了，可以在深圳车管所线下补证吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12744695.html",
+          "score": 0.695397
+        },
+        {
+          "rank": 5,
+          "title": "深圳市公安局交通管理局电动自行车登记实施办法",
+          "document_id": "2025-07-18__szga__12286620__深圳市公安局交通管理局电动自行车登记实施办法",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12286620.html",
+          "score": 0.668324
+        }
+      ]
+    },
+    {
+      "case_id": "life-0230",
+      "question": "临时号牌可以申领几次？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-20__szjj__12633780__临时号牌可以申领几次？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12633780.html",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "临时号牌申领了2次，还可以再次申领吗？",
+          "document_id": "2026-01-05__szjj__12586636__临时号牌申领了2次，还可以再次申领吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12586636.html",
+          "score": 0.937284
+        },
+        {
+          "rank": 2,
+          "title": "临时号牌可以申领几次？",
+          "document_id": "2026-02-20__szjj__12633780__临时号牌可以申领几次？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12633780.html",
+          "score": 0.931373
+        },
+        {
+          "rank": 3,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.912563
+        },
+        {
+          "rank": 4,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.886297
+        },
+        {
+          "rank": 5,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.846704
+        }
+      ]
+    },
+    {
+      "case_id": "life-0231",
+      "question": "临牌已经申请两次还能再申请吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-20__szjj__12633780__临时号牌可以申领几次？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12633780.html",
+      "hit_rank": 3,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.3333333333333333,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "临时号牌申领了2次，还可以再次申领吗？",
+          "document_id": "2026-01-05__szjj__12586636__临时号牌申领了2次，还可以再次申领吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12586636.html",
+          "score": 0.874856
+        },
+        {
+          "rank": 2,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.85582
+        },
+        {
+          "rank": 3,
+          "title": "临时号牌可以申领几次？",
+          "document_id": "2026-02-20__szjj__12633780__临时号牌可以申领几次？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12633780.html",
+          "score": 0.821827
+        },
+        {
+          "rank": 4,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.76614
+        },
+        {
+          "rank": 5,
+          "title": "驾驶证被依法扣押后能申请补发吗？",
+          "document_id": "2026-02-20__szjj__12633743__驾驶证被依法扣押后能申请补发吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633743.html",
+          "score": 0.736932
+        }
+      ]
+    },
+    {
+      "case_id": "life-0232",
+      "question": "临时号牌应该贴在哪里？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-20__szjj__12633780__临时号牌可以申领几次？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12633780.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "临时号牌如何正确粘贴？",
+          "document_id": "2026-03-20__szjj__12670598__临时号牌如何正确粘贴？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12670598.html",
+          "score": 0.906003
+        },
+        {
+          "rank": 2,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.640693
+        },
+        {
+          "rank": 3,
+          "title": "临时号牌申领了2次，还可以再次申领吗？",
+          "document_id": "2026-01-05__szjj__12586636__临时号牌申领了2次，还可以再次申领吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12586636.html",
+          "score": 0.626123
+        },
+        {
+          "rank": 4,
+          "title": "临时号牌可以申领几次？",
+          "document_id": "2026-02-20__szjj__12633780__临时号牌可以申领几次？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12633780.html",
+          "score": 0.597594
+        },
+        {
+          "rank": 5,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.530995
+        }
+      ]
+    },
+    {
+      "case_id": "life-0233",
+      "question": "临牌没有按规定粘贴可以上路吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-20__szjj__12633780__临时号牌可以申领几次？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12633780.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "临时号牌如何正确粘贴？",
+          "document_id": "2026-03-20__szjj__12670598__临时号牌如何正确粘贴？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12670598.html",
+          "score": 0.880876
+        },
+        {
+          "rank": 2,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.799232
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.688475
+        },
+        {
+          "rank": 4,
+          "title": "临时号牌申领了2次，还可以再次申领吗？",
+          "document_id": "2026-01-05__szjj__12586636__临时号牌申领了2次，还可以再次申领吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12586636.html",
+          "score": 0.6737
+        },
+        {
+          "rank": 5,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.670256
+        }
+      ]
+    },
+    {
+      "case_id": "life-0234",
+      "question": "新车临时号牌怎么正确使用？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-20__szjj__12633780__临时号牌可以申领几次？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12633780.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "临时号牌如何正确粘贴？",
+          "document_id": "2026-03-20__szjj__12670598__临时号牌如何正确粘贴？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12670598.html",
+          "score": 0.818797
+        },
+        {
+          "rank": 2,
+          "title": "临时号牌申领了2次，还可以再次申领吗？",
+          "document_id": "2026-01-05__szjj__12586636__临时号牌申领了2次，还可以再次申领吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12586636.html",
+          "score": 0.756232
+        },
+        {
+          "rank": 3,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.731725
+        },
+        {
+          "rank": 4,
+          "title": "临时号牌可以申领几次？",
+          "document_id": "2026-02-20__szjj__12633780__临时号牌可以申领几次？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12633780.html",
+          "score": 0.68927
+        },
+        {
+          "rank": 5,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.676221
+        }
+      ]
+    },
+    {
+      "case_id": "life-0235",
+      "question": "车辆过户后原号牌能保留多久？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-03-05__szjj__12670485__车辆过户后号牌号码还可以保留多久？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12670485.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "车辆过户后号牌号码还可以保留多久？",
+          "document_id": "2026-03-05__szjj__12670485__车辆过户后号牌号码还可以保留多久？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12670485.html",
+          "score": 0.879815
+        },
+        {
+          "rank": 2,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.847107
+        },
+        {
+          "rank": 3,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.710869
+        },
+        {
+          "rank": 4,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.706003
+        },
+        {
+          "rank": 5,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.652216
+        }
+      ]
+    },
+    {
+      "case_id": "life-0236",
+      "question": "卖车后车牌号码还能保留吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-03-05__szjj__12670485__车辆过户后号牌号码还可以保留多久？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12670485.html",
+      "hit_rank": 3,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.3333333333333333,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.819211
+        },
+        {
+          "rank": 2,
+          "title": "临时号牌申领了2次，还可以再次申领吗？",
+          "document_id": "2026-01-05__szjj__12586636__临时号牌申领了2次，还可以再次申领吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12586636.html",
+          "score": 0.794995
+        },
+        {
+          "rank": 3,
+          "title": "车辆过户后号牌号码还可以保留多久？",
+          "document_id": "2026-03-05__szjj__12670485__车辆过户后号牌号码还可以保留多久？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12670485.html",
+          "score": 0.79051
+        },
+        {
+          "rank": 4,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.648353
+        },
+        {
+          "rank": 5,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.639197
+        }
+      ]
+    },
+    {
+      "case_id": "life-0237",
+      "question": "深圳车牌过户后原号码怎么保留？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-03-05__szjj__12670485__车辆过户后号牌号码还可以保留多久？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12670485.html",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.821638
+        },
+        {
+          "rank": 2,
+          "title": "车辆过户后号牌号码还可以保留多久？",
+          "document_id": "2026-03-05__szjj__12670485__车辆过户后号牌号码还可以保留多久？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12670485.html",
+          "score": 0.793363
+        },
+        {
+          "rank": 3,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.663091
+        },
+        {
+          "rank": 4,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.659086
+        },
+        {
+          "rank": 5,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.64261
+        }
+      ]
+    },
+    {
+      "case_id": "life-0238",
+      "question": "个人名下两辆车可以互换车牌吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-01-21__szjj__12609619__个人名下有两辆小型汽车想要申请车牌互换，请问需要满足什么条件？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12609619.html",
+      "hit_rank": 3,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.3333333333333333,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.925735
+        },
+        {
+          "rank": 2,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.862202
+        },
+        {
+          "rank": 3,
+          "title": "个人名下有两辆小型汽车想要申请车牌互换，请问需要满足什么条件？",
+          "document_id": "2026-01-21__szjj__12609619__个人名下有两辆小型汽车想要申请车牌互换，请问需要满足什么条件？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12609619.html",
+          "score": 0.859931
+        },
+        {
+          "rank": 4,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.764064
+        },
+        {
+          "rank": 5,
+          "title": "临时号牌申领了2次，还可以再次申领吗？",
+          "document_id": "2026-01-05__szjj__12586636__临时号牌申领了2次，还可以再次申领吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12586636.html",
+          "score": 0.732291
+        }
+      ]
+    },
+    {
+      "case_id": "life-0239",
+      "question": "深圳小汽车号牌互换需要什么条件？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-01-21__szjj__12609619__个人名下有两辆小型汽车想要申请车牌互换，请问需要满足什么条件？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12609619.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "个人名下有两辆小型汽车想要申请车牌互换，请问需要满足什么条件？",
+          "document_id": "2026-01-21__szjj__12609619__个人名下有两辆小型汽车想要申请车牌互换，请问需要满足什么条件？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12609619.html",
+          "score": 0.864882
+        },
+        {
+          "rank": 2,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.808468
+        },
+        {
+          "rank": 3,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.773
+        },
+        {
+          "rank": 4,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.649469
+        },
+        {
+          "rank": 5,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.649167
+        }
+      ]
+    },
+    {
+      "case_id": "life-0240",
+      "question": "两辆车都是我的，车牌能不能换着用？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-01-21__szjj__12609619__个人名下有两辆小型汽车想要申请车牌互换，请问需要满足什么条件？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12609619.html",
+      "hit_rank": 3,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.3333333333333333,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.881886
+        },
+        {
+          "rank": 2,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.835135
+        },
+        {
+          "rank": 3,
+          "title": "个人名下有两辆小型汽车想要申请车牌互换，请问需要满足什么条件？",
+          "document_id": "2026-01-21__szjj__12609619__个人名下有两辆小型汽车想要申请车牌互换，请问需要满足什么条件？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12609619.html",
+          "score": 0.825737
+        },
+        {
+          "rank": 4,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.757064
+        },
+        {
+          "rank": 5,
+          "title": "我外地车的行驶证丢了，可以在深圳车管所线下补证吗？",
+          "document_id": "2026-04-20__szjj__12744695__我外地车的行驶证丢了，可以在深圳车管所线下补证吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12744695.html",
+          "score": 0.735197
+        }
+      ]
+    },
+    {
+      "case_id": "life-0241",
+      "question": "外地车辆可以在深圳年检吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-04-02__szjj__12717837__异地车辆可以在深圳进行车辆检验？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12717837.html",
+      "hit_rank": 3,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.3333333333333333,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.772642
+        },
+        {
+          "rank": 2,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.767181
+        },
+        {
+          "rank": 3,
+          "title": "异地车辆可以在深圳进行车辆检验？",
+          "document_id": "2026-04-02__szjj__12717837__异地车辆可以在深圳进行车辆检验？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12717837.html",
+          "score": 0.606259
+        },
+        {
+          "rank": 4,
+          "title": "深圳市各车管所地址",
+          "document_id": "2025-12-04__szjj__12532178__深圳市各车管所地址",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12532178.html",
+          "score": 0.592443
+        },
+        {
+          "rank": 5,
+          "title": "非深圳号牌车辆办理临时通行许可需要缴费吗？",
+          "document_id": "2025-11-04__szjj__12472916__非深圳号牌车辆办理临时通行许可需要缴费吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12472916.html",
+          "score": 0.567387
+        }
+      ]
+    },
+    {
+      "case_id": "life-0242",
+      "question": "异地车能不能在深圳做车辆检验？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-04-02__szjj__12717837__异地车辆可以在深圳进行车辆检验？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12717837.html",
+      "hit_rank": 4,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.25,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.752643
+        },
+        {
+          "rank": 2,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.720079
+        },
+        {
+          "rank": 3,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.716235
+        },
+        {
+          "rank": 4,
+          "title": "异地车辆可以在深圳进行车辆检验？",
+          "document_id": "2026-04-02__szjj__12717837__异地车辆可以在深圳进行车辆检验？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12717837.html",
+          "score": 0.670973
+        },
+        {
+          "rank": 5,
+          "title": "想在深圳办理机动车年审，办理流程是什么？",
+          "document_id": "2025-12-04__szjj__12532513__想在深圳办理机动车年审，办理流程是什么？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12532513.html",
+          "score": 0.639089
+        }
+      ]
+    },
+    {
+      "case_id": "life-0243",
+      "question": "不是深圳牌的车可以在深圳检车吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-04-02__szjj__12717837__异地车辆可以在深圳进行车辆检验？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12717837.html",
+      "hit_rank": 4,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.25,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.72932
+        },
+        {
+          "rank": 2,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.716914
+        },
+        {
+          "rank": 3,
+          "title": "想在深圳办理机动车年审，办理流程是什么？",
+          "document_id": "2025-12-04__szjj__12532513__想在深圳办理机动车年审，办理流程是什么？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12532513.html",
+          "score": 0.627956
+        },
+        {
+          "rank": 4,
+          "title": "异地车辆可以在深圳进行车辆检验？",
+          "document_id": "2026-04-02__szjj__12717837__异地车辆可以在深圳进行车辆检验？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12717837.html",
+          "score": 0.607338
+        },
+        {
+          "rank": 5,
+          "title": "深圳市各车管所地址",
+          "document_id": "2025-12-04__szjj__12532178__深圳市各车管所地址",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12532178.html",
+          "score": 0.602089
+        }
+      ]
+    },
+    {
+      "case_id": "life-0244",
+      "question": "外地车行驶证丢了能在深圳补办吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-04-20__szjj__12744695__我外地车的行驶证丢了，可以在深圳车管所线下补证吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12744695.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "我外地车的行驶证丢了，可以在深圳车管所线下补证吗？",
+          "document_id": "2026-04-20__szjj__12744695__我外地车的行驶证丢了，可以在深圳车管所线下补证吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12744695.html",
+          "score": 0.857251
+        },
+        {
+          "rank": 2,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.844063
+        },
+        {
+          "rank": 3,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.829981
+        },
+        {
+          "rank": 4,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.74395
+        },
+        {
+          "rank": 5,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.660515
+        }
+      ]
+    },
+    {
+      "case_id": "life-0245",
+      "question": "不是粤B的行驶证丢了可以去深圳车管所补证吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-04-20__szjj__12744695__我外地车的行驶证丢了，可以在深圳车管所线下补证吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12744695.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "我外地车的行驶证丢了，可以在深圳车管所线下补证吗？",
+          "document_id": "2026-04-20__szjj__12744695__我外地车的行驶证丢了，可以在深圳车管所线下补证吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12744695.html",
+          "score": 0.866288
+        },
+        {
+          "rank": 2,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.782599
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.713732
+        },
+        {
+          "rank": 4,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.696575
+        },
+        {
+          "rank": 5,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.677878
+        }
+      ]
+    },
+    {
+      "case_id": "life-0246",
+      "question": "深圳车管所在哪里？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-12-04__szjj__12532178__深圳市各车管所地址",
+      "expected_source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12532178.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市各车管所地址",
+          "document_id": "2025-12-04__szjj__12532178__深圳市各车管所地址",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12532178.html",
+          "score": 0.879678
+        },
+        {
+          "rank": 2,
+          "title": "各区交警大队交通违法处理地址查询",
+          "document_id": "2025-11-21__szjj__12509802__各区交警大队交通违法处理地址查询",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "score": 0.795957
+        },
+        {
+          "rank": 3,
+          "title": "各区交警大队交通违法处理地址查询",
+          "document_id": "2025-11-21__szjj__12509802__各区交警大队交通违法处理地址查询",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "score": 0.739464
+        },
+        {
+          "rank": 4,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "document_id": "2025-05-30__szjj__12196485__我的机动车粤B123XX或驾驶证在办理车管相关业务时，提示机动车_驾驶证状态为违法未处理",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "score": 0.725216
+        },
+        {
+          "rank": 5,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.702382
+        }
+      ]
+    },
+    {
+      "case_id": "life-0247",
+      "question": "我要办车管业务去哪个车管所？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-12-04__szjj__12532178__深圳市各车管所地址",
+      "expected_source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12532178.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市各车管所地址",
+          "document_id": "2025-12-04__szjj__12532178__深圳市各车管所地址",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12532178.html",
+          "score": 0.841107
+        },
+        {
+          "rank": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.735073
+        },
+        {
+          "rank": 3,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.733073
+        },
+        {
+          "rank": 4,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.727856
+        },
+        {
+          "rank": 5,
+          "title": "机动车登记规定",
+          "document_id": "2021-12-27__govcn__5712879__机动车登记规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "score": 0.722175
+        }
+      ]
+    },
+    {
+      "case_id": "life-0248",
+      "question": "深圳各车管所地址怎么查？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-12-04__szjj__12532178__深圳市各车管所地址",
+      "expected_source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12532178.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市各车管所地址",
+          "document_id": "2025-12-04__szjj__12532178__深圳市各车管所地址",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12532178.html",
+          "score": 0.895351
+        },
+        {
+          "rank": 2,
+          "title": "各区交警大队交通违法处理地址查询",
+          "document_id": "2025-11-21__szjj__12509802__各区交警大队交通违法处理地址查询",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "score": 0.847436
+        },
+        {
+          "rank": 3,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "document_id": "2025-05-30__szjj__12196485__我的机动车粤B123XX或驾驶证在办理车管相关业务时，提示机动车_驾驶证状态为违法未处理",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "score": 0.653336
+        },
+        {
+          "rank": 4,
+          "title": "关于继续对教练车实施交通管理措施的通告",
+          "document_id": "2026-01-26__szga__12618482__关于继续对教练车实施交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12618/post_12618482.html",
+          "score": 0.649911
+        },
+        {
+          "rank": 5,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.641646
+        }
+      ]
+    },
+    {
+      "case_id": "life-0249",
+      "question": "深圳交通违法去哪里处理？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-11-21__szjj__12509802__各区交警大队交通违法处理地址查询",
+      "expected_source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "各区交警大队交通违法处理地址查询",
+          "document_id": "2025-11-21__szjj__12509802__各区交警大队交通违法处理地址查询",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "score": 0.92657
+        },
+        {
+          "rank": 2,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "document_id": "2025-05-30__szjj__12196485__我的机动车粤B123XX或驾驶证在办理车管相关业务时，提示机动车_驾驶证状态为违法未处理",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "score": 0.844766
+        },
+        {
+          "rank": 3,
+          "title": "各区交警大队交通违法处理地址查询",
+          "document_id": "2025-11-21__szjj__12509802__各区交警大队交通违法处理地址查询",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "score": 0.844071
+        },
+        {
+          "rank": 4,
+          "title": "各区交警大队交通违法处理地址查询",
+          "document_id": "2025-11-21__szjj__12509802__各区交警大队交通违法处理地址查询",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "score": 0.805428
+        },
+        {
+          "rank": 5,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "document_id": "2026-03-05__szjj__12669062__关于公布启用64套交通技术监控设备的公告",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "score": 0.722385
+        }
+      ]
+    },
+    {
+      "case_id": "life-0250",
+      "question": "各区交警大队违法处理地址怎么查？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-11-21__szjj__12509802__各区交警大队交通违法处理地址查询",
+      "expected_source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "各区交警大队交通违法处理地址查询",
+          "document_id": "2025-11-21__szjj__12509802__各区交警大队交通违法处理地址查询",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "score": 0.813463
+        },
+        {
+          "rank": 2,
+          "title": "道路交通安全违法行为处理程序规定",
+          "document_id": "2021-12-25__govcn__5712868__道路交通安全违法行为处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712868.htm",
+          "score": 0.802309
+        },
+        {
+          "rank": 3,
+          "title": "道路交通安全违法行为处理程序规定",
+          "document_id": "2021-12-25__govcn__5712868__道路交通安全违法行为处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712868.htm",
+          "score": 0.732362
+        },
+        {
+          "rank": 4,
+          "title": "各区交警大队交通违法处理地址查询",
+          "document_id": "2025-11-21__szjj__12509802__各区交警大队交通违法处理地址查询",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "score": 0.722814
+        },
+        {
+          "rank": 5,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "document_id": "2025-05-30__szjj__12196485__我的机动车粤B123XX或驾驶证在办理车管相关业务时，提示机动车_驾驶证状态为违法未处理",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "score": 0.716171
+        }
+      ]
+    }
+  ]
+}

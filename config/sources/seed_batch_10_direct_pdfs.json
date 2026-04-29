@@ -1,0 +1,18 @@
+{
+  "batch_name": "seed_batch_10_direct_pdfs",
+  "documents": [
+    {
+      "title": "深圳市机动车道路临时停放管理办法",
+      "source_code": "szgov",
+      "source_org": "深圳市人民政府",
+      "source_url": "https://www.sz.gov.cn/attachment/1/1699/1699044/12339289.pdf",
+      "publish_date": "2024-05-13",
+      "effective_date": "2018-05-01",
+      "expire_date": null,
+      "status": "现行",
+      "category": "通行规则细则",
+      "subcategory": "停车与临时停放",
+      "tags": ["道路临时停车", "路边停车", "停车位", "机动车停放", "宜停车"]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>知识库更新审核</title>
+    <link rel="stylesheet" href="/assets/review.css" />
+  </head>
+  <body>
+    <main class="review-shell">
+      <header class="review-top">
+        <div>
+          <p class="eyebrow">Knowledge Base Review</p>
+          <h1>知识库更新审核</h1>
+        </div>
+        <a class="back-link" href="/">返回问答</a>
+      </header>
+
+      <section class="stats" aria-label="审核统计">
+        <article>
+          <span id="stat-total">0</span>
+          <p>本轮候选</p>
+        </article>
+        <article>
+          <span id="stat-source">0</span>
+          <p>未审核候选</p>
+        </article>
+        <article>
+          <span id="stat-pending">0</span>
+          <p>待人工审核</p>
+        </article>
+        <article>
+          <span id="stat-ready">0</span>
+          <p>通过待入库</p>
+        </article>
+        <article>
+          <span id="stat-llm-failed">0</span>
+          <p>LLM未通过</p>
+        </article>
+        <article>
+          <span id="stat-rule-rejected">0</span>
+          <p>规则拦截</p>
+        </article>
+      </section>
+
+      <section class="pipeline-actions" aria-label="更新流程">
+        <div class="pipeline-copy">
+          <strong>更新流程</strong>
+          <span id="pipeline-message">官网搜索和 LLM 审核每 3 天最多执行一次；单次只取近 3 天、未入库的 20 条候选资料。</span>
+        </div>
+        <label class="limit-field">
+          <span>审核数量</span>
+          <input id="review-limit" type="number" min="1" max="200" value="20" />
+        </label>
+        <button id="sync-sources-button" type="button">搜索官网资料</button>
+        <button id="run-llm-button" type="button">运行 LLM 审核</button>
+        <button id="import-ready-button" type="button">加入知识库</button>
+      </section>
+
+      <section class="review-grid">
+        <aside class="candidate-list" aria-label="候选列表">
+          <div class="panel-title">
+            <h2>候选资料</h2>
+            <button id="refresh-button" type="button">刷新</button>
+          </div>
+          <div class="list-tabs" aria-label="列表筛选">
+            <button type="button" data-view="source">官网候选</button>
+            <button class="active" type="button" data-view="manual">待人工审核</button>
+            <button type="button" data-view="llm_passed">LLM通过</button>
+            <button type="button" data-view="llm_failed">LLM未通过</button>
+            <button type="button" data-view="rule_rejected">规则拦截</button>
+            <button type="button" data-view="ready">待入库</button>
+          </div>
+          <div id="candidate-list" class="candidate-items"></div>
+        </aside>
+
+        <section class="detail-panel" aria-label="资料详情">
+          <div class="panel-title">
+            <h2>资料详情</h2>
+            <span id="detail-status" class="status-chip">未选择</span>
+          </div>
+          <article id="candidate-detail" class="detail-empty">
+            从左侧选择一条候选资料。
+          </article>
+        </section>
+
+        <aside class="review-panel" aria-label="审核意见">
+          <div class="panel-title">
+            <h2>审核意见</h2>
+          </div>
+          <div id="confidence-panel" class="confidence-panel">
+            <div>
+              <span class="meta">置信度</span>
+              <strong>未选择</strong>
+            </div>
+            <div>
+              <span class="meta">LLM 建议</span>
+              <strong>未选择</strong>
+            </div>
+          </div>
+          <div id="review-info" class="review-info"></div>
+          <label class="note-box">
+            <span>人工备注</span>
+            <textarea id="review-note" rows="5" placeholder="可填写原因，例如：低置信度、需要核对有效期。"></textarea>
+          </label>
+          <div class="action-row">
+            <button class="approve" type="button" data-action="approve">人工通过</button>
+            <button class="reject" type="button" data-action="reject">人工拒绝</button>
+            <button class="quarantine" type="button" data-action="quarantine">人工隔离</button>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <script src="/assets/review.js?v=20260429-7"></script>
+  </body>
+</html>

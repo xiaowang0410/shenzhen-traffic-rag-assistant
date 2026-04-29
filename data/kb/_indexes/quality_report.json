@@ -1,0 +1,38 @@
+{
+  "audited_at": "2026-04-28",
+  "audit_date": "2026-04-28",
+  "document_count": 152,
+  "category_counts": {
+    "交管政务与便民规则": 6,
+    "交通事故核心": 28,
+    "交通违法判定与处罚": 24,
+    "典型事故案例": 5,
+    "基础法规条例": 12,
+    "应急与特殊天气交通规范": 2,
+    "时效性更新库": 6,
+    "车辆与驾驶人管理": 31,
+    "通行规则细则": 38
+  },
+  "status_counts": {
+    "现行": 152
+  },
+  "domain_counts": {
+    "flk.npc.gov.cn": 5,
+    "ga.sz.gov.cn": 32,
+    "gdga.gd.gov.cn": 1,
+    "jtys.sz.gov.cn": 1,
+    "sf.sz.gov.cn": 1,
+    "szjj.sz.gov.cn": 97,
+    "td.gd.gov.cn": 1,
+    "www.gd.gov.cn": 2,
+    "www.gov.cn": 7,
+    "www.mee.gov.cn": 1,
+    "www.moe.gov.cn": 1,
+    "www.samr.gov.cn": 1,
+    "www.sz.gov.cn": 2
+  },
+  "error_count": 0,
+  "warning_count": 0,
+  "errors": [],
+  "warnings": []
+}

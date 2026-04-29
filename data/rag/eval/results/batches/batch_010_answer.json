@@ -1,0 +1,945 @@
+{
+  "summary": {
+    "total_cases": 25,
+    "answer_scored_cases": 25,
+    "out_of_scope_cases": 0,
+    "top_k": 5,
+    "use_vector": true,
+    "use_rerank": true,
+    "workers": 25,
+    "answer_pass_rate": 0.64,
+    "source_correct_rate": 0.88,
+    "avg_term_coverage": 0.6333,
+    "avg_source_group_coverage": 0.88,
+    "out_of_scope_accuracy": 0.0,
+    "elapsed_seconds": 39.836,
+    "avg_latency_seconds": 1.593
+  },
+  "results": [
+    {
+      "case_id": "life-0226",
+      "question": "我的车要年审，需要走什么流程？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.0,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据您的问题，您需要区分“驾驶人审验”和“机动车检验（年审）”两个概念。您提到的“车要年审”通常指机动车安全技术检验，而官方依据中“审验”一词多指驾驶证审验。以下为您分别说明：\n\n1.  **机动车安全技术检验（车辆年审）**\n    根据《中华人民共和国道路交通安全法》第十三条，登记后上道路行驶的机动车，应当根据车辆用途、载客载货数量、使用年限等情况，定期进行安全技术检验。您需要提供机动车行驶证和机动车第三者责任强制保险单，到机动车安全技术检验机构进行检验。检验合格后，公安机关交通管理部门会发给检验合格标志 [4]。该规定现行有效，自2021年4月29日起施行 [4]。\n\n2.  **机动车驾驶证审验（驾驶人审验）**\n    如果您的问题实际是指驾驶证审验，根据《机动车驾驶证申领和使用规定》（公安部令第172号）第七十二条，持有大型客车、重型牵引挂车、城市公交车、中型客车、大型货车驾驶证的驾驶人，应当在每个记分周期结束后三十日内接受审验，但一个记分周期内没有记分记录的，免予本记分周期审验。持有其他准驾车型驾驶证的驾驶人，在发生特定交通事故时，也需在记分周期结束后三十日内接受审验 [1]。该规定自2025年1月1日起施行 [1]。\n    在办理驾驶证审验前，您必须先将道路交通安全违法行为和交通事故处理完毕，否则审验不予通过 [5]。\n\n知识库中未找到关于机动车安全技术检验具体流程（如预约方式、所需材料清单）的详细官方办事指南，建议您通过“深圳交警”官方渠道查询或咨询检测机构获取最新流程信息。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "publish_date": "2025-03-04",
+          "effective_date": "2025-01-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.7059097101946642
+        },
+        {
+          "index": 4,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.6707946627629234
+        },
+        {
+          "index": 5,
+          "title": "办理驾驶证审验业务，需要先处理交通违法记录吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12744610.html",
+          "publish_date": "2026-04-20",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.6585482783320872
+        }
+      ]
+    },
+    {
+      "case_id": "life-0227",
+      "question": "电子行驶证怎么申领？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市公安局交通警察局发布的官方办事问答，电子行驶证可通过“交管12123”APP在线申领，具体流程如下 [1]：\n\n1. 个人车辆：登录“交管12123”APP，点击首页上方“电子证件凭证”，再点击电子行驶证右侧的“申领”按钮，系统核对通过后即完成申领。\n2. 单位车辆：登录“交管12123”APP，点击右上方菜单栏选择“单位用户版”中的具体单位，在首页下方机动车列表中选择需申领的机动车，进入机动车详细信息页面后点击“电子行驶证”进行申领，系统核对通过后即完成申领。\n\n需要留意的是，根据我国《道路交通安全法》规定，驾驶机动车出行应随车携带纸质行驶证 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "电子行驶证怎么申领？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12555427.html",
+          "publish_date": "2025-12-20",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.9292862824557776
+        }
+      ]
+    },
+    {
+      "case_id": "life-0228",
+      "question": "深圳车辆可以申请电子行驶证吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳交警官方发布的信息，深圳车辆可以申领电子行驶证。具体申领方式如下 [1]：\n\n1. 个人车辆：登录“交管12123”APP，进入首页上方“电子证件凭证”，点击电子行驶证右侧的“申领”按钮，系统核对通过后即完成申领。\n2. 单位车辆：登录“交管12123”APP，点击右上方菜单栏选择“单位用户版”中的具体单位，在首页下方机动车列表中选择需申领的车辆，进入详细信息页面后点击“电子行驶证”进行申领，系统核对通过后即完成申领。\n\n需要特别提示的是，根据我国《道路交通安全法》规定，驾驶机动车出行仍应随车携带纸质行驶证 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "电子行驶证怎么申领？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12555427.html",
+          "publish_date": "2025-12-20",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.8462607246741966
+        }
+      ]
+    },
+    {
+      "case_id": "life-0229",
+      "question": "手机上能不能办电子行驶证？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "可以在手机上办理电子行驶证。\n\n根据深圳市公安局交通警察局的官方说明，个人或单位车辆均可通过“交管12123”手机APP在线申领电子行驶证。具体流程为：登录APP后，在首页上方进入“电子证件凭证”，点击电子行驶证右侧的“申领”按钮，系统核对通过后即可完成申领。单位车辆需先切换至“单位用户版”并选择具体车辆后操作。[1]\n\n温馨提示：根据我国《道路交通安全法》规定，驾驶机动车出行应随车携带纸质行驶证。[1]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "电子行驶证怎么申领？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12555427.html",
+          "publish_date": "2025-12-20",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.8431732070013412
+        }
+      ]
+    },
+    {
+      "case_id": "life-0230",
+      "question": "临时号牌可以申领几次？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据《机动车登记规定》（公安部令第164号）第四十六条、第四十七条相关规定，对于未销售的机动车，以及购买、调拨、赠予等方式获得后尚未注册登记的机动车，机动车所有人需要多次申领临时行驶车号牌的，车辆管理所核发临时行驶车号牌不得超过三次。[1][2][3]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "临时号牌可以申领几次？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12633780.html",
+          "publish_date": "2026-02-20",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.9384160603734567
+        },
+        {
+          "index": 2,
+          "title": "临时号牌申领了2次，还可以再次申领吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12586636.html",
+          "publish_date": "2026-01-05",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.93430357636385
+        },
+        {
+          "index": 3,
+          "title": "机动车登记规定",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.9135362131516713
+        }
+      ]
+    },
+    {
+      "case_id": "life-0231",
+      "question": "临牌已经申请两次还能再申请吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.3333,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据《机动车登记规定》（公安部令第164号）第四十六条、第四十七条相关规定，以销售、购买等方式获得机动车后尚未注册登记，需要临时上道路行驶的，机动车所有人需要多次申领临时行驶车号牌的，车辆管理所核发临时行驶车号牌不得超过三次 [1][2][3]。\n\n您已申领两次临时号牌，仍可再申请一次，但累计不得超过三次 [1][3]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "临时号牌申领了2次，还可以再次申领吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12586636.html",
+          "publish_date": "2026-01-05",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.8773817010302852
+        },
+        {
+          "index": 2,
+          "title": "机动车登记规定",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.858630735598677
+        },
+        {
+          "index": 3,
+          "title": "临时号牌可以申领几次？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12633780.html",
+          "publish_date": "2026-02-20",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.8128119561668979
+        }
+      ]
+    },
+    {
+      "case_id": "life-0232",
+      "question": "临时号牌应该贴在哪里？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.3333,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据深圳市公安局交通警察局的官方说明，临时号牌应粘贴在车内前风窗玻璃左下角或右下角不影响驾驶人视线的位置。如果是载客汽车，另一张临时号牌应粘贴在车内后风窗玻璃左下角 [1]。\n\n未按规定在前、后挡风玻璃粘贴临时通行牌证的，将面临扣留机动车、处六千元罚款，并处暂扣机动车驾驶证六个月的处罚 [2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "临时号牌如何正确粘贴？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12670598.html",
+          "publish_date": "2026-03-20",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.9058330742124368
+        },
+        {
+          "index": 2,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "source_org": "广东省人民政府门户网站（来源：广东人大网）",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "publish_date": "2024-09-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.6497648761038002
+        }
+      ]
+    },
+    {
+      "case_id": "life-0233",
+      "question": "临牌没有按规定粘贴可以上路吗？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.0,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据深圳市及国家现行法规，临牌未按规定粘贴不可以上路行驶。\n\n1. 正确的粘贴要求：临时行驶车号牌应粘贴在车内前风窗玻璃左下角或右下角不影响驾驶人视线的位置；载客汽车的另一张临牌应粘贴在车内后风窗玻璃左下角 [1]。\n\n2. 未按规定粘贴的处罚：根据《深圳经济特区道路交通安全违法行为处罚条例》，已取得临时通行牌证的机动车上道路行驶，未按规定在前、后挡风玻璃粘贴临时通行牌证的，将扣留该机动车至违法状态消除，处六千元罚款，并处暂扣机动车驾驶证六个月。一年内有此行为两次以上的，从第二次起每次处一万元罚款 [2]。\n\n因此，即使已申领到临牌，也必须严格按规定粘贴，否则将面临扣车、罚款和暂扣驾驶证的严厉处罚。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "临时号牌如何正确粘贴？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12670598.html",
+          "publish_date": "2026-03-20",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.873946619062843
+        },
+        {
+          "index": 2,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "source_org": "广东省人民政府门户网站（来源：广东人大网）",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "publish_date": "2024-09-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.8040598060649792
+        }
+      ]
+    },
+    {
+      "case_id": "life-0234",
+      "question": "新车临时号牌怎么正确使用？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据官方依据，新车临时号牌的正确使用方式如下：\n\n1. 粘贴或携带要求：临时行驶车号牌应粘贴在车内前风窗玻璃左下角或右下角不影响驾驶人视线的位置；载客汽车的另一张临时号牌应粘贴在车内后风窗玻璃左下角 [1]。\n\n2. 使用期限：机动车办理注册登记后，自机动车所有人收到正式机动车号牌之日起三日后，临时行驶车号牌作废，不得继续使用 [1][3]。\n\n3. 申领次数：对于购买后尚未注册登记的新车，机动车所有人需要多次申领临时行驶车号牌的，车辆管理所核发临时行驶车号牌不得超过三次 [2][3][4]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "临时号牌如何正确粘贴？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12670598.html",
+          "publish_date": "2026-03-20",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.8176192519394578
+        },
+        {
+          "index": 2,
+          "title": "临时号牌申领了2次，还可以再次申领吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12586636.html",
+          "publish_date": "2026-01-05",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.758246850464302
+        },
+        {
+          "index": 3,
+          "title": "机动车登记规定",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.7351370268169326
+        },
+        {
+          "index": 4,
+          "title": "临时号牌可以申领几次？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12633780.html",
+          "publish_date": "2026-02-20",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.6981294017430055
+        }
+      ]
+    },
+    {
+      "case_id": "life-0235",
+      "question": "车辆过户后原号牌能保留多久？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行规定，车辆过户后，原机动车号牌号码在符合条件的情况下可以保留两年。\n\n具体需同时满足以下条件：\n1. 原机动车所有人拥有原机动车并使用该号牌号码一年以上；\n2. 涉及原机动车的道路交通安全违法行为和交通事故均已处理完毕；\n3. 在办理转移登记（即过户）、注销或迁出后两年内提出使用申请。\n\n系统会在办理上述业务后自动保留原号牌号码两年。机动车所有人可在保留时限内，为新购车辆（新车或二手车均可）办理登记业务时，向窗口受理人员申请使用原号牌号码。[1][2]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "车辆过户后号牌号码还可以保留多久？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12670485.html",
+          "publish_date": "2026-03-05",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.8775591957849626
+        },
+        {
+          "index": 2,
+          "title": "机动车登记规定",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.8485668731265753
+        }
+      ]
+    },
+    {
+      "case_id": "life-0236",
+      "question": "卖车后车牌号码还能保留吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行规定，卖车后原车牌号码在符合条件的情况下可以保留。\n\n申请使用原号牌号码需要同时满足以下三个条件：\n1. 原机动车所有人拥有该机动车并使用该号牌号码一年以上；\n2. 在办理转移登记（即卖车过户）、注销登记或迁出后两年内提出申请；\n3. 涉及原机动车的道路交通安全违法行为和交通事故均已处理完毕。[1][3]\n\n符合上述条件的，号牌号码会自动保留两年。在保留时限内，原车主为新购车辆（新车或二手车均可）办理注册登记时，可以向窗口受理人员申请使用原号牌号码。[3]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "机动车登记规定",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.8196762505410468
+        },
+        {
+          "index": 3,
+          "title": "车辆过户后号牌号码还可以保留多久？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12670485.html",
+          "publish_date": "2026-03-05",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.7859342950027648
+        }
+      ]
+    },
+    {
+      "case_id": "life-0237",
+      "question": "深圳车牌过户后原号码怎么保留？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《机动车登记规定》第四十四条，办理机动车转让登记后，原机动车所有人申请使用原号牌号码需满足以下条件：在办理转让登记后两年内提出申请；拥有原机动车且使用原号牌号码一年以上；涉及原机动车的道路交通安全违法行为和交通事故处理完毕。[1]\n\n深圳市公安局交通警察局的官方问答进一步明确，符合条件的原号牌号码在办理转移登记后，系统会自动保留两年。机动车所有人可在保留时限内办理新购车辆（新车或二手车均可）登记业务时，向窗口受理人员申请使用原号牌号码。[2]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "机动车登记规定",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.8241074254847305
+        },
+        {
+          "index": 2,
+          "title": "车辆过户后号牌号码还可以保留多久？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12670485.html",
+          "publish_date": "2026-03-05",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.7932876310227558
+        }
+      ]
+    },
+    {
+      "case_id": "life-0238",
+      "question": "个人名下两辆车可以互换车牌吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行规定，个人名下两辆车可以申请互换车牌，但必须同时满足以下条件：\n\n1. 两辆机动车在同一辖区车辆管理所登记；\n2. 两辆机动车属于同一号牌种类；\n3. 两辆机动车的使用性质均为非营运。\n\n申请前，应当将两车的道路交通安全违法行为和交通事故处理完毕。申请时需提交机动车所有人身份证明、两辆机动车的登记证书、行驶证和号牌。车辆管理所自受理之日起一日内办理，并重新核发号牌、行驶证和检验合格标志。同一机动车一年内可以互换变更一次号牌号码，且对于已办理号牌互换的，如需再次申请互换号牌，需使用满一年以上。[1][2]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "机动车登记规定",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.9081449006773749
+        },
+        {
+          "index": 2,
+          "title": "个人名下有两辆小型汽车想要申请车牌互换，请问需要满足什么条件？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12609619.html",
+          "publish_date": "2026-01-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.853215328263702
+        }
+      ]
+    },
+    {
+      "case_id": "life-0239",
+      "question": "深圳小汽车号牌互换需要什么条件？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.25,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据现行规定，深圳小汽车号牌互换需同时满足以下条件：\n\n1. 两辆机动车在同一辖区车辆管理所登记 [1][2]。\n2. 两辆机动车属于同一号牌种类 [1][2]。\n3. 两辆机动车使用性质均为非营运 [1][2]。\n\n申请前，还需将两车的道路交通安全违法行为和交通事故处理完毕。申请时，机动车所有人应提交身份证明、两辆机动车的登记证书、行驶证和号牌。车辆管理所自受理之日起一日内办结，并重新核发号牌、行驶证和检验合格标志 [2]。\n\n此外，同一机动车一年内只能互换变更一次号牌号码 [2]。对于已办理过号牌互换的车辆，如需再次申请互换，需使用满一年以上 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "个人名下有两辆小型汽车想要申请车牌互换，请问需要满足什么条件？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12609619.html",
+          "publish_date": "2026-01-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.8594884902664367
+        },
+        {
+          "index": 2,
+          "title": "机动车登记规定",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.8090875003308544
+        }
+      ]
+    },
+    {
+      "case_id": "life-0240",
+      "question": "两辆车都是我的，车牌能不能换着用？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.25,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据现行《机动车登记规定》[1]及深圳市公安局交通警察局的官方解答[2]，同一机动车所有人名下的两辆车，在满足特定条件时，可以申请互换号牌号码，并非简单地将车牌自行换着使用。\n\n具体需同时满足以下条件：\n1. 两辆机动车在同一辖区车辆管理所登记 [1][2]。\n2. 两辆机动车属于同一号牌种类 [1][2]。\n3. 两辆机动车的使用性质均为非营运 [1][2]。\n\n在申请前，还必须将两辆车的道路交通安全违法行为和交通事故处理完毕 [1]。申请时，机动车所有人需确认申请信息，并提交身份证明、两辆机动车的登记证书、行驶证和号牌 [1]。车辆管理所受理后，会收回两车的原号牌和行驶证，重新核发新的号牌、行驶证和检验合格标志 [1]。\n\n请注意，同一机动车一年内只能申请互换变更一次号牌号码 [1]。对于已办理过号牌互换的车辆，如需再次申请互换，需使用满一年以上 [2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "机动车登记规定",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.8794680799022568
+        },
+        {
+          "index": 2,
+          "title": "个人名下有两辆小型汽车想要申请车牌互换，请问需要满足什么条件？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12609619.html",
+          "publish_date": "2026-01-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.8313356151046561
+        }
+      ]
+    },
+    {
+      "case_id": "life-0241",
+      "question": "外地车辆可以在深圳年检吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.3333,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据《机动车登记规定》（公安部令第164号）第五十四条规定，除大型载客汽车、校车以外的机动车，因故不能在登记地检验的，机动车所有人可以向车辆所在地车辆管理所申请检验合格标志。申请前，需将涉及该车的道路交通安全违法行为和交通事故处理完毕，并提交行驶证、机动车交通事故责任强制保险凭证、车船税纳税或者免税证明、机动车安全技术检验合格证明。车辆管理所自受理之日起一日内，审查证明、凭证，核发检验合格标志。[3]\n\n因此，除大型载客汽车和校车外，其他外地车辆可以在深圳申请年检。办理时，可前往深圳市各车管所，例如深圳市车管所位于南山区龙井路128号，罗湖车管所位于罗湖区清水河三路博丰大厦裙楼五楼等，具体地址和工作时间可参考深圳市各车管所地址信息。[4]",
+      "sources": [
+        {
+          "index": 3,
+          "title": "异地车辆可以在深圳进行车辆检验？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12717837.html",
+          "publish_date": "2026-04-02",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.5991147849644033
+        },
+        {
+          "index": 4,
+          "title": "深圳市各车管所地址",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12532178.html",
+          "publish_date": "2025-12-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/办事入口与材料",
+          "score": 0.5951656477900731
+        }
+      ]
+    },
+    {
+      "case_id": "life-0242",
+      "question": "异地车能不能在深圳做车辆检验？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《机动车登记规定》（公安部令第164号）第五十四条，除大型载客汽车、校车以外的机动车，因故不能在登记地检验的，可以向车辆所在地车辆管理所申请检验合格标志 [3][4]。深圳市公安局交通警察局也明确，异地车辆可以在深圳进行车辆检验 [4]。\n\n办理时需注意以下事项：\n1. 申请时间：应在机动车检验有效期满前三个月内申请 [3][4]。\n2. 前置条件：申请前，需将涉及该车的道路交通安全违法行为和交通事故处理完毕 [3][4]。\n3. 所需材料：需提交行驶证、机动车交通事故责任强制保险凭证、车船税纳税或者免税证明、机动车安全技术检验合格证明 [3][4]。其中，交强险凭证如已实现联网核查，则无需提供纸质材料 [5]。\n4. 办理流程：可通过“交管12123”APP或交通安全综合服务管理平台（gd.122.gov.cn）预约办事地点和时间，然后按时驾车前往检测地点查验 [5]。车辆管理所自受理之日起一日内审查材料，核发检验合格标志 [3][4]。",
+      "sources": [
+        {
+          "index": 3,
+          "title": "机动车登记规定",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.7162354499489244
+        },
+        {
+          "index": 4,
+          "title": "异地车辆可以在深圳进行车辆检验？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12717837.html",
+          "publish_date": "2026-04-02",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.6709733198050258
+        },
+        {
+          "index": 5,
+          "title": "想在深圳办理机动车年审，办理流程是什么？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12532513.html",
+          "publish_date": "2025-12-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.6390889705126845
+        }
+      ]
+    },
+    {
+      "case_id": "life-0243",
+      "question": "不是深圳牌的车可以在深圳检车吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.3333,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据官方依据，非深圳号牌的车辆可以在深圳进行检验。\n\n依据《机动车登记规定》（公安部令第164号）第五十四条规定，除大型载客汽车、校车以外的机动车，因故不能在登记地检验的，可以向车辆所在地车辆管理所申请检验合格标志 [5]。\n\n办理时，您可以通过“交管12123”APP或交通安全综合服务管理平台（gd.122.gov.cn）预约检测地点和时间 [3]。申请前，需将涉及该车的道路交通安全违法行为和交通事故处理完毕，并准备好机动车行驶证原件、机动车交通事故责任强制保险凭证等材料 [3][5]。",
+      "sources": [
+        {
+          "index": 3,
+          "title": "想在深圳办理机动车年审，办理流程是什么？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12532513.html",
+          "publish_date": "2025-12-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.6315179393989793
+        },
+        {
+          "index": 5,
+          "title": "异地车辆可以在深圳进行车辆检验？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12717837.html",
+          "publish_date": "2026-04-02",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.6054114441494489
+        }
+      ]
+    },
+    {
+      "case_id": "life-0244",
+      "question": "外地车行驶证丢了能在深圳补办吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《机动车登记规定》（公安部令第164号）第五十二条，机动车行驶证灭失、丢失或者损毁的，机动车所有人应当向登记地车辆管理所申请补领、换领 [1][4]。深圳市公安局交通警察局也明确答复，外地车的行驶证丢失不可以在深圳车管所线下补证，应向登记地车辆管理所申请，或通过“交管12123”进行线上申请 [1]。因此，您无法在深圳补办外地车行驶证。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我外地车的行驶证丢了，可以在深圳车管所线下补证吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12744695.html",
+          "publish_date": "2026-04-20",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.842986630376018
+        },
+        {
+          "index": 4,
+          "title": "机动车登记规定",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.7466080600498953
+        }
+      ]
+    },
+    {
+      "case_id": "life-0245",
+      "question": "不是粤B的行驶证丢了可以去深圳车管所补证吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《机动车登记规定》（公安部令第164号）第五十二条，机动车行驶证灭失、丢失或者损毁的，机动车所有人应当向登记地车辆管理所申请补领、换领 [2]。深圳市公安局交通警察局也明确答复，外地车的行驶证丢失，不可以在深圳车管所线下补证，应向登记地车辆管理所申请，或通过“交管12123”线上申请 [1]。\n\n因此，非粤B号牌机动车的行驶证丢失，不能在深圳车管所补办，需回车辆登记地的车管所办理。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我外地车的行驶证丢了，可以在深圳车管所线下补证吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12744695.html",
+          "publish_date": "2026-04-20",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.8682876258251454
+        },
+        {
+          "index": 2,
+          "title": "机动车登记规定",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712879.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.780270203355638
+        }
+      ]
+    },
+    {
+      "case_id": "life-0246",
+      "question": "深圳车管所在哪里？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据官方依据，深圳市车管所（深圳市政务服务中心交警服务厅（车管所分厅））的地址是：深圳市南山区龙井路128号深圳市车管所综合办公大楼 [1]。\n\n此外，深圳各区还设有车管分所，具体地址如下：\n1. 罗湖车管所：深圳市罗湖区清水河三路博丰大厦裙楼（深业车城内）五楼 [1]。\n2. 福田车管所（南山机动车登记服务站）：深圳市南山区龙珠三路18号山顶办公点 [1]。\n3. 盐田车管所：深圳市盐田区深盐路1003号 [1]。\n4. 宝安车管所：深圳市宝安区松岗东方一路45号 [1]。\n5. 龙岗车管所：深圳市龙岗区园山街道荷坳社区长金路2号新大运车城内 [1]。\n6. 龙华车管所：深圳市龙华区观湖街道大和社区田寮工业区18号一层 [1]。\n7. 光明车管所：深圳市光明区光明街道迳口社区马头岭6号（光明街道善水路） [1]。\n8. 坪山车管所：深圳市坪山区金牛西路12号启兴大厦（坪山区行政服务大厅二楼） [1]。\n9. 石岩服务站（宝安车管所石岩分厅）：深圳市宝安区外环路9号 [1]。\n\n各车管所的工作时间不完全一致，例如罗湖车管所为周一至周五上午9时至下午17时（法定节假日除外），坪山车管所为周一至周五上午9时至12时30分，下午14时至17时30分（法定节假日除外）[1]。今天是2026年4月29日星期三，属于工作日，但建议前往办理业务前，拨打统一咨询电话0755-83333333确认具体办公时间 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "深圳市各车管所地址",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12532178.html",
+          "publish_date": "2025-12-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/办事入口与材料",
+          "score": 0.8799337917666766
+        }
+      ]
+    },
+    {
+      "case_id": "life-0247",
+      "question": "我要办车管业务去哪个车管所？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市公安局交通管理局发布的官方信息，深圳市各区均设有车管服务厅。您可以根据所在区域选择就近的办理点 [1]。\n\n具体地址如下：\n1. 罗湖车管所：深圳市罗湖区清水河三路博丰大厦裙楼（深业车城内）五楼。\n2. 福田车管所（南山机动车登记服务站）：深圳市南山区龙珠三路18号山顶办公点。\n3. 盐田车管所：深圳市盐田区深盐路1003号。\n4. 深圳市车管所：深圳市南山区龙井路128号深圳市车管所综合办公大楼。\n5. 宝安车管所：深圳市宝安区松岗东方一路45号。\n6. 龙岗车管所：深圳市龙岗区园山街道荷坳社区长金路2号新大运车城内。\n7. 龙华车管所：深圳市龙华区观湖街道大和社区田寮工业区18号一层。\n8. 光明车管所：深圳市光明区光明街道迳口社区马头岭6号（光明街道善水路）。\n9. 石岩服务站：深圳市宝安区外环路9号。\n10. 坪山车管所：深圳市坪山区金牛西路12号启兴大厦（坪山区行政服务大厅二楼）。\n\n关于工作时间，罗湖车管所的工作时间为周一至周五上午9时至下午17时（法定节假日除外）；坪山车管所的工作时间为周一至周五上午9时至12时30分，下午14时至17时30分（法定节假日除外）[1]。其他车管所的具体工作时间未在摘录信息中明确标注，建议您前往前拨打统一咨询电话 0755-83333333 进行确认 [1]。\n\n请注意，今天是2026年4月29日星期三，属于工作日，上述服务厅在非法定节假日应正常办公。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "深圳市各车管所地址",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12532178.html",
+          "publish_date": "2025-12-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/办事入口与材料",
+          "score": 0.8382475456157039
+        }
+      ]
+    },
+    {
+      "case_id": "life-0248",
+      "question": "深圳各车管所地址怎么查？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市公安局交通管理局发布的官方信息，您可以通过以下方式查询深圳各车管所地址：\n\n1. 直接查阅官方发布的《深圳市各车管所地址》列表，其中包含了罗湖、福田、盐田、南山（市车管所）、宝安、龙岗、龙华、光明、石岩、坪山等10个车管服务厅的具体办公地址 [1]。该信息发布于2025年12月4日，现行有效 [1]。\n\n2. 您也可以拨打深圳交警统一咨询电话 0755-83333333 进行查询 [1][2]。\n\n请注意，各车管所的工作时间有所不同，例如罗湖车管所工作时间为周一至周五上午9时至下午17时（法定节假日除外），坪山车管所工作时间为周一至周五上午9时至12时30分、下午14时至17时30分（法定节假日除外）[1]。今天是2026年4月29日星期三，属于工作日，但建议您前往办理业务前，结合官方发布的各服务厅具体工作时间进行确认 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "深圳市各车管所地址",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12532178.html",
+          "publish_date": "2025-12-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/办事入口与材料",
+          "score": 0.8925824055491072
+        },
+        {
+          "index": 2,
+          "title": "各区交警大队交通违法处理地址查询",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "publish_date": "2025-11-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/办事入口与材料",
+          "score": 0.8537673408532556
+        }
+      ]
+    },
+    {
+      "case_id": "life-0249",
+      "question": "深圳交通违法去哪里处理？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据官方依据，深圳交通违法处理可前往各区交警大队服务厅窗口办理。前往窗口前，请通过“深圳交警”微信公众号的“星级用户-交通违法预约处理”进行预约 [1]。\n\n各服务厅的地址及工作时间如下（当前日期为2026年4月29日，星期三，属于工作日）：\n\n1. 福田分厅：福田区红荔路2011号，工作日9:00-12:00，13:00-18:00 [1]。\n2. 罗湖分厅：罗湖区清水河三路博丰大厦裙楼5楼，工作日9:00-17:00 [1]。\n3. 南山分厅：南山区滨海大道3001号（深圳湾体育中心南门负一层），工作日9:00-12:00，13:00-18:00 [1]。\n4. 盐田分厅：盐田区深盐路1003号，工作日9:00-17:00 [1]。\n5. 宝安分厅：宝安区西乡街道银田路53号西乡交警中队附楼，工作日9:00-12:00，13:00-18:00 [1]。\n6. 松岗分厅：宝安区松岗街道松裕路口19号，工作日9:00-12:00，13:00-18:00 [1]。\n7. 龙岗分厅：龙岗区龙岗中心城爱心路9号，工作日9:00-12:00，13:00-18:00 [1]。\n8. 平湖分厅：龙岗区平湖街道丹平公路308号，工作日9:00-12:00，13:00-18:00 [1]。\n9. 龙华分厅：龙华区龙华街道东环二路459号，工作日9:00-12:00，13:00-18:00 [1]。\n10. 光明分厅：光明区善水路光明交警行政服务大厅，工作日9:00-17:00 [1]。\n11. 坪山分厅：坪山区宝红路2号，工作日9:00-12:00，13:00-18:00 [1]。\n12. 大鹏分厅：大鹏新区葵涌街道金岭路2号（大鹏新区管委对面），工作日9:00-12:00，13:00-18:00 [1]。\n13. 东部高速分厅：龙岗区园山街道龙岗大道8122号，工作日9:00-12:00，13:00-18:00 [1]。\n14. 西部高速分厅：南山区桃源街道龙井路699号，工作日9:00-12:00，13:00-18:00 [1]。\n15. 机场分厅：宝安区机场七道1018号，工作日9:00-12:00，14:00-18:00 [1]。\n16. 深汕大队：深汕特别合作区鲘门镇深汕大道232号，工作日9:00-12:00，14:00-18:00 [1]。\n\n请注意，各大队服务厅处理交通违法业务，各中队服务厅仅处理非现场交通违法业务 [1]。如有疑问，可拨打统一咨询电话0755-83333333 [1][2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "各区交警大队交通违法处理地址查询",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "publish_date": "2025-11-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/办事入口与材料",
+          "score": 0.9290936748642441
+        },
+        {
+          "index": 2,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "publish_date": "2025-05-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.8453143075142936
+        }
+      ]
+    },
+    {
+      "case_id": "life-0250",
+      "question": "各区交警大队违法处理地址怎么查？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "您可以通过以下方式查询各区交警大队交通违法处理地址：\n\n1. 线上查询与预约：请微信关注“深圳交警”微信公众号，点击“星级用户-交通违法预约处理”，选择时间段进行预约，系统会显示可预约的窗口地址 [1]。\n\n2. 窗口地址一览表：根据深圳市公安局交通管理局发布的交通违法处理窗口一览表，各区服务厅地址及工作时间如下 [1]：\n   - 福田分厅：深圳市福田区红荔路2011号\n   - 罗湖分厅：深圳市罗湖区清水河三路博丰大厦裙楼5楼\n   - 南山分厅：深圳市南山区滨海大道3001号（深圳湾体育中心南门负一层）\n   - 盐田分厅：深圳市盐田区深盐路1003号\n   - 宝安分厅：深圳市宝安区西乡街道银田路53号西乡交警中队附楼\n   - 松岗分厅：深圳市宝安区松岗街道松裕路口19号\n   - 龙岗分厅：深圳市龙岗区龙岗中心城爱心路9号\n   - 平湖分厅：深圳市龙岗区平湖街道丹平公路308号\n   - 龙华分厅：深圳市龙华区龙华街道东环二路459号\n   - 光明分厅：深圳市光明区善水路光明交警行政服务大厅\n   - 坪山分厅：深圳市坪山区宝红路2号\n   - 大鹏分厅：深圳市大鹏新区葵涌街道金岭路2号（大鹏新区管委对面）\n   - 东部高速分厅：深圳市龙岗区园山街道龙岗大道8122号\n   - 西部高速分厅：深圳市南山区桃源街道龙井路699号\n   - 机场分厅：深圳市宝安区机场七道1018号\n   - 深汕大队：广东省深圳市深汕特别合作区鲘门镇深汕大道232号\n\n3. 电话咨询：您也可以拨打各违法处理点统一咨询电话 0755-83333333 进行查询 [1]。\n\n4. 办公时间提醒：今天是2026年4月29日星期三，属于工作日。上述服务厅在工作日正常办公，但各分厅的具体工作时间有所不同，例如部分分厅工作时间为9:00-12:00，13:00-18:00，部分为9:00-17:00或9:00-12:00，14:00-18:00，请根据您计划前往的具体分厅确认 [1]。另外，各服务厅周末工作时间如遇法定节假日，则按全国统一调整时间办公 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "各区交警大队交通违法处理地址查询",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "publish_date": "2025-11-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/办事入口与材料",
+          "score": 0.823306691959951
+        }
+      ]
+    }
+  ]
+}

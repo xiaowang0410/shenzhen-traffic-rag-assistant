@@ -1,0 +1,13 @@
+{
+  "source_id": "szjj_consultation",
+  "source_name": "深圳交警征集调查",
+  "source_org": "深圳市公安局交通管理局",
+  "index_url": "https://szjj.sz.gov.cn/GZCY/WSDC/ZJDC/",
+  "fetched_at": "2026-04-29T10:19:40.634199",
+  "page_hash": "735a9fa7c2fc1ea5e1322daa9b259476b99c71d68c139015b67eaa4a4e18455a",
+  "item_count": 0,
+  "new_item_count": 0,
+  "dropped_from_snapshot_count": 0,
+  "items": [],
+  "fetch_method": "curl"
+}

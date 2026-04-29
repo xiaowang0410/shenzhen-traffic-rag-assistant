@@ -1,0 +1,1322 @@
+{
+  "summary": {
+    "total_cases": 25,
+    "scored_cases": 25,
+    "out_of_scope_cases": 0,
+    "top_k": 5,
+    "use_vector": true,
+    "use_rerank": true,
+    "workers": 25,
+    "recall_at_1": 0.4,
+    "recall_at_3": 0.56,
+    "recall_at_5": 0.56,
+    "mrr": 0.4733,
+    "avg_source_group_coverage": 0.48,
+    "full_source_group_hit_rate": 0.48,
+    "miss_count": 11,
+    "elapsed_seconds": 23.805,
+    "avg_latency_seconds": 0.952
+  },
+  "results": [
+    {
+      "case_id": "life-0151",
+      "question": "驾驶证状态显示违法未处理影响业务怎么办？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-05-30__szjj__12196485__我的机动车粤B123XX或驾驶证在办理车管相关业务时，提示机动车_驾驶证状态为违法未处理",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "document_id": "2025-05-30__szjj__12196485__我的机动车粤B123XX或驾驶证在办理车管相关业务时，提示机动车_驾驶证状态为违法未处理",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "score": 0.789909
+        },
+        {
+          "rank": 2,
+          "title": "道路交通安全违法行为处理程序规定",
+          "document_id": "2021-12-25__govcn__5712868__道路交通安全违法行为处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712868.htm",
+          "score": 0.721803
+        },
+        {
+          "rank": 3,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.693846
+        },
+        {
+          "rank": 4,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.673104
+        },
+        {
+          "rank": 5,
+          "title": "道路交通安全违法行为处理程序规定",
+          "document_id": "2021-12-25__govcn__5712868__道路交通安全违法行为处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712868.htm",
+          "score": 0.659751
+        }
+      ]
+    },
+    {
+      "case_id": "life-0152",
+      "question": "交通违法撤销成功后罚款怎么退？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2021-01-13__szjj__8410197__已交款的交通违法申请撤销成功后如何退款？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_8410197.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "已交款的交通违法申请撤销成功后如何退款？",
+          "document_id": "2021-01-13__szjj__8410197__已交款的交通违法申请撤销成功后如何退款？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_8410197.html",
+          "score": 0.644725
+        },
+        {
+          "rank": 2,
+          "title": "道路交通安全违法行为处理程序规定",
+          "document_id": "2021-12-25__govcn__5712868__道路交通安全违法行为处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712868.htm",
+          "score": 0.594585
+        },
+        {
+          "rank": 3,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.570034
+        },
+        {
+          "rank": 4,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.560504
+        },
+        {
+          "rank": 5,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "document_id": "2025-05-30__szjj__12196485__我的机动车粤B123XX或驾驶证在办理车管相关业务时，提示机动车_驾驶证状态为违法未处理",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "score": 0.551261
+        }
+      ]
+    },
+    {
+      "case_id": "life-0153",
+      "question": "违章已经交款后来撤销了怎么退款？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2021-01-13__szjj__8410197__已交款的交通违法申请撤销成功后如何退款？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_8410197.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "已交款的交通违法申请撤销成功后如何退款？",
+          "document_id": "2021-01-13__szjj__8410197__已交款的交通违法申请撤销成功后如何退款？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_8410197.html",
+          "score": 0.652658
+        },
+        {
+          "rank": 2,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.574498
+        },
+        {
+          "rank": 3,
+          "title": "关于印发《深圳市道路交通安全违法行为行政处罚裁量基准》的通知",
+          "document_id": "2025-04-18__szga__12134359__关于印发深圳市道路交通安全违法行为行政处罚裁量基准的通知",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12134359.html",
+          "score": 0.542494
+        },
+        {
+          "rank": 4,
+          "title": "如今深圳的电动自行车越来越多，有些年轻人为了追赶潮流、彰显个性，驾驶加装了一些“炫酷”却不符合国家技术标准的彩灯的电动自行车上路。请问交警要怎么处罚？",
+          "document_id": "2023-06-30__szjj__10684181__如今深圳的电动自行车越来越多，有些年轻人为了追赶潮流、彰显个性",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10684181.html",
+          "score": 0.539302
+        },
+        {
+          "rank": 5,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "document_id": "2025-05-30__szjj__12196485__我的机动车粤B123XX或驾驶证在办理车管相关业务时，提示机动车_驾驶证状态为违法未处理",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "score": 0.532946
+        }
+      ]
+    },
+    {
+      "case_id": "life-0154",
+      "question": "发生交通事故后应该怎么处理？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+      "expected_source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.871677
+        },
+        {
+          "rank": 2,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.859658
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.851682
+        },
+        {
+          "rank": 4,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "document_id": "2021-12-21__szjj__9466782__发生道路交通事故后应该怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "score": 0.843819
+        },
+        {
+          "rank": 5,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.843246
+        }
+      ]
+    },
+    {
+      "case_id": "life-0155",
+      "question": "深圳发生小事故要先报警还是先拍照？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+      "expected_source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+      "hit_rank": 3,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.3333333333333333,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.816827
+        },
+        {
+          "rank": 2,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.774727
+        },
+        {
+          "rank": 3,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.751679
+        },
+        {
+          "rank": 4,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.736003
+        },
+        {
+          "rank": 5,
+          "title": "在高速公路遇到事故或故障后，如何迅速正确地处置，避免引发二次事故？",
+          "document_id": "2024-08-25__szjj__11522587__在高速公路遇到事故或故障后，如何迅速正确地处置，避免引发二次事故？",
+          "source_url": "https://szjj.sz.gov.cn/ZWGK/QT/YJGL/content/post_11522587.html",
+          "score": 0.723183
+        }
+      ]
+    },
+    {
+      "case_id": "life-0156",
+      "question": "车祸现场应该怎么保护？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+      "expected_source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "document_id": "2021-12-21__szjj__9466782__发生道路交通事故后应该怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "score": 0.835215
+        },
+        {
+          "rank": 2,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.813804
+        },
+        {
+          "rank": 3,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.811475
+        },
+        {
+          "rank": 4,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.783197
+        },
+        {
+          "rank": 5,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.77826
+        }
+      ]
+    },
+    {
+      "case_id": "life-0157",
+      "question": "交通事故处理流程是什么？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+      "expected_source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.895025
+        },
+        {
+          "rank": 2,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.871476
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.834379
+        },
+        {
+          "rank": 4,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "document_id": "2021-12-21__szjj__9466782__发生道路交通事故后应该怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "score": 0.7784
+        },
+        {
+          "rank": 5,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.751544
+        }
+      ]
+    },
+    {
+      "case_id": "life-0158",
+      "question": "发生事故后双方都没经验怎么办？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+      "expected_source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.716203
+        },
+        {
+          "rank": 2,
+          "title": "机动车发生交通事故造成人身伤亡、财产损失的，由保险公司在机动车第三者责任强制保险责任限额范围内予以赔偿；不足的部分，按照那些规定承担赔偿责任？",
+          "document_id": "2023-01-16__szjj__10384185__机动车发生交通事故造成人身伤亡、财产损失的，由保险公司在机动车第三者责任强制保险责任限额范围内予",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10384185.html",
+          "score": 0.705603
+        },
+        {
+          "rank": 3,
+          "title": "当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "document_id": "2021-11-29__szjj__9404184__当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9404184.html",
+          "score": 0.704549
+        },
+        {
+          "rank": 4,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.700553
+        },
+        {
+          "rank": 5,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.691886
+        }
+      ]
+    },
+    {
+      "case_id": "life-0159",
+      "question": "发生伤人交通事故可以挪车吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2023-02-07__szjj__10414350__发生死亡事故、伤人事故的或者发生财产损失事故时，当事人应当如何保护现场并立即报警？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10414350.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.73408
+        },
+        {
+          "rank": 2,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.725199
+        },
+        {
+          "rank": 3,
+          "title": "道路交通安全违法行为处理程序规定",
+          "document_id": "2021-12-25__govcn__5712868__道路交通安全违法行为处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712868.htm",
+          "score": 0.721742
+        },
+        {
+          "rank": 4,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.721096
+        },
+        {
+          "rank": 5,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.702912
+        }
+      ]
+    },
+    {
+      "case_id": "life-0160",
+      "question": "事故有人受伤应该怎么保护现场？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2023-02-07__szjj__10414350__发生死亡事故、伤人事故的或者发生财产损失事故时，当事人应当如何保护现场并立即报警？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10414350.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.875782
+        },
+        {
+          "rank": 2,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.858257
+        },
+        {
+          "rank": 3,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "document_id": "2021-12-21__szjj__9466782__发生道路交通事故后应该怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "score": 0.853689
+        },
+        {
+          "rank": 4,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.812878
+        },
+        {
+          "rank": 5,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.742013
+        }
+      ]
+    },
+    {
+      "case_id": "life-0161",
+      "question": "发生死亡事故当事人应该立即报警吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2023-02-07__szjj__10414350__发生死亡事故、伤人事故的或者发生财产损失事故时，当事人应当如何保护现场并立即报警？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10414350.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.861105
+        },
+        {
+          "rank": 2,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.761123
+        },
+        {
+          "rank": 3,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.747023
+        },
+        {
+          "rank": 4,
+          "title": "发生道路交通事故后当事人未报警，在事故现场撤离后，当事人事后报警的应该怎么处理？",
+          "document_id": "2022-10-09__szjj__10157150__发生道路交通事故后当事人未报警，在事故现场撤离后，当事人事后报警的应该怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10157150.html",
+          "score": 0.746072
+        },
+        {
+          "rank": 5,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "document_id": "2021-12-21__szjj__9466782__发生道路交通事故后应该怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "score": 0.745736
+        }
+      ]
+    },
+    {
+      "case_id": "life-0162",
+      "question": "财产损失事故什么情况下要保护现场报警？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2023-02-07__szjj__10414350__发生死亡事故、伤人事故的或者发生财产损失事故时，当事人应当如何保护现场并立即报警？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10414350.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.868279
+        },
+        {
+          "rank": 2,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.813976
+        },
+        {
+          "rank": 3,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.795382
+        },
+        {
+          "rank": 4,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "document_id": "2021-12-21__szjj__9466782__发生道路交通事故后应该怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "score": 0.763363
+        },
+        {
+          "rank": 5,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.759667
+        }
+      ]
+    },
+    {
+      "case_id": "life-0163",
+      "question": "轻微事故可以拍照后挪车吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2023-03-07__szjj__10463994__发生哪些财产损失事故且有下列情形之一，车辆可以移动的，当事人应当组织车上人员疏散到路外安全地点",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10463994.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.86872
+        },
+        {
+          "rank": 2,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.828951
+        },
+        {
+          "rank": 3,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.800836
+        },
+        {
+          "rank": 4,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.794703
+        },
+        {
+          "rank": 5,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.757946
+        }
+      ]
+    },
+    {
+      "case_id": "life-0164",
+      "question": "只有车损没人受伤，事故车能不能先移开？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2023-03-07__szjj__10463994__发生哪些财产损失事故且有下列情形之一，车辆可以移动的，当事人应当组织车上人员疏散到路外安全地点",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10463994.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.836641
+        },
+        {
+          "rank": 2,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "document_id": "2021-12-21__szjj__9466782__发生道路交通事故后应该怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "score": 0.799727
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.79867
+        },
+        {
+          "rank": 4,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.796229
+        },
+        {
+          "rank": 5,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.784242
+        }
+      ]
+    },
+    {
+      "case_id": "life-0165",
+      "question": "小剐蹭堵路了应该先拍照还是等交警？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2023-03-07__szjj__10463994__发生哪些财产损失事故且有下列情形之一，车辆可以移动的，当事人应当组织车上人员疏散到路外安全地点",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10463994.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.784694
+        },
+        {
+          "rank": 2,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.737551
+        },
+        {
+          "rank": 3,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.703851
+        },
+        {
+          "rank": 4,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.689881
+        },
+        {
+          "rank": 5,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.689238
+        }
+      ]
+    },
+    {
+      "case_id": "life-0166",
+      "question": "财产损失事故撤离现场有什么要求？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2023-03-07__szjj__10463994__发生哪些财产损失事故且有下列情形之一，车辆可以移动的，当事人应当组织车上人员疏散到路外安全地点",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10463994.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.922093
+        },
+        {
+          "rank": 2,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.879526
+        },
+        {
+          "rank": 3,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "document_id": "2021-12-21__szjj__9466782__发生道路交通事故后应该怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "score": 0.820643
+        },
+        {
+          "rank": 4,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.791836
+        },
+        {
+          "rank": 5,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.788732
+        }
+      ]
+    },
+    {
+      "case_id": "life-0167",
+      "question": "交通事故当时没报警，后来还能报警吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2022-10-09__szjj__10157150__发生道路交通事故后当事人未报警，在事故现场撤离后，当事人事后报警的应该怎么处理？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10157150.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "发生道路交通事故后当事人未报警，在事故现场撤离后，当事人事后报警的应该怎么处理？",
+          "document_id": "2022-10-09__szjj__10157150__发生道路交通事故后当事人未报警，在事故现场撤离后，当事人事后报警的应该怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10157150.html",
+          "score": 0.8879
+        },
+        {
+          "rank": 2,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.85127
+        },
+        {
+          "rank": 3,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.843587
+        },
+        {
+          "rank": 4,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.724965
+        },
+        {
+          "rank": 5,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.717761
+        }
+      ]
+    },
+    {
+      "case_id": "life-0168",
+      "question": "事故现场撤了以后才想报警怎么办？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2022-10-09__szjj__10157150__发生道路交通事故后当事人未报警，在事故现场撤离后，当事人事后报警的应该怎么处理？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10157150.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "发生道路交通事故后当事人未报警，在事故现场撤离后，当事人事后报警的应该怎么处理？",
+          "document_id": "2022-10-09__szjj__10157150__发生道路交通事故后当事人未报警，在事故现场撤离后，当事人事后报警的应该怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10157150.html",
+          "score": 0.940312
+        },
+        {
+          "rank": 2,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.933106
+        },
+        {
+          "rank": 3,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.901466
+        },
+        {
+          "rank": 4,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "document_id": "2021-12-21__szjj__9466782__发生道路交通事故后应该怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "score": 0.743948
+        },
+        {
+          "rank": 5,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.692481
+        }
+      ]
+    },
+    {
+      "case_id": "life-0169",
+      "question": "小事故私了后反悔还能找交警吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2022-10-09__szjj__10157150__发生道路交通事故后当事人未报警，在事故现场撤离后，当事人事后报警的应该怎么处理？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10157150.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "document_id": "2021-11-29__szjj__9404184__当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9404184.html",
+          "score": 0.746136
+        },
+        {
+          "rank": 2,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.732352
+        },
+        {
+          "rank": 3,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.688368
+        },
+        {
+          "rank": 4,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.682122
+        },
+        {
+          "rank": 5,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.67953
+        }
+      ]
+    },
+    {
+      "case_id": "life-0170",
+      "question": "不服道路交通事故认定书怎么办？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-12-26__szjj__12572392__上一级公安机关交通管理部门自受理复核申请之日起三十日内，对下列内容进行审查，并做出复核结论。",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12572392.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.81553
+        },
+        {
+          "rank": 2,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.80994
+        },
+        {
+          "rank": 3,
+          "title": "有下列情形之一的，不适用调解，交通警察可以在道路事故认定书上载明有关情况后，将道路交通事故认定书送达当事人。",
+          "document_id": "2026-01-26__szjj__12617525__有下列情形之一的，不适用调解，交通警察可以在道路事故认定书上载明有关情况后",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12617525.html",
+          "score": 0.781775
+        },
+        {
+          "rank": 4,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.770174
+        },
+        {
+          "rank": 5,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.755084
+        }
+      ]
+    },
+    {
+      "case_id": "life-0171",
+      "question": "交通事故责任认定不服可以申请复核吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-12-26__szjj__12572392__上一级公安机关交通管理部门自受理复核申请之日起三十日内，对下列内容进行审查，并做出复核结论。",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12572392.html",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.899107
+        },
+        {
+          "rank": 2,
+          "title": "申请交通事故责任重新认定需具备哪些条件？",
+          "document_id": "2022-05-13__szjj__9779063__申请交通事故责任重新认定需具备哪些条件？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9779063.html",
+          "score": 0.885886
+        },
+        {
+          "rank": 3,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.858455
+        },
+        {
+          "rank": 4,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.85765
+        },
+        {
+          "rank": 5,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.849497
+        }
+      ]
+    },
+    {
+      "case_id": "life-0172",
+      "question": "事故复核多久出结论？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-12-26__szjj__12572392__上一级公安机关交通管理部门自受理复核申请之日起三十日内，对下列内容进行审查，并做出复核结论。",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12572392.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.926703
+        },
+        {
+          "rank": 2,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.887514
+        },
+        {
+          "rank": 3,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.876474
+        },
+        {
+          "rank": 4,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.871995
+        },
+        {
+          "rank": 5,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.83554
+        }
+      ]
+    },
+    {
+      "case_id": "life-0173",
+      "question": "申请交通事故责任重新认定需要什么条件？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-12-26__szjj__12572392__上一级公安机关交通管理部门自受理复核申请之日起三十日内，对下列内容进行审查，并做出复核结论。",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12572392.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "申请交通事故责任重新认定需具备哪些条件？",
+          "document_id": "2022-05-13__szjj__9779063__申请交通事故责任重新认定需具备哪些条件？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9779063.html",
+          "score": 0.935875
+        },
+        {
+          "rank": 2,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.727363
+        },
+        {
+          "rank": 3,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.689596
+        },
+        {
+          "rank": 4,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.678774
+        },
+        {
+          "rank": 5,
+          "title": "上一级公安机关交通管理部门自受理复核申请之日起三十日内，对下列内容进行审查，并做出复核结论。",
+          "document_id": "2025-12-26__szjj__12572392__上一级公安机关交通管理部门自受理复核申请之日起三十日内，对下列内容进行审查，并做出复核结论。",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12572392.html",
+          "score": 0.675955
+        }
+      ]
+    },
+    {
+      "case_id": "life-0174",
+      "question": "事故责任认定书我觉得不公平怎么办？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-12-26__szjj__12572392__上一级公安机关交通管理部门自受理复核申请之日起三十日内，对下列内容进行审查，并做出复核结论。",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12572392.html",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.858354
+        },
+        {
+          "rank": 2,
+          "title": "申请交通事故责任重新认定需具备哪些条件？",
+          "document_id": "2022-05-13__szjj__9779063__申请交通事故责任重新认定需具备哪些条件？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9779063.html",
+          "score": 0.814665
+        },
+        {
+          "rank": 3,
+          "title": "道路交通事故认定书应当载明以下内容。",
+          "document_id": "2026-02-25__szjj__12652648__道路交通事故认定书应当载明以下内容。",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12652648.html",
+          "score": 0.812231
+        },
+        {
+          "rank": 4,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.797556
+        },
+        {
+          "rank": 5,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.792928
+        }
+      ]
+    },
+    {
+      "case_id": "life-0175",
+      "question": "对交通事故检验鉴定结论不服怎么办？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2022-09-07__szjj__10090253__当事人对事故检验鉴定结论不服该如何处理？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10090253.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "当事人对事故检验鉴定结论不服该如何处理？",
+          "document_id": "2022-09-07__szjj__10090253__当事人对事故检验鉴定结论不服该如何处理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10090253.html",
+          "score": 0.884708
+        },
+        {
+          "rank": 2,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.794651
+        },
+        {
+          "rank": 3,
+          "title": "道路交通安全违法行为处理程序规定",
+          "document_id": "2021-12-25__govcn__5712868__道路交通安全违法行为处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712868.htm",
+          "score": 0.734559
+        },
+        {
+          "rank": 4,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.723096
+        },
+        {
+          "rank": 5,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.719691
+        }
+      ]
+    }
+  ]
+}

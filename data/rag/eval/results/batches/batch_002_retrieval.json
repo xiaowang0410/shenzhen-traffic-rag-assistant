@@ -1,0 +1,1322 @@
+{
+  "summary": {
+    "total_cases": 25,
+    "scored_cases": 25,
+    "out_of_scope_cases": 0,
+    "top_k": 5,
+    "use_vector": true,
+    "use_rerank": true,
+    "workers": 3,
+    "recall_at_1": 0.8,
+    "recall_at_3": 0.88,
+    "recall_at_5": 0.96,
+    "mrr": 0.8533,
+    "avg_source_group_coverage": 0.96,
+    "full_source_group_hit_rate": 0.96,
+    "miss_count": 1,
+    "elapsed_seconds": 60.342,
+    "avg_latency_seconds": 2.414
+  },
+  "results": [
+    {
+      "case_id": "life-0026",
+      "question": "我骑平衡车进机动车道会不会被罚？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-01-30__szjj__11979062__驾驶电动平衡车不小心驶入机动车道会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11979062.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "驾驶电动平衡车不小心驶入机动车道会被交警处罚吗？",
+          "document_id": "2025-01-30__szjj__11979062__驾驶电动平衡车不小心驶入机动车道会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11979062.html",
+          "score": 0.897359
+        },
+        {
+          "rank": 2,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.772048
+        },
+        {
+          "rank": 3,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.724842
+        },
+        {
+          "rank": 4,
+          "title": "我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "document_id": "2024-06-30__szjj__11394968__我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11394968.html",
+          "score": 0.706062
+        },
+        {
+          "rank": 5,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.695947
+        }
+      ]
+    },
+    {
+      "case_id": "life-0027",
+      "question": "深圳电动平衡车能不能当交通工具上路？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-01-30__szjj__11979062__驾驶电动平衡车不小心驶入机动车道会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11979062.html",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.893891
+        },
+        {
+          "rank": 2,
+          "title": "驾驶电动平衡车不小心驶入机动车道会被交警处罚吗？",
+          "document_id": "2025-01-30__szjj__11979062__驾驶电动平衡车不小心驶入机动车道会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11979062.html",
+          "score": 0.822999
+        },
+        {
+          "rank": 3,
+          "title": "如今深圳的电动自行车越来越多，有些年轻人为了追赶潮流、彰显个性，驾驶加装了一些“炫酷”却不符合国家技术标准的彩灯的电动自行车上路。请问交警要怎么处罚？",
+          "document_id": "2023-06-30__szjj__10684181__如今深圳的电动自行车越来越多，有些年轻人为了追赶潮流、彰显个性",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10684181.html",
+          "score": 0.772494
+        },
+        {
+          "rank": 4,
+          "title": "《深圳市公安局交通管理局电动自行车登记实施办法》的政策解读",
+          "document_id": "2025-07-18__szga__12287147__深圳市公安局交通管理局电动自行车登记实施办法的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12287147.html",
+          "score": 0.736717
+        },
+        {
+          "rank": 5,
+          "title": "《深圳市公安局交通管理局关于对电动自行车等非机动车实施通行管理措施的通告》的政策解读",
+          "document_id": "2026-03-20__szga__12694661__深圳市公安局交通管理局关于对电动自行车等非机动车实施通行管理措施的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12694661.html",
+          "score": 0.729832
+        }
+      ]
+    },
+    {
+      "case_id": "life-0028",
+      "question": "深圳摩托车现在还能上路吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+          "score": 0.919612
+        },
+        {
+          "rank": 2,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.894764
+        },
+        {
+          "rank": 3,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.866105
+        },
+        {
+          "rank": 4,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+          "score": 0.736534
+        },
+        {
+          "rank": 5,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.715407
+        }
+      ]
+    },
+    {
+      "case_id": "life-0029",
+      "question": "深圳哪些路禁止摩托车行驶？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+          "score": 1.006437
+        },
+        {
+          "rank": 2,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.949044
+        },
+        {
+          "rank": 3,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+          "score": 0.929562
+        },
+        {
+          "rank": 4,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.904851
+        },
+        {
+          "rank": 5,
+          "title": "关于继续实施便利部分中型厢式货车在城市道路通行措施的通告",
+          "document_id": "2025-11-21__szga__12511063__关于继续实施便利部分中型厢式货车在城市道路通行措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511063.html",
+          "score": 0.791945
+        }
+      ]
+    },
+    {
+      "case_id": "life-0030",
+      "question": "外地摩托车能不能进深圳市区？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+          "score": 0.890925
+        },
+        {
+          "rank": 2,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.811108
+        },
+        {
+          "rank": 3,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.806086
+        },
+        {
+          "rank": 4,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.797251
+        },
+        {
+          "rank": 5,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.796813
+        }
+      ]
+    },
+    {
+      "case_id": "life-0031",
+      "question": "摩托车禁行通告现在还有效吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+          "score": 0.930808
+        },
+        {
+          "rank": 2,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.862391
+        },
+        {
+          "rank": 3,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+          "score": 0.846498
+        },
+        {
+          "rank": 4,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.811561
+        },
+        {
+          "rank": 5,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.775861
+        }
+      ]
+    },
+    {
+      "case_id": "life-0032",
+      "question": "我骑摩托车去深圳会不会被限行？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+          "score": 0.938777
+        },
+        {
+          "rank": 2,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.90809
+        },
+        {
+          "rank": 3,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.86005
+        },
+        {
+          "rank": 4,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.84345
+        },
+        {
+          "rank": 5,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.79627
+        }
+      ]
+    },
+    {
+      "case_id": "life-0033",
+      "question": "危险品运输车在深圳哪些路不能走？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+          "score": 0.863368
+        },
+        {
+          "rank": 2,
+          "title": "关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+          "score": 0.832213
+        },
+        {
+          "rank": 3,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.801787
+        },
+        {
+          "rank": 4,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.782287
+        },
+        {
+          "rank": 5,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.754625
+        }
+      ]
+    },
+    {
+      "case_id": "life-0034",
+      "question": "深圳危险货物运输车辆今天限行吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+          "score": 0.88926
+        },
+        {
+          "rank": 2,
+          "title": "关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+          "score": 0.882672
+        },
+        {
+          "rank": 3,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.816895
+        },
+        {
+          "rank": 4,
+          "title": "深圳市区内泥头车可以通行吗？",
+          "document_id": "2025-12-02__szjj__12527272__深圳市区内泥头车可以通行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12527272.html",
+          "score": 0.79072
+        },
+        {
+          "rank": 5,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.744952
+        }
+      ]
+    },
+    {
+      "case_id": "life-0035",
+      "question": "危险货物运输车夜间可以进深圳市区吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+          "score": 0.775493
+        },
+        {
+          "rank": 2,
+          "title": "关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+          "score": 0.758649
+        },
+        {
+          "rank": 3,
+          "title": "关于继续对重型、中型自卸货车和自卸半挂车实施通行管理措施的通告",
+          "document_id": "2025-12-27__szga__12574356__关于继续对重型、中型自卸货车和自卸半挂车实施通行管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12574356.html",
+          "score": 0.744262
+        },
+        {
+          "rank": 4,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.698324
+        },
+        {
+          "rank": 5,
+          "title": "深圳市区内泥头车可以通行吗？",
+          "document_id": "2025-12-02__szjj__12527272__深圳市区内泥头车可以通行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12527272.html",
+          "score": 0.6894
+        }
+      ]
+    },
+    {
+      "case_id": "life-0036",
+      "question": "危险品车走高速和市区道路有什么限制？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+          "score": 0.770509
+        },
+        {
+          "rank": 2,
+          "title": "道路交通安全违法行为记分管理办法",
+          "document_id": "2021-12-27__govcn__5712880__道路交通安全违法行为记分管理办法",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712880.htm",
+          "score": 0.701893
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.693795
+        },
+        {
+          "rank": 4,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.673061
+        },
+        {
+          "rank": 5,
+          "title": "道路交通安全违法行为记分管理办法",
+          "document_id": "2021-12-27__govcn__5712880__道路交通安全违法行为记分管理办法",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712880.htm",
+          "score": 0.671358
+        }
+      ]
+    },
+    {
+      "case_id": "life-0037",
+      "question": "深圳货车今天哪里限行？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-07-18__szga__12285586__关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12285586.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.897368
+        },
+        {
+          "rank": 2,
+          "title": "关于在宝安区部分道路对大货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-12-07__szga__12535583__关于在宝安区部分道路对大货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12535583.html",
+          "score": 0.878924
+        },
+        {
+          "rank": 3,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.876478
+        },
+        {
+          "rank": 4,
+          "title": "关于在坪山区部分道路对大型货车实施限制通行交通管理措施的通告",
+          "document_id": "2026-01-30__szga__12625837__关于在坪山区部分道路对大型货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12625837.html",
+          "score": 0.864874
+        },
+        {
+          "rank": 5,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.857015
+        }
+      ]
+    },
+    {
+      "case_id": "life-0038",
+      "question": "货车早晚高峰能不能进深圳市区？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-07-18__szga__12285586__关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12285586.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.814645
+        },
+        {
+          "rank": 2,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.792732
+        },
+        {
+          "rank": 3,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.791444
+        },
+        {
+          "rank": 4,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.783542
+        },
+        {
+          "rank": 5,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.782492
+        }
+      ]
+    },
+    {
+      "case_id": "life-0039",
+      "question": "大货车进宝安哪些路有限制？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-07-18__szga__12285586__关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12285586.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于在宝安区部分道路对大货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-12-07__szga__12535583__关于在宝安区部分道路对大货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12535583.html",
+          "score": 0.982787
+        },
+        {
+          "rank": 2,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.930716
+        },
+        {
+          "rank": 3,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.913573
+        },
+        {
+          "rank": 4,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.908275
+        },
+        {
+          "rank": 5,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.883827
+        }
+      ]
+    },
+    {
+      "case_id": "life-0040",
+      "question": "南山区货车通行规则是什么？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-07-18__szga__12285586__关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12285586.html",
+      "hit_rank": 3,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.3333333333333333,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于对南山区部分道路货车通行交通管理措施进行调整的通告",
+          "document_id": "2026-01-13__szga__12599695__关于对南山区部分道路货车通行交通管理措施进行调整的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12599695.html",
+          "score": 0.975301
+        },
+        {
+          "rank": 2,
+          "title": "关于继续对重型、中型自卸货车和自卸半挂车实施通行管理措施的通告",
+          "document_id": "2025-12-27__szga__12574356__关于继续对重型、中型自卸货车和自卸半挂车实施通行管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12574356.html",
+          "score": 0.85007
+        },
+        {
+          "rank": 3,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.841715
+        },
+        {
+          "rank": 4,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.841456
+        },
+        {
+          "rank": 5,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.814498
+        }
+      ]
+    },
+    {
+      "case_id": "life-0041",
+      "question": "坪山区大型货车可以随便走吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-07-18__szga__12285586__关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12285586.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于在坪山区部分道路对大型货车实施限制通行交通管理措施的通告",
+          "document_id": "2026-01-30__szga__12625837__关于在坪山区部分道路对大型货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12625837.html",
+          "score": 0.96834
+        },
+        {
+          "rank": 2,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.817102
+        },
+        {
+          "rank": 3,
+          "title": "关于在坪山区部分道路对大型货车实施限制通行交通管理措施的通告",
+          "document_id": "2026-01-30__szga__12625837__关于在坪山区部分道路对大型货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12625837.html",
+          "score": 0.799684
+        },
+        {
+          "rank": 4,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.795875
+        },
+        {
+          "rank": 5,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "document_id": "2026-03-05__szjj__12669062__关于公布启用64套交通技术监控设备的公告",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "score": 0.777603
+        }
+      ]
+    },
+    {
+      "case_id": "life-0042",
+      "question": "自卸货车在深圳有什么通行限制？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-07-18__szga__12285586__关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12285586.html",
+      "hit_rank": 4,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.25,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续对重型、中型自卸货车和自卸半挂车实施通行管理措施的通告",
+          "document_id": "2025-12-27__szga__12574356__关于继续对重型、中型自卸货车和自卸半挂车实施通行管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12574356.html",
+          "score": 0.928529
+        },
+        {
+          "rank": 2,
+          "title": "关于继续对重型、中型自卸货车和自卸半挂车实施通行管理措施的通告",
+          "document_id": "2025-12-27__szga__12574356__关于继续对重型、中型自卸货车和自卸半挂车实施通行管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12574356.html",
+          "score": 0.92109
+        },
+        {
+          "rank": 3,
+          "title": "深圳市区内泥头车可以通行吗？",
+          "document_id": "2025-12-02__szjj__12527272__深圳市区内泥头车可以通行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12527272.html",
+          "score": 0.912041
+        },
+        {
+          "rank": 4,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.780496
+        },
+        {
+          "rank": 5,
+          "title": "关于在宝安区部分道路对大货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-12-07__szga__12535583__关于在宝安区部分道路对大货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12535583.html",
+          "score": 0.777061
+        }
+      ]
+    },
+    {
+      "case_id": "life-0043",
+      "question": "中型厢式货车进城有没有便利政策？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-07-18__szga__12285586__关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12285586.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续实施便利部分中型厢式货车在城市道路通行措施的通告",
+          "document_id": "2025-11-21__szga__12511063__关于继续实施便利部分中型厢式货车在城市道路通行措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511063.html",
+          "score": 0.951502
+        },
+        {
+          "rank": 2,
+          "title": "关于继续实施便利部分中型厢式货车在城市道路通行措施的通告",
+          "document_id": "2025-11-21__szga__12511063__关于继续实施便利部分中型厢式货车在城市道路通行措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511063.html",
+          "score": 0.847942
+        },
+        {
+          "rank": 3,
+          "title": "关于继续对重型、中型自卸货车和自卸半挂车实施通行管理措施的通告",
+          "document_id": "2025-12-27__szga__12574356__关于继续对重型、中型自卸货车和自卸半挂车实施通行管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12574356.html",
+          "score": 0.650641
+        },
+        {
+          "rank": 4,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.608563
+        },
+        {
+          "rank": 5,
+          "title": "办理机动车在禁止通行道路上临时通行许可的申请条件？",
+          "document_id": "2025-06-30__szjj__12253711__办理机动车在禁止通行道路上临时通行许可的申请条件？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12253711.html",
+          "score": 0.593268
+        }
+      ]
+    },
+    {
+      "case_id": "life-0044",
+      "question": "深圳泥头车可以在市区通行吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-07-18__szga__12285586__关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12285586.html",
+      "hit_rank": 4,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.25,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市区内泥头车可以通行吗？",
+          "document_id": "2025-12-02__szjj__12527272__深圳市区内泥头车可以通行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12527272.html",
+          "score": 0.902921
+        },
+        {
+          "rank": 2,
+          "title": "关于继续对重型、中型自卸货车和自卸半挂车实施通行管理措施的通告",
+          "document_id": "2025-12-27__szga__12574356__关于继续对重型、中型自卸货车和自卸半挂车实施通行管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12574356.html",
+          "score": 0.833684
+        },
+        {
+          "rank": 3,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.741818
+        },
+        {
+          "rank": 4,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.661419
+        },
+        {
+          "rank": 5,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.635307
+        }
+      ]
+    },
+    {
+      "case_id": "life-0045",
+      "question": "轻型柴油货车能不能进绿色物流区？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-07-18__szga__12285586__关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12285586.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+          "document_id": "2025-07-18__szga__12285586__关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12285586.html",
+          "score": 0.947905
+        },
+        {
+          "rank": 2,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.585957
+        },
+        {
+          "rank": 3,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.55945
+        },
+        {
+          "rank": 4,
+          "title": "关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+          "document_id": "2025-07-18__szga__12285586__关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12285586.html",
+          "score": 0.551686
+        },
+        {
+          "rank": 5,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.55167
+        }
+      ]
+    },
+    {
+      "case_id": "life-0046",
+      "question": "深圳绿色物流区对柴油货车有什么限制？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-07-18__szga__12285586__关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12285586.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+          "document_id": "2025-07-18__szga__12285586__关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12285586.html",
+          "score": 0.960796
+        },
+        {
+          "rank": 2,
+          "title": "关于继续对重型、中型自卸货车和自卸半挂车实施通行管理措施的通告",
+          "document_id": "2025-12-27__szga__12574356__关于继续对重型、中型自卸货车和自卸半挂车实施通行管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12574356.html",
+          "score": 0.648882
+        },
+        {
+          "rank": 3,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.638726
+        },
+        {
+          "rank": 4,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.634317
+        },
+        {
+          "rank": 5,
+          "title": "关于继续实施便利部分中型厢式货车在城市道路通行措施的通告",
+          "document_id": "2025-11-21__szga__12511063__关于继续实施便利部分中型厢式货车在城市道路通行措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511063.html",
+          "score": 0.608414
+        }
+      ]
+    },
+    {
+      "case_id": "life-0047",
+      "question": "我的轻型柴油货车去市区配送会被限行吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-07-18__szga__12285586__关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12285586.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+          "document_id": "2025-07-18__szga__12285586__关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12285586.html",
+          "score": 0.808322
+        },
+        {
+          "rank": 2,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.739709
+        },
+        {
+          "rank": 3,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.730743
+        },
+        {
+          "rank": 4,
+          "title": "办理机动车在禁止通行道路上临时通行许可的申请条件？",
+          "document_id": "2025-06-30__szjj__12253711__办理机动车在禁止通行道路上临时通行许可的申请条件？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12253711.html",
+          "score": 0.681144
+        },
+        {
+          "rank": 5,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.672866
+        }
+      ]
+    },
+    {
+      "case_id": "life-0048",
+      "question": "货车能不能进华强北送货？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-16__szga__12399651__关于继续在华强北片区设立货车限时通行区的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399651.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续在华强北片区设立货车限时通行区的通告",
+          "document_id": "2025-09-16__szga__12399651__关于继续在华强北片区设立货车限时通行区的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399651.html",
+          "score": 0.918387
+        },
+        {
+          "rank": 2,
+          "title": "关于继续在华强北片区设立货车限时通行区的通告",
+          "document_id": "2025-09-16__szga__12399651__关于继续在华强北片区设立货车限时通行区的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399651.html",
+          "score": 0.834747
+        },
+        {
+          "rank": 3,
+          "title": "关于继续在华强北片区设立货车限时通行区的通告",
+          "document_id": "2025-09-16__szga__12399651__关于继续在华强北片区设立货车限时通行区的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399651.html",
+          "score": 0.745114
+        },
+        {
+          "rank": 4,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.709526
+        },
+        {
+          "rank": 5,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.706053
+        }
+      ]
+    },
+    {
+      "case_id": "life-0049",
+      "question": "华强北片区货车限时通行是怎么规定的？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-16__szga__12399651__关于继续在华强北片区设立货车限时通行区的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399651.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续在华强北片区设立货车限时通行区的通告",
+          "document_id": "2025-09-16__szga__12399651__关于继续在华强北片区设立货车限时通行区的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399651.html",
+          "score": 0.960661
+        },
+        {
+          "rank": 2,
+          "title": "关于继续在华强北片区设立货车限时通行区的通告",
+          "document_id": "2025-09-16__szga__12399651__关于继续在华强北片区设立货车限时通行区的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399651.html",
+          "score": 0.922923
+        },
+        {
+          "rank": 3,
+          "title": "关于继续在华强北片区设立货车限时通行区的通告",
+          "document_id": "2025-09-16__szga__12399651__关于继续在华强北片区设立货车限时通行区的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399651.html",
+          "score": 0.888297
+        },
+        {
+          "rank": 4,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.70401
+        },
+        {
+          "rank": 5,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.649621
+        }
+      ]
+    },
+    {
+      "case_id": "life-0050",
+      "question": "深圳公交专用道什么时候不能走？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-04-17__szga__12742957__关于继续实行我市公交专用车道管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742957.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续实行我市公交专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742957__关于继续实行我市公交专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742957.html",
+          "score": 0.902029
+        },
+        {
+          "rank": 2,
+          "title": "关于继续实行我市公交专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742957__关于继续实行我市公交专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742957.html",
+          "score": 0.809321
+        },
+        {
+          "rank": 3,
+          "title": "关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "document_id": "2026-04-17__szga__12742956__关于继续执行原有多乘员车辆专用车道管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742956.html",
+          "score": 0.68996
+        },
+        {
+          "rank": 4,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.662934
+        },
+        {
+          "rank": 5,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.64757
+        }
+      ]
+    }
+  ]
+}

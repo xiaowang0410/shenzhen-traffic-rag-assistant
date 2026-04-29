@@ -1,0 +1,81 @@
+{
+  "sources": [
+    {
+      "source_id": "govcn_national_laws",
+      "name": "中国政府网",
+      "org": "中华人民共和国国务院",
+      "base_url": "https://www.gov.cn/",
+      "scope": ["国家法律", "行政法规", "部门规章", "事故处理程序"]
+    },
+    {
+      "source_id": "szga_traffic_regulations",
+      "name": "深圳市公安局交通管理政策法规",
+      "org": "深圳市公安局",
+      "base_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/",
+      "scope": ["正式文件", "通告", "办法", "处罚标准", "摩托车管理", "电动车管理"]
+    },
+    {
+      "source_id": "szga_policy_interpretations",
+      "name": "深圳市公安局政策解读",
+      "org": "深圳市公安局",
+      "base_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/",
+      "scope": ["政策解读", "执行口径"]
+    },
+    {
+      "source_id": "szga_public_notices",
+      "name": "深圳市公安局通知公告",
+      "org": "深圳市公安局",
+      "base_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/",
+      "scope": ["限行通告", "货车通行", "公交专用道", "多乘员车道", "临时交通组织", "电子警察公告"]
+    },
+    {
+      "source_id": "szjj_knowledge_base",
+      "name": "深圳交警业务知识库",
+      "org": "深圳市公安局交通警察局",
+      "base_url": "https://szjj.sz.gov.cn/YWZSK/",
+      "scope": ["FAQ", "办事指南", "事故问答", "交通问答"]
+    },
+    {
+      "source_id": "szjj_accident_topic",
+      "name": "深圳交警业务知识库-交通事故",
+      "org": "深圳市公安局交通警察局",
+      "base_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/index_3.html",
+      "scope": ["交通事故", "事故处理流程", "事故责任", "事故问答"]
+    },
+    {
+      "source_id": "szjj_cases",
+      "name": "深圳交警典型案例",
+      "org": "深圳市公安局交通警察局",
+      "base_url": "https://szjj.sz.gov.cn/JTAQ/DXAL/",
+      "scope": ["典型案例", "风险解释", "事故场景"]
+    },
+    {
+      "source_id": "szjj_consultation",
+      "name": "深圳交警征集调查",
+      "org": "深圳市公安局交通警察局",
+      "base_url": "https://szjj.sz.gov.cn/GZCY/WSDC/ZJDC/",
+      "scope": ["征求意见稿", "拟调整规则"]
+    },
+    {
+      "source_id": "szjtys_local_regulation",
+      "name": "深圳市交通运输局地方条例页",
+      "org": "深圳市交通运输局",
+      "base_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+      "scope": ["深圳地方性条例"]
+    },
+    {
+      "source_id": "szsf_basic_rules",
+      "name": "深圳市司法局法规制度页",
+      "org": "深圳市司法局",
+      "base_url": "https://sf.sz.gov.cn/",
+      "scope": ["基础管理规定", "电动自行车管理规定"]
+    },
+    {
+      "source_id": "sz_gazette",
+      "name": "深圳市人民政府公报",
+      "org": "深圳市人民政府",
+      "base_url": "https://www.sz.gov.cn/zfgb_search/",
+      "scope": ["归档校验", "正式发布校验"]
+    }
+  ]
+}

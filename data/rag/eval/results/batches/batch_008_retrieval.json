@@ -1,0 +1,1322 @@
+{
+  "summary": {
+    "total_cases": 25,
+    "scored_cases": 25,
+    "out_of_scope_cases": 0,
+    "top_k": 5,
+    "use_vector": true,
+    "use_rerank": true,
+    "workers": 25,
+    "recall_at_1": 0.52,
+    "recall_at_3": 0.8,
+    "recall_at_5": 0.88,
+    "mrr": 0.6713,
+    "avg_source_group_coverage": 0.84,
+    "full_source_group_hit_rate": 0.84,
+    "miss_count": 3,
+    "elapsed_seconds": 27.387,
+    "avg_latency_seconds": 1.095
+  },
+  "results": [
+    {
+      "case_id": "life-0176",
+      "question": "事故鉴定结果出来我不认可还能申请吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2022-09-07__szjj__10090253__当事人对事故检验鉴定结论不服该如何处理？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10090253.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "当事人对事故检验鉴定结论不服该如何处理？",
+          "document_id": "2022-09-07__szjj__10090253__当事人对事故检验鉴定结论不服该如何处理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10090253.html",
+          "score": 0.886958
+        },
+        {
+          "rank": 2,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.821049
+        },
+        {
+          "rank": 3,
+          "title": "申请交通事故责任重新认定需具备哪些条件？",
+          "document_id": "2022-05-13__szjj__9779063__申请交通事故责任重新认定需具备哪些条件？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9779063.html",
+          "score": 0.815332
+        },
+        {
+          "rank": 4,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.80324
+        },
+        {
+          "rank": 5,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.797122
+        }
+      ]
+    },
+    {
+      "case_id": "life-0177",
+      "question": "车辆事故鉴定结论有问题怎么处理？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2022-09-07__szjj__10090253__当事人对事故检验鉴定结论不服该如何处理？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10090253.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "当事人对事故检验鉴定结论不服该如何处理？",
+          "document_id": "2022-09-07__szjj__10090253__当事人对事故检验鉴定结论不服该如何处理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10090253.html",
+          "score": 0.835769
+        },
+        {
+          "rank": 2,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.789281
+        },
+        {
+          "rank": 3,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.787648
+        },
+        {
+          "rank": 4,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.774122
+        },
+        {
+          "rank": 5,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.765441
+        }
+      ]
+    },
+    {
+      "case_id": "life-0178",
+      "question": "交通事故赔偿谈不拢怎么办？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2021-11-29__szjj__9404184__当事人对交通事故损坏赔偿有争议的怎么处理？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9404184.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "document_id": "2021-11-29__szjj__9404184__当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9404184.html",
+          "score": 0.925637
+        },
+        {
+          "rank": 2,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.871132
+        },
+        {
+          "rank": 3,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.840769
+        },
+        {
+          "rank": 4,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.809033
+        },
+        {
+          "rank": 5,
+          "title": "机动车交通事故责任强制保险条例",
+          "document_id": "2019-03-02__flk__ff8080816f3cbb3c016f413475081cf7__机动车交通事故责任强制保险条例",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413475081cf7&title=%E6%9C%BA%E5%8A%A8%E8%BD%A6%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E8%B4%A3%E4%BB%BB%E5%BC%BA%E5%88%B6%E4%BF%9D%E9%99%A9%E6%9D%A1%E4%BE%8B",
+          "score": 0.793315
+        }
+      ]
+    },
+    {
+      "case_id": "life-0179",
+      "question": "对方不赔交通事故损失怎么处理？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2021-11-29__szjj__9404184__当事人对交通事故损坏赔偿有争议的怎么处理？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9404184.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "document_id": "2021-11-29__szjj__9404184__当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9404184.html",
+          "score": 0.90237
+        },
+        {
+          "rank": 2,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.80633
+        },
+        {
+          "rank": 3,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.780802
+        },
+        {
+          "rank": 4,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.77624
+        },
+        {
+          "rank": 5,
+          "title": "最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "document_id": "2020-12-29__flk__ff808181799def980179b09032ff17a9__最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff808181799def980179b09032ff17a9&title=%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E6%8D%9F%E5%AE%B3%E8%B5%94%E5%81%BF%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A",
+          "score": 0.729549
+        }
+      ]
+    },
+    {
+      "case_id": "life-0180",
+      "question": "交通事故损害赔偿有争议能找交警调解吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2021-11-29__szjj__9404184__当事人对交通事故损坏赔偿有争议的怎么处理？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9404184.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "document_id": "2021-11-29__szjj__9404184__当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9404184.html",
+          "score": 0.979451
+        },
+        {
+          "rank": 2,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.952293
+        },
+        {
+          "rank": 3,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.90652
+        },
+        {
+          "rank": 4,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.902553
+        },
+        {
+          "rank": 5,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.870211
+        }
+      ]
+    },
+    {
+      "case_id": "life-0181",
+      "question": "交警调解交通事故赔偿期限是多久？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2021-11-29__szjj__9404184__当事人对交通事故损坏赔偿有争议的怎么处理？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9404184.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.942534
+        },
+        {
+          "rank": 2,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.879256
+        },
+        {
+          "rank": 3,
+          "title": "公安机关交通管理部门受理调解申请后，应当按照下列规定日期开始调解。",
+          "document_id": "2026-03-23__szjj__12696422__公安机关交通管理部门受理调解申请后，应当按照下列规定日期开始调解。",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12696422.html",
+          "score": 0.813862
+        },
+        {
+          "rank": 4,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.812906
+        },
+        {
+          "rank": 5,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.779684
+        }
+      ]
+    },
+    {
+      "case_id": "life-0182",
+      "question": "事故赔偿调解从什么时候开始？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2021-11-29__szjj__9404184__当事人对交通事故损坏赔偿有争议的怎么处理？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9404184.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.933195
+        },
+        {
+          "rank": 2,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.896799
+        },
+        {
+          "rank": 3,
+          "title": "公安机关交通管理部门受理调解申请后，应当按照下列规定日期开始调解。",
+          "document_id": "2026-03-23__szjj__12696422__公安机关交通管理部门受理调解申请后，应当按照下列规定日期开始调解。",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12696422.html",
+          "score": 0.874349
+        },
+        {
+          "rank": 4,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.873319
+        },
+        {
+          "rank": 5,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.863347
+        }
+      ]
+    },
+    {
+      "case_id": "life-0183",
+      "question": "道路交通事故认定书里面应该写什么？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-25__szjj__12652648__道路交通事故认定书应当载明以下内容。",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12652648.html",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.896673
+        },
+        {
+          "rank": 2,
+          "title": "道路交通事故认定书应当载明以下内容。",
+          "document_id": "2026-02-25__szjj__12652648__道路交通事故认定书应当载明以下内容。",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12652648.html",
+          "score": 0.885038
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.836461
+        },
+        {
+          "rank": 4,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.832771
+        },
+        {
+          "rank": 5,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.783871
+        }
+      ]
+    },
+    {
+      "case_id": "life-0184",
+      "question": "事故认定书需要包含哪些内容？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-25__szjj__12652648__道路交通事故认定书应当载明以下内容。",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12652648.html",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.875562
+        },
+        {
+          "rank": 2,
+          "title": "道路交通事故认定书应当载明以下内容。",
+          "document_id": "2026-02-25__szjj__12652648__道路交通事故认定书应当载明以下内容。",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12652648.html",
+          "score": 0.871725
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.815242
+        },
+        {
+          "rank": 4,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.812348
+        },
+        {
+          "rank": 5,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.762604
+        }
+      ]
+    },
+    {
+      "case_id": "life-0185",
+      "question": "拿到事故认定书要看哪些信息？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-25__szjj__12652648__道路交通事故认定书应当载明以下内容。",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12652648.html",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.878069
+        },
+        {
+          "rank": 2,
+          "title": "道路交通事故认定书应当载明以下内容。",
+          "document_id": "2026-02-25__szjj__12652648__道路交通事故认定书应当载明以下内容。",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12652648.html",
+          "score": 0.859201
+        },
+        {
+          "rank": 3,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.828691
+        },
+        {
+          "rank": 4,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.81736
+        },
+        {
+          "rank": 5,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.75249
+        }
+      ]
+    },
+    {
+      "case_id": "life-0186",
+      "question": "哪些交通事故可以走简易程序？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-11-28__szjj__12521043__公安机关交通管理部门可以适用简易程序处理以下道路交通事故，但有交通肇事、危险驾驶犯罪嫌疑的除外。",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12521043.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "公安机关交通管理部门可以适用简易程序处理以下道路交通事故，但有交通肇事、危险驾驶犯罪嫌疑的除外。",
+          "document_id": "2025-11-28__szjj__12521043__公安机关交通管理部门可以适用简易程序处理以下道路交通事故，但有交通肇事、危险驾驶犯罪嫌疑的除外。",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12521043.html",
+          "score": 0.862916
+        },
+        {
+          "rank": 2,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.852825
+        },
+        {
+          "rank": 3,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.807979
+        },
+        {
+          "rank": 4,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.760826
+        },
+        {
+          "rank": 5,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.715136
+        }
+      ]
+    },
+    {
+      "case_id": "life-0187",
+      "question": "轻微事故交警能不能简易处理？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-11-28__szjj__12521043__公安机关交通管理部门可以适用简易程序处理以下道路交通事故，但有交通肇事、危险驾驶犯罪嫌疑的除外。",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12521043.html",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.830899
+        },
+        {
+          "rank": 2,
+          "title": "公安机关交通管理部门可以适用简易程序处理以下道路交通事故，但有交通肇事、危险驾驶犯罪嫌疑的除外。",
+          "document_id": "2025-11-28__szjj__12521043__公安机关交通管理部门可以适用简易程序处理以下道路交通事故，但有交通肇事、危险驾驶犯罪嫌疑的除外。",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12521043.html",
+          "score": 0.826724
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.734658
+        },
+        {
+          "rank": 4,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.733463
+        },
+        {
+          "rank": 5,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.714471
+        }
+      ]
+    },
+    {
+      "case_id": "life-0188",
+      "question": "交通事故简易程序适用条件是什么？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-11-28__szjj__12521043__公安机关交通管理部门可以适用简易程序处理以下道路交通事故，但有交通肇事、危险驾驶犯罪嫌疑的除外。",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12521043.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "公安机关交通管理部门可以适用简易程序处理以下道路交通事故，但有交通肇事、危险驾驶犯罪嫌疑的除外。",
+          "document_id": "2025-11-28__szjj__12521043__公安机关交通管理部门可以适用简易程序处理以下道路交通事故，但有交通肇事、危险驾驶犯罪嫌疑的除外。",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12521043.html",
+          "score": 0.829191
+        },
+        {
+          "rank": 2,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.819469
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.765365
+        },
+        {
+          "rank": 4,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.73537
+        },
+        {
+          "rank": 5,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.714457
+        }
+      ]
+    },
+    {
+      "case_id": "life-0189",
+      "question": "哪些交通事故不能由交警调解？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-01-26__szjj__12617525__有下列情形之一的，不适用调解，交通警察可以在道路事故认定书上载明有关情况后",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12617525.html",
+      "hit_rank": 4,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.25,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.841199
+        },
+        {
+          "rank": 2,
+          "title": "当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "document_id": "2021-11-29__szjj__9404184__当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9404184.html",
+          "score": 0.82341
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.810052
+        },
+        {
+          "rank": 4,
+          "title": "有下列情形之一的，不适用调解，交通警察可以在道路事故认定书上载明有关情况后，将道路交通事故认定书送达当事人。",
+          "document_id": "2026-01-26__szjj__12617525__有下列情形之一的，不适用调解，交通警察可以在道路事故认定书上载明有关情况后",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12617525.html",
+          "score": 0.809748
+        },
+        {
+          "rank": 5,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.782078
+        }
+      ]
+    },
+    {
+      "case_id": "life-0190",
+      "question": "事故不适用调解时交警会怎么处理？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-01-26__szjj__12617525__有下列情形之一的，不适用调解，交通警察可以在道路事故认定书上载明有关情况后",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12617525.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.877179
+        },
+        {
+          "rank": 2,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.753028
+        },
+        {
+          "rank": 3,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.741336
+        },
+        {
+          "rank": 4,
+          "title": "当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "document_id": "2021-11-29__szjj__9404184__当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9404184.html",
+          "score": 0.725621
+        },
+        {
+          "rank": 5,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.719728
+        }
+      ]
+    },
+    {
+      "case_id": "life-0191",
+      "question": "发生交通事故交强险怎么赔？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2019-03-02__flk__ff8080816f3cbb3c016f413475081cf7__机动车交通事故责任强制保险条例",
+      "expected_source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413475081cf7&title=%E6%9C%BA%E5%8A%A8%E8%BD%A6%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E8%B4%A3%E4%BB%BB%E5%BC%BA%E5%88%B6%E4%BF%9D%E9%99%A9%E6%9D%A1%E4%BE%8B",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "document_id": "2020-12-29__flk__ff808181799def980179b09032ff17a9__最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff808181799def980179b09032ff17a9&title=%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E6%8D%9F%E5%AE%B3%E8%B5%94%E5%81%BF%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A",
+          "score": 0.761217
+        },
+        {
+          "rank": 2,
+          "title": "机动车交通事故责任强制保险条例",
+          "document_id": "2019-03-02__flk__ff8080816f3cbb3c016f413475081cf7__机动车交通事故责任强制保险条例",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413475081cf7&title=%E6%9C%BA%E5%8A%A8%E8%BD%A6%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E8%B4%A3%E4%BB%BB%E5%BC%BA%E5%88%B6%E4%BF%9D%E9%99%A9%E6%9D%A1%E4%BE%8B",
+          "score": 0.747686
+        },
+        {
+          "rank": 3,
+          "title": "机动车交通事故责任强制保险条例",
+          "document_id": "2019-03-02__flk__ff8080816f3cbb3c016f413475081cf7__机动车交通事故责任强制保险条例",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413475081cf7&title=%E6%9C%BA%E5%8A%A8%E8%BD%A6%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E8%B4%A3%E4%BB%BB%E5%BC%BA%E5%88%B6%E4%BF%9D%E9%99%A9%E6%9D%A1%E4%BE%8B",
+          "score": 0.737847
+        },
+        {
+          "rank": 4,
+          "title": "最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "document_id": "2020-12-29__flk__ff808181799def980179b09032ff17a9__最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff808181799def980179b09032ff17a9&title=%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E6%8D%9F%E5%AE%B3%E8%B5%94%E5%81%BF%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A",
+          "score": 0.736149
+        },
+        {
+          "rank": 5,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.731763
+        }
+      ]
+    },
+    {
+      "case_id": "life-0192",
+      "question": "交通事故有人受伤保险公司先赔吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2019-03-02__flk__ff8080816f3cbb3c016f413475081cf7__机动车交通事故责任强制保险条例",
+      "expected_source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413475081cf7&title=%E6%9C%BA%E5%8A%A8%E8%BD%A6%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E8%B4%A3%E4%BB%BB%E5%BC%BA%E5%88%B6%E4%BF%9D%E9%99%A9%E6%9D%A1%E4%BE%8B",
+      "hit_rank": 3,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.3333333333333333,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.790065
+        },
+        {
+          "rank": 2,
+          "title": "最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "document_id": "2020-12-29__flk__ff808181799def980179b09032ff17a9__最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff808181799def980179b09032ff17a9&title=%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E6%8D%9F%E5%AE%B3%E8%B5%94%E5%81%BF%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A",
+          "score": 0.787915
+        },
+        {
+          "rank": 3,
+          "title": "机动车交通事故责任强制保险条例",
+          "document_id": "2019-03-02__flk__ff8080816f3cbb3c016f413475081cf7__机动车交通事故责任强制保险条例",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413475081cf7&title=%E6%9C%BA%E5%8A%A8%E8%BD%A6%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E8%B4%A3%E4%BB%BB%E5%BC%BA%E5%88%B6%E4%BF%9D%E9%99%A9%E6%9D%A1%E4%BE%8B",
+          "score": 0.784527
+        },
+        {
+          "rank": 4,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.77622
+        },
+        {
+          "rank": 5,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.77122
+        }
+      ]
+    },
+    {
+      "case_id": "life-0193",
+      "question": "交强险赔完不够的部分谁承担？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2019-03-02__flk__ff8080816f3cbb3c016f413475081cf7__机动车交通事故责任强制保险条例",
+      "expected_source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413475081cf7&title=%E6%9C%BA%E5%8A%A8%E8%BD%A6%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E8%B4%A3%E4%BB%BB%E5%BC%BA%E5%88%B6%E4%BF%9D%E9%99%A9%E6%9D%A1%E4%BE%8B",
+      "hit_rank": 5,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.2,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "document_id": "2020-12-29__flk__ff808181799def980179b09032ff17a9__最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff808181799def980179b09032ff17a9&title=%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E6%8D%9F%E5%AE%B3%E8%B5%94%E5%81%BF%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A",
+          "score": 0.751464
+        },
+        {
+          "rank": 2,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.749376
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.746233
+        },
+        {
+          "rank": 4,
+          "title": "最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "document_id": "2020-12-29__flk__ff808181799def980179b09032ff17a9__最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff808181799def980179b09032ff17a9&title=%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E6%8D%9F%E5%AE%B3%E8%B5%94%E5%81%BF%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A",
+          "score": 0.730084
+        },
+        {
+          "rank": 5,
+          "title": "机动车交通事故责任强制保险条例",
+          "document_id": "2019-03-02__flk__ff8080816f3cbb3c016f413475081cf7__机动车交通事故责任强制保险条例",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413475081cf7&title=%E6%9C%BA%E5%8A%A8%E8%BD%A6%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E8%B4%A3%E4%BB%BB%E5%BC%BA%E5%88%B6%E4%BF%9D%E9%99%A9%E6%9D%A1%E4%BE%8B",
+          "score": 0.724661
+        }
+      ]
+    },
+    {
+      "case_id": "life-0194",
+      "question": "机动车和行人发生事故赔偿责任怎么分？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2019-03-02__flk__ff8080816f3cbb3c016f413475081cf7__机动车交通事故责任强制保险条例",
+      "expected_source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413475081cf7&title=%E6%9C%BA%E5%8A%A8%E8%BD%A6%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E8%B4%A3%E4%BB%BB%E5%BC%BA%E5%88%B6%E4%BF%9D%E9%99%A9%E6%9D%A1%E4%BE%8B",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "《中华人民共和国道路交通安全法》对机动车与行人、非机动车驾驶人发生交通事故的民事赔偿责任是怎样规定的？",
+          "document_id": "2022-06-15__szjj__9888520__中华人民共和国道路交通安全法对机动车与行人、非机动车驾驶人发生交通事故的民事赔偿责任是怎样规定的",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9888520.html",
+          "score": 0.89392
+        },
+        {
+          "rank": 2,
+          "title": "机动车发生交通事故造成人身伤亡、财产损失的，由保险公司在机动车第三者责任强制保险责任限额范围内予以赔偿；不足的部分，按照那些规定承担赔偿责任？",
+          "document_id": "2023-01-16__szjj__10384185__机动车发生交通事故造成人身伤亡、财产损失的，由保险公司在机动车第三者责任强制保险责任限额范围内予",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10384185.html",
+          "score": 0.804606
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.803642
+        },
+        {
+          "rank": 4,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.769862
+        },
+        {
+          "rank": 5,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.764809
+        }
+      ]
+    },
+    {
+      "case_id": "life-0195",
+      "question": "交通肇事罪什么情况会立案？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2022-04-12__szjj__9692735__交通肇事罪的立案标准和量刑标准？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9692735.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "交通肇事罪的立案标准和量刑标准？",
+          "document_id": "2022-04-12__szjj__9692735__交通肇事罪的立案标准和量刑标准？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9692735.html",
+          "score": 0.799558
+        },
+        {
+          "rank": 2,
+          "title": "交通肇事罪的立案标准和量刑标准？",
+          "document_id": "2022-04-12__szjj__9692735__交通肇事罪的立案标准和量刑标准？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9692735.html",
+          "score": 0.784749
+        },
+        {
+          "rank": 3,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.713201
+        },
+        {
+          "rank": 4,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.698701
+        },
+        {
+          "rank": 5,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.678331
+        }
+      ]
+    },
+    {
+      "case_id": "life-0196",
+      "question": "严重交通事故会不会构成交通肇事罪？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2022-04-12__szjj__9692735__交通肇事罪的立案标准和量刑标准？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9692735.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "交通肇事罪的立案标准和量刑标准？",
+          "document_id": "2022-04-12__szjj__9692735__交通肇事罪的立案标准和量刑标准？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9692735.html",
+          "score": 0.779564
+        },
+        {
+          "rank": 2,
+          "title": "交通肇事罪的立案标准和量刑标准？",
+          "document_id": "2022-04-12__szjj__9692735__交通肇事罪的立案标准和量刑标准？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9692735.html",
+          "score": 0.752997
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.715057
+        },
+        {
+          "rank": 4,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.653492
+        },
+        {
+          "rank": 5,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.651492
+        }
+      ]
+    },
+    {
+      "case_id": "life-0197",
+      "question": "交通肇事罪量刑标准是什么？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2022-04-12__szjj__9692735__交通肇事罪的立案标准和量刑标准？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9692735.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "交通肇事罪的立案标准和量刑标准？",
+          "document_id": "2022-04-12__szjj__9692735__交通肇事罪的立案标准和量刑标准？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9692735.html",
+          "score": 0.83962
+        },
+        {
+          "rank": 2,
+          "title": "交通肇事罪的立案标准和量刑标准？",
+          "document_id": "2022-04-12__szjj__9692735__交通肇事罪的立案标准和量刑标准？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9692735.html",
+          "score": 0.786274
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.658057
+        },
+        {
+          "rank": 4,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.619679
+        },
+        {
+          "rank": 5,
+          "title": "广东省公安厅关于印发《广东省公安厅关于道路交通安全违法行为涉行政拘留、吊销驾驶证行政处罚裁量规则》的通知",
+          "document_id": "2020-01-14__gdga__2864814__广东省公安厅关于印发广东省公安厅关于道路交通安全违法行为涉行政拘留",
+          "source_url": "https://gdga.gd.gov.cn/gkmlpt/content/2/2864/post_2864814.html",
+          "score": 0.602234
+        }
+      ]
+    },
+    {
+      "case_id": "life-0198",
+      "question": "驾驶证快到期了怎么办？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-05__szjj__12633724__驾驶证期满换证业务允许提前多长时间办理？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "驾驶证期满换证业务允许提前多长时间办理？",
+          "document_id": "2026-02-05__szjj__12633724__驾驶证期满换证业务允许提前多长时间办理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+          "score": 0.833353
+        },
+        {
+          "rank": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.816088
+        },
+        {
+          "rank": 3,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.814088
+        },
+        {
+          "rank": 4,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.813874
+        },
+        {
+          "rank": 5,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.811874
+        }
+      ]
+    },
+    {
+      "case_id": "life-0199",
+      "question": "驾驶证期满换证可以提前多久？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-05__szjj__12633724__驾驶证期满换证业务允许提前多长时间办理？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "驾驶证期满换证业务允许提前多长时间办理？",
+          "document_id": "2026-02-05__szjj__12633724__驾驶证期满换证业务允许提前多长时间办理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+          "score": 0.865408
+        },
+        {
+          "rank": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.805305
+        },
+        {
+          "rank": 3,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.803305
+        },
+        {
+          "rank": 4,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.729512
+        },
+        {
+          "rank": 5,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.727512
+        }
+      ]
+    },
+    {
+      "case_id": "life-0200",
+      "question": "我的驾驶证还有两个月到期能换证吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-05__szjj__12633724__驾驶证期满换证业务允许提前多长时间办理？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "驾驶证期满换证业务允许提前多长时间办理？",
+          "document_id": "2026-02-05__szjj__12633724__驾驶证期满换证业务允许提前多长时间办理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+          "score": 0.862962
+        },
+        {
+          "rank": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.817015
+        },
+        {
+          "rank": 3,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.815015
+        },
+        {
+          "rank": 4,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.813543
+        },
+        {
+          "rank": 5,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.811543
+        }
+      ]
+    }
+  ]
+}

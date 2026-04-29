@@ -1,0 +1,1089 @@
+{
+  "summary": {
+    "total_cases": 25,
+    "answer_scored_cases": 25,
+    "out_of_scope_cases": 0,
+    "top_k": 5,
+    "use_vector": true,
+    "use_rerank": true,
+    "workers": 25,
+    "answer_pass_rate": 0.68,
+    "source_correct_rate": 0.68,
+    "avg_term_coverage": 0.7827,
+    "avg_source_group_coverage": 0.68,
+    "out_of_scope_accuracy": 0.0,
+    "elapsed_seconds": 32.684,
+    "avg_latency_seconds": 1.307
+  },
+  "results": [
+    {
+      "case_id": "life-0426",
+      "question": "请问在深圳，不按照导向车道方向行驶会罚吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《深圳经济特区道路交通安全违法行为处罚条例》第十四条第一款规定，进入导向车道后不按照规定方向行驶的，处三百元罚款。[1]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11394968.html",
+          "publish_date": "2024-06-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/特殊场景违法",
+          "score": 0.9590120916773991
+        }
+      ]
+    },
+    {
+      "case_id": "life-0427",
+      "question": "请问在深圳，车道减少路段不交替通行会被罚吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《深圳经济特区道路交通安全违法行为处罚条例》第十四条第四款规定，驾驶机动车在车道减少的路口、路段，未按照规定依次交替通行的，处三百元罚款。[1][4]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳经济特区内，驾驶机动车在车道减少的路段未交替通行会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12521124.html",
+          "publish_date": "2025-11-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.9725854396502122
+        },
+        {
+          "index": 4,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "source_org": "广东省人民政府门户网站（来源：广东人大网）",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "publish_date": "2024-09-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.824887903129161
+        }
+      ]
+    },
+    {
+      "case_id": "life-0428",
+      "question": "请问在深圳，加塞没有按交替通行走算违法吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《深圳经济特区道路交通安全违法行为处罚条例》第十四条第四款规定，驾驶机动车在车道减少的路口、路段，未按照规定依次交替通行的，处三百元罚款 [1]。因此，在深圳，在车道减少的路段不按交替通行规则行驶，即通常所说的“加塞”行为，属于违法行为。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳经济特区内，驾驶机动车在车道减少的路段未交替通行会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12521124.html",
+          "publish_date": "2025-11-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.9435208828089742
+        }
+      ]
+    },
+    {
+      "case_id": "life-0429",
+      "question": "请问在深圳，深圳车道变少时应该怎么通行？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "在深圳，驾驶机动车遇到车道减少的路口或路段时，应当依次交替通行。未按照规定依次交替通行的，会被处以三百元罚款。[1]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳经济特区内，驾驶机动车在车道减少的路段未交替通行会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12521124.html",
+          "publish_date": "2025-11-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.9121590737249318
+        }
+      ]
+    },
+    {
+      "case_id": "life-0430",
+      "question": "请问在深圳，车窗贴防爆膜上路会被处罚吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《深圳经济特区道路交通安全违法行为处罚条例》（2019年修正）第十六条规定，道路行驶的机动车违反规定粘贴防爆膜、遮阳膜影响道路交通安全驾驶和安全检查的，责令改正，处三百元罚款。[1][2]\n\n这意味着，在深圳并非禁止所有车窗贴膜，但如果粘贴的防爆膜影响了安全驾驶或安全检查（例如透光率过低、镜面反光等），则属于违法行为，会被处以三百元罚款并责令改正。具体是否构成“影响”，需以现场交警的执法判断为准。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我的机动车粘贴了防爆膜上路行驶会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12046582.html",
+          "publish_date": "2025-02-28",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.9485653016014722
+        },
+        {
+          "index": 2,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "source_org": "广东省人民政府门户网站（来源：广东人大网）",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "publish_date": "2024-09-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.8212393782395618
+        }
+      ]
+    },
+    {
+      "case_id": "life-0431",
+      "question": "请问在深圳，汽车贴膜太深深圳交警会查吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《深圳经济特区道路交通安全违法行为处罚条例》（2019年修正）第十六条规定，道路行驶的机动车违反规定粘贴防爆膜、遮阳膜影响道路交通安全驾驶和安全检查的，责令改正，处三百元罚款。[1][4]\n\n因此，深圳交警会对此类情况进行查处，关键在于贴膜是否“影响道路交通安全驾驶和安全检查”。如果您的汽车贴膜颜色过深，导致透光率不符合规定，影响安全驾驶视线或妨碍交警进行安全检查，则属于违法行为，会被依法处罚。[1]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我的机动车粘贴了防爆膜上路行驶会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12046582.html",
+          "publish_date": "2025-02-28",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.8399866210434933
+        },
+        {
+          "index": 4,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "source_org": "广东省人民政府门户网站（来源：广东人大网）",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "publish_date": "2024-09-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.642269611085653
+        }
+      ]
+    },
+    {
+      "case_id": "life-0432",
+      "question": "请问在深圳，驾驶证清分期前打单后过期缴费，记分算哪一期？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《道路交通安全违法行为记分管理办法》第十五条规定，机动车驾驶人在一个记分周期期限届满，累积记分未满12分，但有罚款逾期未缴纳的，该记分周期内尚未缴纳罚款的交通违法行为记分分值转入下一记分周期 [1][2]。因此，您在清分期前处理并打印决定书，但直到清分期后才缴纳罚款，该笔记分将转入下一个记分周期。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我在驾驶证清分期前处理一宗需要扣2分罚300元的交通违法，但我打单后忘记缴费，直到清分期后才缴纳罚款，请问这个记分是计入前一周期还是下一周期？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12621554.html",
+          "publish_date": "2026-01-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.7780279027331393
+        },
+        {
+          "index": 2,
+          "title": "道路交通安全违法行为记分管理办法",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712880.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.7140064276446021
+        }
+      ]
+    },
+    {
+      "case_id": "life-0433",
+      "question": "请问在深圳，扣分罚款什么时候计入驾驶证周期？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行法规，交通违法记分计入驾驶证记分周期的规则如下：\n\n记分周期为12个月，自机动车驾驶人初次领取驾驶证之日起连续计算 [3]。在一个记分周期内，如果所处罚款已经缴纳，且累计记分未满12分，该周期内的记分将在周期届满时予以清除 [2][1]。如果虽有记分但罚款逾期未缴纳，那么该笔尚未缴纳罚款的交通违法行为记分分值，将转入下一个记分周期 [1][2]。\n\n因此，记分是否计入当前周期，关键在于罚款是否在记分周期届满前完成缴纳。若在清分期前处理并开具处罚决定书，但直到清分期后才缴纳罚款，该记分将转入下一记分周期 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我在驾驶证清分期前处理一宗需要扣2分罚300元的交通违法，但我打单后忘记缴费，直到清分期后才缴纳罚款，请问这个记分是计入前一周期还是下一周期？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12621554.html",
+          "publish_date": "2026-01-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.731082555650986
+        },
+        {
+          "index": 2,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.6739913139816742
+        },
+        {
+          "index": 3,
+          "title": "道路交通安全违法行为记分管理办法",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712880.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.6644060289774447
+        }
+      ]
+    },
+    {
+      "case_id": "life-0434",
+      "question": "请问在深圳，清分期后才交罚款会影响下一周期吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《道路交通安全违法行为记分管理办法》第十五条规定，机动车驾驶人在一个记分周期期限届满，累积记分虽未满12分，但有罚款逾期未缴纳的，该记分周期内尚未缴纳罚款的交通违法行为记分分值转入下一记分周期。[1][4]\n\n因此，如果您在清分期前已处理违法并打单，但直到清分期后才缴纳罚款，该笔记分将转入下一个记分周期。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我在驾驶证清分期前处理一宗需要扣2分罚300元的交通违法，但我打单后忘记缴费，直到清分期后才缴纳罚款，请问这个记分是计入前一周期还是下一周期？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12621554.html",
+          "publish_date": "2026-01-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.7958350207118029
+        },
+        {
+          "index": 4,
+          "title": "道路交通安全违法行为记分管理办法",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712880.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.6724881136298261
+        }
+      ]
+    },
+    {
+      "case_id": "life-0435",
+      "question": "请问在深圳，道路交通违法记分依据是什么？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.5,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "在深圳，道路交通违法记分的直接依据是《道路交通安全违法行为记分管理办法》（公安部令第163号）。该办法对各类道路交通安全违法行为的记分分值作出了具体规定，例如驾驶机动车有拨打、接听手持电话等妨碍安全驾驶行为的，一次记3分 [1]。\n\n同时，根据《中华人民共和国道路交通安全法实施条例》第二十三条，公安机关交通管理部门对机动车驾驶人的道路交通安全违法行为除给予行政处罚外，实行累积记分制度，记分周期为12个月，并明确应当给予记分的违法行为及其分值由国务院公安部门规定 [5]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11577543.html",
+          "publish_date": "2024-09-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.8236731021550048
+        },
+        {
+          "index": 5,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7160469011195983
+        }
+      ]
+    },
+    {
+      "case_id": "life-0436",
+      "question": "请问在深圳，办车管业务提示违法未处理但查不到怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "针对您办理车管业务时提示“违法未处理”但实际查不到记录的情况，可按以下方式处理：\n\n1. 携带本人身份证、行驶证和驾驶证，前往深圳市车管所业务窗口或各辖区交警大队的交通违法处理窗口，申请进行“状态重算”，以更新机动车或驾驶证的状态 [1]。\n2. 致电“深圳交警”热线 0755-83333333，咨询交通违法业务，申请后台系统更新机动车或驾驶证的状态 [1]。\n\n前往窗口办理前，请先通过“深圳交警”微信公众号进行预约（路径：星级用户-交通违法预约处理）[2]。各服务厅的工作时间有所不同，今天是2026年4月29日星期三，属于工作日，各服务厅在工作日正常办公，您可根据地址就近选择前往 [2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "publish_date": "2025-05-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.7642800506290304
+        },
+        {
+          "index": 2,
+          "title": "各区交警大队交通违法处理地址查询",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "publish_date": "2025-11-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/办事入口与材料",
+          "score": 0.7288599041120579
+        }
+      ]
+    },
+    {
+      "case_id": "life-0437",
+      "question": "请问在深圳，驾驶证状态显示违法未处理影响业务怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "针对驾驶证状态显示“违法未处理”影响业务办理的情况，可按以下方式处理：\n\n1. 携带本人身份证、行驶证和驾驶证，前往深圳市车管所业务窗口或各辖区交警大队违法处理窗口，申请进行“状态重算”，以更新驾驶证状态 [1]。\n2. 致电“深圳交警”热线 0755-83333333，咨询交通违法业务，由后台系统更新驾驶证状态 [1][4]。\n\n如需前往窗口办理，建议先通过“深圳交警”微信公众号的“星级用户-交通违法预约处理”进行预约 [4]。各服务厅的工作时间有所不同，例如当前日期2026年4月29日为星期三（工作日），大部分服务厅在工作日办公，但具体时间需参照窗口一览表，例如福田分厅工作时间为9:00-12:00，13:00-18:00 [4]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "publish_date": "2025-05-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.8911515852187635
+        },
+        {
+          "index": 4,
+          "title": "各区交警大队交通违法处理地址查询",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "publish_date": "2025-11-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/办事入口与材料",
+          "score": 0.7624523612672462
+        }
+      ]
+    },
+    {
+      "case_id": "life-0438",
+      "question": "请问在深圳，交通违法撤销成功后罚款怎么退？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "对于已交款的交通违法，在申请撤销成功后，退款需通过线上渠道办理。具体操作流程如下：\n\n请登录“深圳交警”星级用户平台，在首页点击“交通违法在线处理”，进入“违法申诉”模块，选择“退库处理”，然后根据页面提示填写相关资料并完成人脸识别即可 [1]。\n\n如线上操作遇到问题，可致电深圳交警热线 0755-83333333 咨询 [2][3]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "已交款的交通违法申请撤销成功后如何退款？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_8410197.html",
+          "publish_date": "2021-01-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/申诉复议流程",
+          "score": 0.6767612200581696
+        },
+        {
+          "index": 2,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "publish_date": "2025-05-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.6657342736146595
+        },
+        {
+          "index": 3,
+          "title": "各区交警大队交通违法处理地址查询",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "publish_date": "2025-11-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/办事入口与材料",
+          "score": 0.6360142834525693
+        }
+      ]
+    },
+    {
+      "case_id": "life-0439",
+      "question": "请问在深圳，违章已经交款后来撤销了怎么退款？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "对于已交款的交通违法，在申请撤销成功后，可通过线上渠道办理退款。具体操作路径为：登录深圳交警星级用户首页，点击“交通违法在线处理”，选择“点击违法申诉”，进入“退库处理”，然后根据页面提示填写相关资料并完成人脸识别即可。[1]\n\n如线上操作遇到问题，可致电深圳交警热线 0755-83333333 咨询，或携带身份证、行驶证、驾驶证前往深圳市各交警大队违法处理窗口或车管所业务窗口处理。[2][3]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "已交款的交通违法申请撤销成功后如何退款？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_8410197.html",
+          "publish_date": "2021-01-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/申诉复议流程",
+          "score": 0.674008906903328
+        },
+        {
+          "index": 2,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "publish_date": "2025-05-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.6285853978388422
+        },
+        {
+          "index": 3,
+          "title": "各区交警大队交通违法处理地址查询",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "publish_date": "2025-11-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/办事入口与材料",
+          "score": 0.5955959915237594
+        }
+      ]
+    },
+    {
+      "case_id": "life-0440",
+      "question": "请问在深圳，发生交通事故后应该怎么处理？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "在深圳发生交通事故后，应按以下步骤处理：\n\n1. 立即停车，保护现场。这是处理事故的首要义务。[4]\n\n2. 根据事故是否造成人员伤亡，采取不同措施：\n   - 造成人员伤亡的，当事人应当立即抢救受伤人员，并报警等候处理。因抢救受伤人员变动现场的，应当标明位置。[1][4]\n   - 未造成人员伤亡且当事人可以自行移动车辆的，应当在确保安全的情况下，对现场拍照或者标划事故车辆位置后，将车辆移至不妨碍交通的安全地点，然后自行协商处理或者报警等候处理。涉及保险理赔的，应当及时通知保险公司。[1]\n   - 未造成人员伤亡但存在特定情形的（例如法规规定的其他必须报警的情形），当事人按规定将车辆移至不妨碍交通的安全地点后，应当立即报警等候处理。[1]\n\n3. 如果事故造成道路、供电、通讯等设施损毁，驾驶人应当报警等候处理，不得驶离。机动车可以移动的，应当移至不妨碍交通的地点。[3]\n\n4. 报警后，公安机关交通管理部门会派交通警察赶赴现场处理。当事人应当予以配合。对于未造成人身伤亡、事实清楚且机动车可以移动的事故，交警会在记录情况后责令当事人撤离现场，恢复交通；拒不撤离的，会被强制撤离。[2][3]\n\n请注意，以上指引基于现行法规。当前日期为2026年4月29日（星期三），属于工作日，上述规定正常适用，不涉及节假日或调休的特殊安排。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.8629516891696916
+        },
+        {
+          "index": 2,
+          "title": "广东省道路交通安全条例",
+          "source_org": "广东省交通运输厅（来源：广东省人民代表大会常务委员会）",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "publish_date": "2023-01-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/广东地方性法规",
+          "score": 0.8176011232942877
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.8088978149915969
+        },
+        {
+          "index": 4,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "publish_date": "2021-12-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.801907863277718
+        }
+      ]
+    },
+    {
+      "case_id": "life-0441",
+      "question": "请问在深圳，深圳发生小事故要先报警还是先拍照？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.5,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据深圳经济特区道路交通安全管理条例第六十二条，处理流程取决于事故是否造成人员伤亡 [1]。\n\n1. 如果事故造成人员伤亡，当事人应当立即抢救受伤人员，并报警等候处理 [1]。此时，抢救伤者和报警是首要步骤。\n2. 如果事故未造成人员伤亡且当事人可以自行移动车辆，当事人应当在确保安全的情况下，对现场拍照或者标划事故车辆位置后，将车辆移至不妨碍交通的安全地点，再自行协商处理或者报警等候处理 [1]。这种情况下，应先拍照固定证据，再移车，然后决定是自行协商还是报警。\n\n此外，如果事故发生在高速公路上，深圳市公安局交通管理局提示应遵循“车靠边、人撤离、即报警”的九字警句，即在确保安全的前提下，先撤离人员再报警 [3]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.8184735374941476
+        },
+        {
+          "index": 3,
+          "title": "在高速公路遇到事故或故障后，如何迅速正确地处置，避免引发二次事故？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/ZWGK/QT/YJGL/content/post_11522587.html",
+          "publish_date": "2024-08-25",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "应急与特殊天气交通规范/极端天气事故责任说明",
+          "score": 0.7511062071339406
+        }
+      ]
+    },
+    {
+      "case_id": "life-0442",
+      "question": "请问在深圳，车祸现场应该怎么保护？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "在深圳发生道路交通事故后，保护现场应遵循以下要求：\n\n1. 立即停车，保护现场。车辆驾驶人应当立即停车，保护现场完整，不得随意移动车辆或破坏痕迹 [1]。\n2. 积极救助伤员并标明位置。若造成人身伤亡，应当立即抢救受伤人员。因抢救伤员需要变动现场的，必须标明伤者原始位置及相关物品的位置 [1]。\n3. 疏散人员至安全地点。无论事故是否适用自行协商，都应立即组织车上人员疏散到路外安全地点，避免二次事故 [2]。\n4. 按规定设置警示标志。在等待交警或处理过程中，应开启危险报警闪光灯，并在来车方向设置警告标志。具体警示距离需根据道路类型和天气条件确定，例如白天在一般道路距离现场来车方向五十米至一百五十米外设置锥筒和标志；夜间或恶劣天气下应延长警示距离并增加发光或反光锥筒 [2]。\n5. 固定证据后快速撤离。若事故仅造成轻微财产损失且基本事实清楚，当事人应当先撤离现场再协商处理 [1]。对于符合自行协商条件的未伤亡事故，在确保安全的原则下，可拍摄现场照片或标划车辆位置固定证据后，将车辆移至不妨碍交通的地点 [2]。\n6. 配合交警勘查。交警到达现场后，会划定警戒区进行勘查，当事人应配合，无关人员不得进入警戒区，不得对现场及伤者进行拍照摄像 [2]。\n\n以上措施均依据现行有效的官方规定 [1][2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "publish_date": "2021-12-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8275615935975212
+        },
+        {
+          "index": 2,
+          "title": "交通事故处理流程",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "publish_date": "2021-03-17",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故处理流程",
+          "score": 0.8031859588422882
+        }
+      ]
+    },
+    {
+      "case_id": "life-0443",
+      "question": "请问在深圳，交通事故处理流程是什么？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳现行法规和官方办事指引，交通事故处理流程主要按以下情形区分处理：\n\n1. 造成人员伤亡的：当事人应当立即停车，保护现场，立即抢救受伤人员，并迅速报警等候处理。因抢救受伤人员变动现场的，应当标明位置 [1][4]。乘车人、过往车辆驾驶人、过往行人也应当予以协助 [4]。\n\n2. 未造成人员伤亡，且当事人对事实及成因无争议的：可以即行撤离现场，恢复交通，自行协商处理损害赔偿事宜 [4]。涉及保险理赔的，应当及时通知保险公司 [1]。\n\n3. 未造成人员伤亡，但存在特定情形（如《深圳经济特区道路交通安全管理条例》第六十二条第三款所列情形）的：当事人应当在确保安全的情况下，对现场拍照或标划事故车辆位置后，将车辆移至不妨碍交通的安全地点，然后立即报警等候处理 [1]。\n\n4. 仅造成轻微财产损失，且基本事实清楚的：当事人应当先撤离现场再进行协商处理 [4]。\n\n此外，如果事故造成道路、供电、通讯等设施损毁，驾驶人应当报警等候处理，不得驶离；机动车可以移动的，应移至不妨碍交通的地点 [3]。公安机关交通管理部门接到报警后，对未造成人身伤亡、事实清楚且机动车可以移动的，会记录事故情况后责令当事人撤离现场，恢复交通；对拒不撤离的，予以强制撤离，并可适用简易程序当场出具事故认定书 [3]。\n\n以上流程依据现行有效的《深圳经济特区道路交通安全管理条例》（发布日期2025年5月15日）[1]、《道路交通事故处理程序规定》（发布日期2021年12月25日，生效日期2018年5月1日）[2]、《中华人民共和国道路交通安全法实施条例》（发布日期2004年4月30日，生效日期2004年5月1日）[3] 以及深圳市公安局交通警察局官方事故处理问答（发布日期2021年12月21日）[4]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.850629695422656
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8405476898152071
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7934706093216611
+        },
+        {
+          "index": 4,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "publish_date": "2021-12-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.7569043170000567
+        }
+      ]
+    },
+    {
+      "case_id": "life-0444",
+      "question": "请问在深圳，发生事故后双方都没经验怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "在深圳发生交通事故后，如果双方都没有处理经验，可以按照以下步骤处理：\n\n1. 立即停车保护现场，如果有人受伤，必须马上抢救伤员并报警。根据规定，造成人身伤亡的，驾驶人应当立即抢救受伤人员，并迅速报告执勤的交通警察或者公安机关交通管理部门 [5]。\n\n2. 判断事故情况，决定是否自行协商。如果事故未造成人身伤亡，且双方对事故事实和成因没有争议，可以记录必要信息（时间、地点、双方姓名和联系方式、车牌号、驾驶证号、保险凭证号、碰撞部位）并共同签名后，撤离现场，自行协商损害赔偿事宜 [3][5]。如果对事故事实或成因有争议，或者事故造成了人身伤亡，应当迅速报警处理 [3][5]。\n\n3. 如果双方对损害赔偿无法达成一致，有几种解决途径。根据规定，对交通事故损害赔偿的争议，当事人可以请求公安机关交通管理部门调解，也可以直接向人民法院提起民事诉讼 [2]。此外，还可以申请人民调解委员会调解；如果调解达成协议，双方认为有必要的，可以共同向人民法院申请司法确认；如果调解未达成协议，当事人可以直接提起民事诉讼，或者在人民调解委员会终止调解之日起三日内，一致书面申请公安机关交通管理部门进行调解 [1]。\n\n4. 关于赔偿责任的划分，如果是机动车之间发生事故，由有过错的一方承担赔偿责任，双方都有过错的按过错比例分担。如果是机动车与非机动车或行人之间发生事故，非机动车或行人没有过错的，由机动车一方赔偿；有证据证明非机动车或行人有过错的，可适当减轻机动车一方的责任；机动车一方没有过错的，承担不超过百分之十的赔偿责任 [4]。\n\n总之，缺乏经验时，最稳妥的做法是：如果有人受伤或对事故成因有争议，立即报警；如果仅涉及轻微财产损失且事实清楚，可先撤离再协商；对赔偿有争议时，可选择调解或诉讼。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.7487119121264088
+        },
+        {
+          "index": 2,
+          "title": "当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9404184.html",
+          "publish_date": "2021-11-29",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.7330421752790014
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7258141055919739
+        },
+        {
+          "index": 4,
+          "title": "机动车发生交通事故造成人身伤亡、财产损失的，由保险公司在机动车第三者责任强制保险责任限额范围内予以赔偿；不足的部分，按照那些规定承担赔偿责任？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10384185.html",
+          "publish_date": "2023-01-16",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.7227395617927936
+        },
+        {
+          "index": 5,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "publish_date": "2021-12-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.7099961238046522
+        }
+      ]
+    },
+    {
+      "case_id": "life-0445",
+      "question": "请问在深圳，发生伤人交通事故可以挪车吗？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.6,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据您提供的信息，发生伤人交通事故时，不可以自行挪车。\n\n依据《深圳经济特区道路交通安全管理条例》第六十二条明确规定：“在道路上发生交通事故，造成人员伤亡的，当事人应当立即抢救受伤人员，并报警等候处理。” [3] 该条款并未授权当事人在有人员伤亡的情况下自行移动车辆。同时，《中华人民共和国道路交通安全法实施条例》第八十九条也规定，对造成人员伤亡需要勘验、检查现场的，公安机关交通管理部门应按照规范勘查，现场勘查完毕后才组织清理现场、恢复交通 [1]。\n\n因此，在发生伤人事故后，您应当优先履行抢救伤员和报警的义务，并保护现场等候交警处理，不应擅自移动车辆。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7619808721671226
+        },
+        {
+          "index": 3,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.7274234069754925
+        }
+      ]
+    },
+    {
+      "case_id": "life-0446",
+      "question": "请问在深圳，事故有人受伤应该怎么保护现场？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.6,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "在深圳发生交通事故且有人员受伤时，保护现场应做到以下几点：\n\n1. 立即停车，保护现场，并迅速报告执勤的交通警察或公安机关交通管理部门 [2]。\n2. 立即抢救受伤人员。如果因抢救伤员需要变动现场，必须标明或记录变动的现场元素，并通过拍照或摄像记录伤员在现场的原始位置及状态 [1][2]。\n3. 受伤人员被送往医院的，应记录医院名称、地址及受伤人员基本情况 [1]。\n4. 此类伤人事故属于必须保护现场并立即报警的情形 [3]。\n\n来源编号：[1][2][3]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "交通事故处理流程",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "publish_date": "2021-03-17",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故处理流程",
+          "score": 0.873227437911836
+        },
+        {
+          "index": 2,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "publish_date": "2021-12-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8288573011461939
+        },
+        {
+          "index": 3,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.7957609684174649
+        }
+      ]
+    },
+    {
+      "case_id": "life-0447",
+      "question": "请问在深圳，发生死亡事故当事人应该立即报警吗？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.6,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据《道路交通事故处理程序规定》第十三条，发生死亡事故的，当事人应当保护现场并立即报警 [1]。同时，《深圳经济特区道路交通安全管理条例》第六十二条也规定，在道路上发生交通事故，造成人员伤亡的，当事人应当立即抢救受伤人员，并报警等候处理 [2]。因此，在深圳发生死亡事故，当事人必须立即报警。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8207014458101145
+        },
+        {
+          "index": 2,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.768214108240808
+        }
+      ]
+    },
+    {
+      "case_id": "life-0448",
+      "question": "请问在深圳，财产损失事故什么情况下要保护现场报警？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.6,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据《道路交通事故处理程序规定》第十三条，在深圳发生财产损失事故，有下列情形之一的，当事人应当保护现场并立即报警 [1]：\n\n1. 驾驶人无有效机动车驾驶证或者驾驶的机动车与驾驶证载明的准驾车型不符的；\n2. 驾驶人有饮酒、服用国家管制的精神药品或者麻醉药品嫌疑的；\n3. 驾驶人有从事校车业务或者旅客运输，严重超过额定乘员载客，或者严重超过规定时速行驶嫌疑的；\n4. 机动车无号牌或者使用伪造、变造的号牌的；\n5. 当事人不能自行移动车辆的；\n6. 一方当事人离开现场的；\n7. 有证据证明事故是由一方故意造成的。\n\n此外，根据深圳市公安局交通警察局的补充说明，财产损失事故中车辆可以移动，但存在机动车无检验合格标志或者无保险标志，或碰撞建筑物、公共设施或者其他设施情形的，当事人应在固定证据并将车辆移至不妨碍交通的地点后报警，而非直接撤离现场 [3]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8472432760646647
+        },
+        {
+          "index": 3,
+          "title": "发生哪些财产损失事故且有下列情形之一，车辆可以移动的，当事人应当组织车上人员疏散到路外安全地点，在确保安全的原则下，采取现场拍照或者标划事故车辆现场位置等方式固定证据，将车辆移至不妨碍交通的地点后报警。",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10463994.html",
+          "publish_date": "2023-03-07",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/快处快赔",
+          "score": 0.7181691929698918
+        }
+      ]
+    },
+    {
+      "case_id": "life-0449",
+      "question": "请问在深圳，轻微事故可以拍照后挪车吗？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.75,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据深圳现行法规，轻微事故在拍照后可以挪车，但必须满足特定条件。\n\n1. 适用前提：事故仅造成轻微财产损失，基本事实清楚，且未造成人员伤亡。当事人应当在确保安全的原则下，对现场拍照或标划车辆位置固定证据后，立即将车辆移至不妨碍交通的安全地点，再自行协商处理或报警等候处理。[1][2][3]\n\n2. 法律后果：如果符合上述条件但未按规定撤离现场，造成交通阻塞的，在深圳会被处以五百元罚款。[1]\n\n3. 注意事项：如果事故存在人员伤亡，或当事人无法自行移动车辆，或属于不符合自行协商条件的其他情形，则应当立即报警并保护现场，等候处理，不能简单拍照挪车。[3][4]\n\n请注意，今天是2026年4月29日星期三，属于工作日。上述规定在工作日同样适用，但具体路段的限行或交通管制仍需以现场交通标志标线和交警指挥为准。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "source_org": "广东省人民政府门户网站（来源：广东人大网）",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "publish_date": "2024-09-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.8232939470711722
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8194138440458807
+        },
+        {
+          "index": 3,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.7972520909491387
+        },
+        {
+          "index": 4,
+          "title": "交通事故处理流程",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "publish_date": "2021-03-17",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故处理流程",
+          "score": 0.7920687285851624
+        }
+      ]
+    },
+    {
+      "case_id": "life-0450",
+      "question": "请问在深圳，只有车损没人受伤，事故车能不能先移开？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 1.0,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据您提供的情况，仅涉及车损、无人受伤，事故车辆可以先行移开，但必须满足特定条件并遵循法定程序。\n\n具体依据如下：\n\n1. 根据《道路交通事故处理程序规定》第十九条，机动车之间发生财产损失事故，当事人应当在确保安全的原则下，采取现场拍照或标划事故车辆现场位置等方式固定证据后，立即撤离现场，将车辆移至不妨碍交通的地点，再协商处理损害赔偿事宜 [1]。\n\n2. 深圳市公安局交通警察局的官方问答也明确，在道路上发生交通事故，仅造成轻微财产损失，并且基本事实清楚的，当事人应当先撤离现场再进行协商处理 [4]。\n\n3. 需要注意的是，上述规定存在例外情形。如果事故发生在高速公路、城市快速路等特定道路上，根据《广东省道路交通安全条例》第四十三条，当事人对事故事实及成因无争议的，应当即行撤离现场；有争议的，则需在报警后按指令，在确保安全的前提下对现场拍照，再将车辆移至安全地带 [5]。\n\n4. 此外，如果事故造成了道路、供电、通讯等设施损毁，驾驶人则不得驶离，应当报警等候处理 [2]。\n\n总结而言，在深圳，仅车损无人伤的事故，您必须先通过拍照等方式固定证据，然后立即将车移至不妨碍交通的地点。如果对事故事实或成因存在争议，尤其是在高速公路等特定路段，应先报警并按指令操作。如果应当撤离而未撤离造成交通堵塞，将面临200元罚款 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8527927165006566
+        },
+        {
+          "index": 2,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.8060433901482291
+        },
+        {
+          "index": 4,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "publish_date": "2021-12-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.7942575351019766
+        },
+        {
+          "index": 5,
+          "title": "广东省道路交通安全条例",
+          "source_org": "广东省交通运输厅（来源：广东省人民代表大会常务委员会）",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "publish_date": "2023-01-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/广东地方性法规",
+          "score": 0.7925236353749029
+        }
+      ]
+    }
+  ]
+}

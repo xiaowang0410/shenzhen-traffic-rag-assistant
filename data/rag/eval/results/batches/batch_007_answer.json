@@ -1,0 +1,1161 @@
+{
+  "summary": {
+    "total_cases": 25,
+    "answer_scored_cases": 25,
+    "out_of_scope_cases": 0,
+    "top_k": 5,
+    "use_vector": true,
+    "use_rerank": true,
+    "workers": 25,
+    "answer_pass_rate": 0.4,
+    "source_correct_rate": 0.4,
+    "avg_term_coverage": 0.746,
+    "avg_source_group_coverage": 0.4,
+    "out_of_scope_accuracy": 0.0,
+    "elapsed_seconds": 32.298,
+    "avg_latency_seconds": 1.292
+  },
+  "results": [
+    {
+      "case_id": "life-0151",
+      "question": "驾驶证状态显示违法未处理影响业务怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据您提供的情况，驾驶证状态显示“违法未处理”但找不到具体违法记录，导致无法办理业务，可按以下方式处理：\n\n1. 携带本人身份证、行驶证和驾驶证，前往深圳市车管所业务窗口或各辖区交警大队的违法处理窗口，申请进行“状态重算”，以更新驾驶证的状态信息 [1]。\n2. 致电“深圳交警”热线0755-83333333，咨询交通违法业务，由后台系统为您更新驾驶证状态 [1]。\n\n需要提醒您，根据相关规定，机动车驾驶人存在道路交通安全违法行为未处理记录的，应当将违法行为处理完毕 [3]。如果您的驾驶证因系统状态未及时更新而受影响，通过上述“状态重算”途径解决即可。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "publish_date": "2025-05-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.7899092872292083
+        },
+        {
+          "index": 3,
+          "title": "机动车驾驶证申领和使用规定",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.6938458037301286
+        }
+      ]
+    },
+    {
+      "case_id": "life-0152",
+      "question": "交通违法撤销成功后罚款怎么退？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市公安局交通管理局发布的官方指引，已交款的交通违法申请撤销成功后，退款流程如下：\n\n请登录“星级用户”平台，在首页点击“交通违法在线处理”，选择“违法申诉”中的“退库处理”，然后根据页面提示填写相关资料并完成人脸识别即可 [1]。\n\n该指引发布于2021年1月13日，目前仍为现行有效状态。如果在操作中遇到问题，可拨打“深圳交警”热线0755-83333333咨询 [4]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "已交款的交通违法申请撤销成功后如何退款？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_8410197.html",
+          "publish_date": "2021-01-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/申诉复议流程",
+          "score": 0.6495002609356785
+        },
+        {
+          "index": 4,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "publish_date": "2025-05-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.5535946575329351
+        }
+      ]
+    },
+    {
+      "case_id": "life-0153",
+      "question": "违章已经交款后来撤销了怎么退款？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据您的问题，已交款的交通违法在申请撤销成功后，可按以下流程申请退款：\n\n请登录“深圳交警”星级用户平台，在首页点击“交通违法在线处理”，进入后选择“点击违法申诉”，再选择“退库处理”，然后根据页面提示填写相关资料并完成人脸识别，即可按指引完成退款操作。[1]\n\n（注：当前日期为2026年4月29日，星期三，属于工作日，您可正常登录平台操作。）",
+      "sources": [
+        {
+          "index": 1,
+          "title": "已交款的交通违法申请撤销成功后如何退款？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_8410197.html",
+          "publish_date": "2021-01-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/申诉复议流程",
+          "score": 0.6519975444032933
+        }
+      ]
+    },
+    {
+      "case_id": "life-0154",
+      "question": "发生交通事故后应该怎么处理？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳经济特区道路交通安全管理条例及国家相关法规，发生交通事故后应按以下步骤处理：\n\n1. 立即停车，保护现场 [3][4]。\n2. 若造成人员伤亡，必须立即抢救受伤人员，并迅速报警（报告执勤交警或公安机关交通管理部门）；因抢救伤员变动现场的，应当标明位置 [1][3][4]。乘车人、过往车辆驾驶人及行人也应予以协助 [3][4]。\n3. 若未造成人员伤亡，且当事人对事实及成因无争议，可以即行撤离现场，恢复交通，自行协商处理损害赔偿事宜；涉及保险理赔的，应及时通知保险公司 [1][3][4]。\n4. 若仅造成轻微财产损失且基本事实清楚，当事人应当先撤离现场再进行协商处理 [3][4]。\n5. 若未造成人员伤亡但存在特定情形（如法规规定的其他需报警情形），或当事人不即行撤离现场的，应将车辆移至不妨碍交通的安全地点后，立即报警等候处理 [1][3]。\n6. 若事故造成道路、供电、通讯等设施损毁，驾驶人必须报警等候处理，不得驶离；机动车可以移动的，应移至不妨碍交通的地点 [2]。\n\n请注意，以上处理流程需严格遵守现场交通警察的指挥及具体限行区域、交通标志标线的要求。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.8690812505134989
+        },
+        {
+          "index": 2,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.8558852970568473
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.8511662100696796
+        },
+        {
+          "index": 4,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "publish_date": "2021-12-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8461507932469606
+        }
+      ]
+    },
+    {
+      "case_id": "life-0155",
+      "question": "深圳发生小事故要先报警还是先拍照？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.5,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据深圳经济特区道路交通安全管理条例第六十二条，发生交通事故后的处理方式取决于是否造成人员伤亡 [1]。\n\n1. 造成人员伤亡的：当事人应当立即抢救受伤人员，并报警等候处理。这种情况下，救人并报警是第一要务，拍照固定证据并非优先步骤 [1]。\n\n2. 未造成人员伤亡且当事人可以自行移动车辆的：当事人应当在确保安全的情况下，对现场拍照或者标划事故车辆位置后，将车辆移至不妨碍交通的安全地点，再自行协商处理或者报警等候处理。这种情况下，应先拍照固定证据再移车，然后决定是否报警 [1]。\n\n3. 未造成人员伤亡但有下列情形之一的：当事人将事故车辆移至不妨碍交通的安全地点后，应当立即报警等候处理。这些情形包括机动车无号牌、无保险凭证、无检验合格标志；驾驶人不能出示有效驾驶证；驾驶人饮酒或服用国家管制的精神药品、麻醉药品；碰撞建筑物、公共设施或其他设施；一方当事人逃逸等 [1]。在此类情形下，移车后应立即报警，拍照可在确保安全的前提下进行，但报警是必须的。\n\n此外，在高速公路、城市快速路和城市中心城区道路上发生未造成人身伤亡的交通事故，若当事人对事实及成因有争议，应当迅速报警，并按照交警指令在确保安全的前提下对现场拍照，及时将车辆移至安全地带 [2]。在高速公路上发生事故或故障，应遵循“车靠边、人撤离、即报警”的原则 [4]。\n\n综上，简单来说，先拍照还是先报警，完全取决于事故是否造成人员伤亡以及是否存在特定违法情形。有人受伤必须先救人报警；无人受伤且车辆可移动，一般先拍照再移车，之后自行协商或报警；存在无牌无证、酒驾、逃逸等特定情形，移车后应立即报警。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.8171252393555514
+        },
+        {
+          "index": 2,
+          "title": "广东省道路交通安全条例",
+          "source_org": "广东省交通运输厅（来源：广东省人民代表大会常务委员会）",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "publish_date": "2023-01-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/广东地方性法规",
+          "score": 0.7734709041440088
+        },
+        {
+          "index": 4,
+          "title": "在高速公路遇到事故或故障后，如何迅速正确地处置，避免引发二次事故？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/ZWGK/QT/YJGL/content/post_11522587.html",
+          "publish_date": "2024-08-25",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "应急与特殊天气交通规范/极端天气事故责任说明",
+          "score": 0.7168990668668198
+        }
+      ]
+    },
+    {
+      "case_id": "life-0156",
+      "question": "车祸现场应该怎么保护？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "在道路上发生交通事故后，保护现场的首要原则是立即停车，不得移动车辆或破坏痕迹。具体措施需根据事故严重程度区分处理：\n\n1. 如果事故造成人身伤亡，驾驶人必须立即停车保护现场，并迅速抢救受伤人员。若因抢救伤员需要移动车辆或物品，应当用划地线、拍照等方式标明变动前的位置。同时，必须迅速报告执勤交警或公安机关交通管理部门，乘车人、过往车辆和行人都应予以协助。[1]\n\n2. 如果事故未造成人身伤亡，且当事人对事实和成因没有争议，可以先行撤离现场恢复交通，再自行协商赔偿事宜。如果不立即撤离，则必须保护现场并迅速报警。[1]\n\n3. 如果事故仅造成轻微财产损失且基本事实清楚，当事人应当先撤离现场再进行协商处理。[1]\n\n4. 在等待交警或处理过程中，当事人应采取安全防护措施，包括开启危险报警闪光灯、在来车方向设置警告标志，并组织车上人员疏散到路外安全地点。在确保安全的前提下，可拍摄现场照片或标划车辆位置固定证据，再将车辆移至不妨碍交通的地点。[2]\n\n5. 对于特定严重情形，如驾驶人无有效驾驶证、涉嫌酒驾或毒驾、严重超员超速、车辆无号牌或使用伪造号牌等，即使只是财产损失事故，当事人也必须保护现场并立即报警。[3]\n\n请注意，以上措施是基于现行有效的官方依据。交警到达现场后，会使用警戒带、锥筒等划定警戒区，无关人员不得进入，也不得对事故现场及伤者进行拍照摄像。[2]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "publish_date": "2021-12-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8372331477027801
+        },
+        {
+          "index": 2,
+          "title": "交通事故处理流程",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "publish_date": "2021-03-17",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故处理流程",
+          "score": 0.8176562762805272
+        },
+        {
+          "index": 3,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.7823809579814434
+        }
+      ]
+    },
+    {
+      "case_id": "life-0157",
+      "question": "交通事故处理流程是什么？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行有效的官方依据，道路交通事故处理流程主要分为以下情形：\n\n1.  **立即停车与保护现场**\n    发生交通事故后，车辆驾驶人必须立即停车，保护现场。如果造成人身伤亡，驾驶人应当立即抢救受伤人员，并迅速报告执勤的交通警察或者公安机关交通管理部门。因抢救伤员变动现场的，应当标明位置。乘车人、过往车辆驾驶人、行人应当予以协助 [4]。\n\n2.  **自行协商处理**\n    如果事故未造成人身伤亡，且当事人对事实及成因无争议，可以即行撤离现场，恢复交通，自行协商处理损害赔偿事宜。若不即行撤离现场，则应当迅速报警 [4]。对于仅造成轻微财产损失且基本事实清楚的，当事人应当先撤离现场再进行协商处理 [4]。\n\n3.  **适用简易程序处理**\n    对于未造成人身伤亡、事实清楚，且机动车可以移动的事故，交通警察在记录事故情况后，会责令当事人撤离现场，恢复交通。对拒不撤离的，予以强制撤离。此类事故可适用简易程序处理，交通警察会当场出具事故认定书。如果当事人共同请求调解，交通警察可以当场对损害赔偿争议进行调解 [3]。适用简易程序时，交通警察应在固定现场证据后，责令撤离，并根据证据认定并记录事故信息，当场制作道路交通事故认定书。若不具备当场制作条件，应在三日内制作 [1]。\n\n4.  **适用一般程序处理**\n    对于造成人员伤亡和财产损失，需要勘验、检查现场的事故，公安机关交通管理部门应当按照勘查现场工作规范进行。现场勘查完毕后，应当组织清理现场，恢复交通 [3]。事故处理还会涉及后续的调查、检验鉴定、责任认定与复核、处罚执行及损害赔偿调解等程序 [1][2]。\n\n请注意，以上流程基于现行法规。若事故涉及国家法定节假日或调休安排，相关部门的处理时效可能有所调整，建议结合官方节假日安排确认。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8966170802839162
+        },
+        {
+          "index": 2,
+          "title": "交通事故处理流程",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "publish_date": "2021-03-17",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故处理流程",
+          "score": 0.8677505340743009
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.8323617203548601
+        },
+        {
+          "index": 4,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "publish_date": "2021-12-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.7717606014698108
+        }
+      ]
+    },
+    {
+      "case_id": "life-0158",
+      "question": "发生事故后双方都没经验怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "发生事故后双方都没经验，建议按以下步骤处理：\n\n1. 判断事故情况，决定是否报警。根据规定，如果事故未造成人身伤亡，且双方对事实及成因无争议，可以记录相关信息、共同签名后撤离现场，自行协商损害赔偿事宜；如果对事实及成因有争议，应当迅速报警 [4]。如果事故造成了人身伤亡，或涉及非机动车与行人且事实成因不清楚，也应当迅速报警 [4]。\n\n2. 如果双方无法自行协商解决损害赔偿争议，可以寻求以下途径 [1][2]：\n   （1）请求公安机关交通管理部门调解；\n   （2）申请人民调解委员会调解；\n   （3）直接向人民法院提起民事诉讼。\n\n3. 关于赔偿责任划分，基本原则是：机动车之间发生事故，由有过错的一方承担赔偿责任；双方都有过错的，按各自过错比例分担责任。机动车与非机动车驾驶人、行人之间发生事故，非机动车驾驶人、行人没有过错的，由机动车一方承担赔偿责任；有证据证明非机动车驾驶人、行人有过错的，根据过错程度适当减轻机动车一方的赔偿责任；机动车一方没有过错的，承担不超过百分之十的赔偿责任 [3][5]。\n\n4. 赔偿时，先由保险公司在机动车第三者责任强制保险责任限额范围内予以赔偿，不足的部分再按上述规定承担 [3]。\n\n如果双方对处理流程不熟悉，最稳妥的方式是保护现场并立即报警，由交通管理部门介入处理。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.7150494745254744
+        },
+        {
+          "index": 2,
+          "title": "当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9404184.html",
+          "publish_date": "2021-11-29",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.7060090513410057
+        },
+        {
+          "index": 3,
+          "title": "机动车发生交通事故造成人身伤亡、财产损失的，由保险公司在机动车第三者责任强制保险责任限额范围内予以赔偿；不足的部分，按照那些规定承担赔偿责任？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10384185.html",
+          "publish_date": "2023-01-16",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.6964995800782658
+        },
+        {
+          "index": 4,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.69604391407443
+        },
+        {
+          "index": 5,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.6906290200907292
+        }
+      ]
+    },
+    {
+      "case_id": "life-0159",
+      "question": "发生伤人交通事故可以挪车吗？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.6,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据您提供的信息，发生伤人交通事故（即造成人员伤亡的交通事故），不可以自行挪车。\n\n依据《深圳经济特区道路交通安全管理条例》第六十二条明确规定：“在道路上发生交通事故，造成人员伤亡的，当事人应当立即抢救受伤人员，并报警等候处理。”[5] 该条款并未授权当事人在此情形下自行移动车辆。\n\n同时，《中华人民共和国道路交通安全法实施条例》第八十九条也规定，对于造成人员伤亡需要勘验、检查现场的交通事故，公安机关交通管理部门应按照勘查现场工作规范进行，现场勘查完毕后再组织清理现场，恢复交通 [1]。这进一步说明，在人员伤亡的事故中，保护现场完整性对于后续调查至关重要，当事人不应擅自移动车辆。\n\n因此，发生伤人事故后，您的首要义务是立即抢救伤员并报警，在现场等候处理，而不是挪动车辆。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7371572766587163
+        },
+        {
+          "index": 5,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.7083038262396781
+        }
+      ]
+    },
+    {
+      "case_id": "life-0160",
+      "question": "事故有人受伤应该怎么保护现场？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.6,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据官方依据，发生事故有人受伤时，保护现场应做到以下几点：\n\n1. 车辆驾驶人应当立即停车，保护现场。同时，必须立即抢救受伤人员，并迅速报告执勤的交通警察或者公安机关交通管理部门。[2]\n2. 如果因抢救受伤人员需要变动现场，应当标明变动的位置。[2]\n3. 交通警察到达现场后，会立即组织施救。因抢救伤员需要变动现场的，交通警察会标明或记录需要变动的现场元素，并通过拍照或摄像记录伤员在现场的原始位置及状态。[1]\n4. 如果案情复杂，现场勘查有困难，经批准可以保留部分或全部事故现场，待条件具备后再继续勘查。[1]\n\n请注意，以上流程中，当事人保护现场和立即报警是法定义务。根据规定，发生伤人事故的，当事人应当保护现场并立即报警。[3]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "交通事故处理流程",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "publish_date": "2021-03-17",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故处理流程",
+          "score": 0.8626706314437385
+        },
+        {
+          "index": 2,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "publish_date": "2021-12-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8556831324123317
+        },
+        {
+          "index": 3,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8154105584843143
+        }
+      ]
+    },
+    {
+      "case_id": "life-0161",
+      "question": "发生死亡事故当事人应该立即报警吗？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.6,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据《道路交通事故处理程序规定》第十三条，发生死亡事故的，当事人应当保护现场并立即报警。[1]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8642826349974879
+        }
+      ]
+    },
+    {
+      "case_id": "life-0162",
+      "question": "财产损失事故什么情况下要保护现场报警？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.6,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据《道路交通事故处理程序规定》第十三条，发生财产损失事故，有下列情形之一的，当事人应当保护现场并立即报警 [1]：\n\n1. 驾驶人无有效机动车驾驶证或者驾驶的机动车与驾驶证载明的准驾车型不符的；\n2. 驾驶人有饮酒、服用国家管制的精神药品或者麻醉药品嫌疑的；\n3. 驾驶人有从事校车业务或者旅客运输，严重超过额定乘员载客，或者严重超过规定时速行驶嫌疑的；\n4. 机动车无号牌或者使用伪造、变造的号牌的；\n5. 当事人不能自行移动车辆的；\n6. 一方当事人离开现场的；\n7. 有证据证明事故是由一方故意造成的。\n\n此外，根据《中华人民共和国道路交通安全法实施条例》第八十八条，机动车发生交通事故造成道路、供电、通讯等设施损毁的，驾驶人应当报警等候处理，不得驶离 [3]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8733637688008058
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7541913317478003
+        }
+      ]
+    },
+    {
+      "case_id": "life-0163",
+      "question": "轻微事故可以拍照后挪车吗？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.75,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据您的问题，基于提供的官方依据，轻微事故在满足特定条件下可以拍照后挪车。\n\n1.  **适用条件**：事故必须仅造成轻微财产损失，未造成人员伤亡，且基本事实清楚，当事人可以自行移动车辆。 [1][4]\n2.  **操作要求**：当事人应当在确保安全的前提下，对现场拍照或标划车辆位置等方式固定证据后，立即将车辆移至不妨碍交通的安全地点，再进行协商或等候处理。 [1][2][3][4]\n3.  **法律后果**：如果未按规定撤离现场，造成交通阻塞的，依据深圳地方条例可处五百元罚款。 [1] 依据全国性规定，对应当自行撤离而未撤离造成交通堵塞的，可对驾驶人处以200元罚款。 [2]\n\n请注意，如果事故存在人员伤亡，或属于不能自行协商处理的情形（例如涉及无证驾驶、酒驾等），则不应移动车辆，须立即报警并保护现场。 [3][4]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "source_org": "广东省人民政府门户网站（来源：广东人大网）",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "publish_date": "2024-09-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.8682381343195411
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8277454424756412
+        },
+        {
+          "index": 3,
+          "title": "交通事故处理流程",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "publish_date": "2021-03-17",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故处理流程",
+          "score": 0.8054829730313182
+        },
+        {
+          "index": 4,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.7933335038912332
+        }
+      ]
+    },
+    {
+      "case_id": "life-0164",
+      "question": "只有车损没人受伤，事故车能不能先移开？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.75,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据您“只有车损没人受伤”的描述，事故车辆可以先移开，但必须遵守法定程序。\n\n1.  **应当先撤离现场的情形**：对于仅造成财产损失、未造成人身伤亡的事故，如果基本事实清楚，当事人应当先撤离现场，将车辆移至不妨碍交通的地点，再进行协商处理 [1][2][3]。深圳市交警部门也明确，事故车辆可以移动的，在固定证据后应当立即撤离现场 [5]。\n\n2.  **撤离前的必要步骤**：在撤离前，当事人必须在确保安全的原则下，采取现场拍照或标划事故车辆现场位置等方式固定证据 [1]。\n\n3.  **例外情况**：如果事故属于《道路交通事故处理程序规定》第十三条第一款所列情形（例如涉及无证驾驶、酒驾等违法行为），则不能自行撤离，应当立即报警 [1]。\n\n4.  **未撤离的后果**：对应当自行撤离现场而未撤离，造成交通堵塞的，驾驶人会被处以200元罚款 [1]。\n\n综上，在仅有车损且基本事实清楚的情况下，您应当在拍照固定证据后，立即将车移至不妨碍交通的地点。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8300385120453855
+        },
+        {
+          "index": 2,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "publish_date": "2021-12-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.800692099101092
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7973456960470466
+        },
+        {
+          "index": 5,
+          "title": "交通事故处理流程",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "publish_date": "2021-03-17",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故处理流程",
+          "score": 0.787306807214758
+        }
+      ]
+    },
+    {
+      "case_id": "life-0165",
+      "question": "小剐蹭堵路了应该先拍照还是等交警？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.75,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据现行规定，发生小剐蹭且未造成人员伤亡时，正确的做法是先拍照固定证据，然后立即撤离现场。\n\n具体处理流程如下：\n\n1. 确保安全后，先对事故现场进行拍照或标划车辆位置，以固定证据 [1][3][4]。\n2. 完成证据固定后，必须立即将车辆移至不妨碍交通的地点，再协商处理或报警等候 [1][3][4]。\n3. 如果应当自行撤离而未撤离，导致交通堵塞，在深圳经济特区内将被处以五百元罚款 [3]；根据全国性规定，此类行为可处二百元罚款 [1]。\n\n请注意，上述规定仅适用于仅造成轻微财产损失、基本事实清楚且车辆可以移动的情形。如果事故涉及人员伤亡，或存在无证驾驶、酒驾等法定不允许自行协商的情形，则应当保护现场并立即报警等候处理 [2][4]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.7877885025928393
+        },
+        {
+          "index": 2,
+          "title": "交通事故处理流程",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "publish_date": "2021-03-17",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故处理流程",
+          "score": 0.7308997350713098
+        },
+        {
+          "index": 3,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "source_org": "广东省人民政府门户网站（来源：广东人大网）",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "publish_date": "2024-09-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.6945540051114886
+        },
+        {
+          "index": 4,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.670677274952161
+        }
+      ]
+    },
+    {
+      "case_id": "life-0166",
+      "question": "财产损失事故撤离现场有什么要求？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.75,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据现行规定，财产损失事故撤离现场的要求如下：\n\n1. 机动车与机动车、机动车与非机动车发生财产损失事故，当事人应当在确保安全的原则下，采取现场拍照或标划事故车辆现场位置等方式固定证据后，立即撤离现场，将车辆移至不妨碍交通的地点，再协商处理损害赔偿事宜。但存在特定情形（如驾驶人无有效机动车驾驶证或涉嫌饮酒、服用管制精神药品等）的除外。[1]\n\n2. 非机动车与非机动车或者行人发生财产损失事故，当事人应当先撤离现场，再协商处理损害赔偿事宜。[1]\n\n3. 对应当自行撤离现场而未撤离的，交通警察应当责令当事人撤离现场；造成交通堵塞的，对驾驶人处以200元罚款。[1]\n\n4. 在道路上发生交通事故，仅造成轻微财产损失，并且基本事实清楚的，当事人应当先撤离现场再进行协商处理。[2][3]\n\n请注意，上述要求需结合具体限行区域、交通标志标线及现场交警指挥执行。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.9241921596728866
+        },
+        {
+          "index": 2,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "publish_date": "2021-12-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8208975912338247
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.79510950551079
+        }
+      ]
+    },
+    {
+      "case_id": "life-0167",
+      "question": "交通事故当时没报警，后来还能报警吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "可以报警。根据现行规定，发生道路交通事故后当事人未报警，在事故现场撤离后，当事人又报警请求公安机关交通管理部门处理的，公安机关交通管理部门会按规定记录，并在三日内作出是否受理的决定 [1][2][3]。\n\n经核查，如果事故事实存在，交警部门应当受理；如果无法证明事故事实存在，或者不属于其管辖，则会书面告知当事人并说明理由 [1][2][3]。\n\n需要注意的是，事后报警能否被受理，关键在于是否有证据证明事故事实存在。因此，建议您尽可能收集并提供事故相关的证据或线索，例如现场照片、视频、证人联系方式等，以便交警部门核查 [3]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "发生道路交通事故后当事人未报警，在事故现场撤离后，当事人事后报警的应该怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10157150.html",
+          "publish_date": "2022-10-09",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8874379237974779
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8531235616459186
+        },
+        {
+          "index": 3,
+          "title": "交通事故处理流程",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "publish_date": "2021-03-17",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故处理流程",
+          "score": 0.8446029709411664
+        }
+      ]
+    },
+    {
+      "case_id": "life-0168",
+      "question": "事故现场撤了以后才想报警怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《道路交通事故处理程序规定》第十八条，发生道路交通事故后当事人未报警，在事故现场撤离后，当事人又报警请求公安机关交通管理部门处理的，公安机关交通管理部门应当按照规定记录相关内容，并在三日内作出是否受理的决定。[1][2]\n\n经核查，如果事故事实存在，交警部门应当受理并制作受案登记表；如果无法证明事故事实存在，或者不属于交警部门管辖，应当书面告知当事人并说明理由。[1][2]\n\n因此，事故现场撤离后仍可以报警。您需要尽快向事故发生地交警部门提供相关证据或线索，例如现场照片、视频、证人联系方式等，以便交警在三日内核查并决定是否受理。[1][3]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "发生道路交通事故后当事人未报警，在事故现场撤离后，当事人事后报警的应该怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10157150.html",
+          "publish_date": "2022-10-09",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.9402478741865556
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.9328494969896344
+        },
+        {
+          "index": 3,
+          "title": "交通事故处理流程",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "publish_date": "2021-03-17",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故处理流程",
+          "score": 0.9012349541537092
+        }
+      ]
+    },
+    {
+      "case_id": "life-0169",
+      "question": "小事故私了后反悔还能找交警吗？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.5,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据您提供的情况，如果“小事故私了”指的是双方自行协商达成协议后又反悔，您仍然可以寻求交警处理，但处理方式取决于反悔的具体内容和阶段。\n\n1. 如果双方在事故发生时对事实及成因无争议，已自行协商并达成协议，但事后一方不履行赔偿协议，您可以依据《道路交通事故处理程序规定》第二十二条，申请人民调解委员会调解或者直接向人民法院提起民事诉讼 [3]。对于损害赔偿的争议，您也可以请求公安机关交通管理部门调解，若调解不成或调解书生效后不履行，仍可向法院起诉 [1]。\n\n2. 如果“反悔”是指双方在事故现场对事故事实及成因产生了争议，未能达成协议，或者虽然撤离现场但对责任划分等有异议，根据《中华人民共和国道路交通安全法实施条例》第八十六条和第八十七条，当事人应当迅速报警 [2]。此时，您可以立即报警，由交通警察到场调查处理 [3]。\n\n需要特别注意的是，如果事故发生时应当自行撤离现场而未撤离造成交通堵塞，交警可依法对驾驶人处以200元罚款 [3]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9404184.html",
+          "publish_date": "2021-11-29",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.7493115724248265
+        },
+        {
+          "index": 2,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7292617375073737
+        },
+        {
+          "index": 3,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.6884617761258558
+        }
+      ]
+    },
+    {
+      "case_id": "life-0170",
+      "question": "不服道路交通事故认定书怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.5,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "对道路交通事故认定书有异议的，可以自认定书送达之日起三日内提出书面复核申请，同一事故复核以一次为限 [1]。\n\n复核申请可以写明复核请求、理由和主要证据，通过作出认定的交警部门提交，或直接向上一级交警部门提交 [1]。上一级交警部门审查后，若认为原认定存在事实不清、主要证据不足、适用法律错误、责任划分不公正或程序违法等情形，会责令原办案单位重新调查认定；若认为无需改变，则维持原认定 [1]。\n\n需要注意，复核申请逾期提交的，不予受理 [1]。另外，对认定有异议时，不适用调解程序 [2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8138739193886653
+        },
+        {
+          "index": 2,
+          "title": "有下列情形之一的，不适用调解，交通警察可以在道路事故认定书上载明有关情况后，将道路交通事故认定书送达当事人。",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12617525.html",
+          "publish_date": "2026-01-26",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.7816741981288331
+        }
+      ]
+    },
+    {
+      "case_id": "life-0171",
+      "question": "交通事故责任认定不服可以申请复核吗？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 1.0,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据现行规定，当事人对交通事故责任认定不服，可以申请复核。具体依据如下：\n\n1. 申请时限：当事人对道路交通事故认定有异议的，可以自道路交通事故认定书送达之日起三日内提出书面复核申请。逾期提交的，不予受理。[1]\n2. 申请次数：同一事故的复核以一次为限。[1]\n3. 受理机关：复核申请可以向作出认定的公安机关交通管理部门提出，由其移送上一级部门；也可以直接向上一级公安机关交通管理部门提出。[1]\n4. 审查与结论：上一级公安机关交通管理部门自受理复核申请之日起三十日内，对事故事实是否清楚、证据是否充分、适用法律是否正确、责任划分是否公正、程序是否合法等内容进行审查，并作出维持或责令重新调查、认定的复核结论。[1]\n\n需要说明的是，官方依据[2]中提及的“15日期限”与现行有效的《道路交通事故处理程序规定》[1]中“三日内”的规定不一致。根据回答规则，结论优先以正式通告为准，因此申请复核的法定时限应为三日。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.900096798183644
+        },
+        {
+          "index": 2,
+          "title": "申请交通事故责任重新认定需具备哪些条件？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9779063.html",
+          "publish_date": "2022-05-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8860153291909723
+        }
+      ]
+    },
+    {
+      "case_id": "life-0172",
+      "question": "事故复核多久出结论？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.75,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据《道路交通事故处理程序规定》，上一级公安机关交通管理部门自受理复核申请之日起三十日内作出复核结论 [1]。复核结论作出后，应当在三日内送达各方当事人 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.929305384411522
+        }
+      ]
+    },
+    {
+      "case_id": "life-0173",
+      "question": "申请交通事故责任重新认定需要什么条件？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.75,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据现行规定，申请交通事故责任重新认定（即复核）需满足以下条件：\n\n1. 前提条件：必须已收到公安机关交通管理部门作出的道路交通事故责任认定书或出具的道路交通事故证明，这是受理复核申请的首要条件 [1][2]。\n2. 异议理由：当事人对认定结果不服，应当有具体的事实依据和正当理由，不能仅凭主观认为认定不当而申请。理由是否成立，由重新认定机关审查 [1]。可申请复核的具体情形包括：事实不清、主要证据不足、适用法律错误、责任划分不公正、调查及认定程序违法可能影响认定结果等 [2]。\n3. 申请时限：必须自道路交通事故认定书或道路交通事故证明送达之日起三日内提出书面复核申请。逾期提交的，不予受理 [2]。请注意，此处三日时限依据的是现行有效的《道路交通事故处理程序规定》，其效力层级高于地方问答中提及的十五日 [1][2]。\n4. 受理机关：复核申请应向上一级公安机关交通管理部门提出。可以通过原办案单位提交，也可直接向上一级机关提交 [2]。\n5. 次数限制：同一事故的复核以一次为限。复核结论为最终认定，对复核结论不服的，不能再次申请复核 [1][2]。\n\n复核申请须为书面形式，并载明复核请求、理由及主要证据 [2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "申请交通事故责任重新认定需具备哪些条件？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9779063.html",
+          "publish_date": "2022-05-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.9326635570315693
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.7236470704274631
+        }
+      ]
+    },
+    {
+      "case_id": "life-0174",
+      "question": "事故责任认定书我觉得不公平怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.75,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "如果您认为事故责任认定书不公平，可以通过以下法定途径寻求救济：\n\n1. 申请复核：您可以在收到道路交通事故认定书后的法定期限内，向上一级公安机关交通管理部门提出书面复核申请。根据规定，申请复核必须有事实依据和正当理由，不能仅凭主观感觉，且必须在收到认定书之日起15日内提出 [2]。复核审查主要针对原认定是否存在事实不清、主要证据不足、适用法律错误、责任划分不公正或调查认定程序违法等情形 [4]。复核以一次为限，复核结论为最终认定 [2]。\n\n2. 申请调解或提起诉讼：对于事故损害赔偿的争议，您可以请求公安机关交通管理部门调解，也可以直接向人民法院提起民事诉讼 [1]。在诉讼过程中，交通事故认定书是作为证据使用的，法院会依法审查其证明力。\n\n请注意，当前日期为2026年4月29日（星期三），属于工作日，但上述时效规定中的“15日”通常指自然日，若最后一日为法定节假日则顺延，具体需结合官方节假日安排确认。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.8558408688682938
+        },
+        {
+          "index": 2,
+          "title": "申请交通事故责任重新认定需具备哪些条件？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9779063.html",
+          "publish_date": "2022-05-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故问答",
+          "score": 0.8123136053156355
+        },
+        {
+          "index": 4,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.797127143482107
+        }
+      ]
+    },
+    {
+      "case_id": "life-0175",
+      "question": "对交通事故检验鉴定结论不服怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "对交通事故检验鉴定结论不服，可以按以下方式处理：\n\n1. 提出书面申请：当事人对检验报告、鉴定意见有异议的，应当自公安机关交通管理部门送达之日起三日内提出书面申请，要求重新检验、鉴定 [1][2]。\n2. 审批与处理：经县级以上公安机关交通管理部门负责人批准后，原办案单位应当重新委托检验、鉴定 [1][2]。\n3. 不准予重新鉴定的情形：如果检验报告、鉴定意见不存在程序违法、检材虚假、鉴定人应回避而未回避等可能影响公正客观的情形，经县级以上公安机关交通管理部门负责人批准，原办案单位会作出不准予重新检验、鉴定的决定，并在作出决定之日起三日内书面通知申请人 [1][2]。\n4. 次数限制：同一交通事故的同一检验、鉴定事项，重新检验、鉴定以一次为限 [2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "当事人对事故检验鉴定结论不服该如何处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10090253.html",
+          "publish_date": "2022-09-07",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/检验鉴定与扣车扣证",
+          "score": 0.8775472524353884
+        },
+        {
+          "index": 2,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.7961009651357754
+        }
+      ]
+    }
+  ]
+}

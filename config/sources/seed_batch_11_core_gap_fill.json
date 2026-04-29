@@ -1,0 +1,44 @@
+{
+  "batch_name": "seed_batch_11_core_gap_fill",
+  "documents": [
+    {
+      "title": "道路交通事故社会救助基金管理办法",
+      "source_code": "govcn",
+      "source_org": "财政部、银保监会、公安部、国家卫生健康委员会、农业农村部",
+      "source_url": "https://www.gov.cn/zhengce/202309/content_6902628.htm",
+      "publish_date": "2021-12-01",
+      "effective_date": "2022-01-01",
+      "expire_date": null,
+      "status": "现行",
+      "category": "交通事故核心",
+      "subcategory": "事故损害与赔偿",
+      "tags": ["交通事故", "社会救助基金", "抢救费用", "丧葬费用", "交强险"]
+    },
+    {
+      "title": "机动车强制报废标准规定",
+      "source_code": "mee",
+      "source_org": "商务部、发展改革委、公安部、环境保护部",
+      "source_url": "https://www.mee.gov.cn/gkml/hbb/gwy/201301/t20130115_245171.htm",
+      "publish_date": "2012-12-27",
+      "effective_date": "2013-05-01",
+      "expire_date": null,
+      "status": "现行",
+      "category": "车辆与驾驶人管理",
+      "subcategory": "机动车登记年检报废",
+      "tags": ["机动车报废", "强制报废", "注销登记", "检验周期", "使用年限"]
+    },
+    {
+      "title": "校车安全管理条例",
+      "source_code": "moe",
+      "source_org": "中华人民共和国国务院",
+      "source_url": "https://www.moe.gov.cn/jyb_sjzl/sjzl_zcfg/zcfg_jyxzfg/202204/t20220422_620488.html",
+      "publish_date": "2012-04-05",
+      "effective_date": "2012-04-05",
+      "expire_date": null,
+      "status": "现行",
+      "category": "车辆与驾驶人管理",
+      "subcategory": "校车管理",
+      "tags": ["校车", "校车驾驶资格", "校车通行", "学生交通安全", "特殊车辆"]
+    }
+  ]
+}

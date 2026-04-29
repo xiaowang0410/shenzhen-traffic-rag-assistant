@@ -1,0 +1,1322 @@
+{
+  "summary": {
+    "total_cases": 25,
+    "scored_cases": 25,
+    "out_of_scope_cases": 0,
+    "top_k": 5,
+    "use_vector": true,
+    "use_rerank": true,
+    "workers": 25,
+    "recall_at_1": 0.8,
+    "recall_at_3": 0.92,
+    "recall_at_5": 0.96,
+    "mrr": 0.8613,
+    "avg_source_group_coverage": 0.76,
+    "full_source_group_hit_rate": 0.76,
+    "miss_count": 1,
+    "elapsed_seconds": 23.828,
+    "avg_latency_seconds": 0.953
+  },
+  "results": [
+    {
+      "case_id": "life-0301",
+      "question": "请问在深圳，非机动车驾驶人和乘坐人都要戴头盔吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2023-08-30__szjj__10804964__在深圳经济特区内，驾驶非机动车驾驶人和乘坐人不带头盔上路会被处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10804964.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "在深圳经济特区内，驾驶非机动车驾驶人和乘坐人不带头盔上路会被处罚吗？",
+          "document_id": "2023-08-30__szjj__10804964__在深圳经济特区内，驾驶非机动车驾驶人和乘坐人不带头盔上路会被处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10804964.html",
+          "score": 0.913882
+        },
+        {
+          "rank": 2,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.779005
+        },
+        {
+          "rank": 3,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.747558
+        },
+        {
+          "rank": 4,
+          "title": "当随意开车门碰上电动车随意通行，意外产生……",
+          "document_id": "2024-07-22__szjj__11450973__当随意开车门碰上电动车随意通行，意外产生……",
+          "source_url": "https://szjj.sz.gov.cn/JTAQ/DXAL/content/post_11450973.html",
+          "score": 0.735804
+        },
+        {
+          "rank": 5,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.624495
+        }
+      ]
+    },
+    {
+      "case_id": "life-0302",
+      "question": "请问在深圳，骑电动车带人没戴头盔被拦了怎么办？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2023-08-30__szjj__10804964__在深圳经济特区内，驾驶非机动车驾驶人和乘坐人不带头盔上路会被处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10804964.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "在深圳经济特区内，驾驶非机动车驾驶人和乘坐人不带头盔上路会被处罚吗？",
+          "document_id": "2023-08-30__szjj__10804964__在深圳经济特区内，驾驶非机动车驾驶人和乘坐人不带头盔上路会被处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10804964.html",
+          "score": 0.908878
+        },
+        {
+          "rank": 2,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.806052
+        },
+        {
+          "rank": 3,
+          "title": "当随意开车门碰上电动车随意通行，意外产生……",
+          "document_id": "2024-07-22__szjj__11450973__当随意开车门碰上电动车随意通行，意外产生……",
+          "source_url": "https://szjj.sz.gov.cn/JTAQ/DXAL/content/post_11450973.html",
+          "score": 0.728691
+        },
+        {
+          "rank": 4,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.707275
+        },
+        {
+          "rank": 5,
+          "title": "关于印发《深圳市道路交通安全违法行为行政处罚裁量基准》的通知",
+          "document_id": "2025-04-18__szga__12134359__关于印发深圳市道路交通安全违法行为行政处罚裁量基准的通知",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12134359.html",
+          "score": 0.680369
+        }
+      ]
+    },
+    {
+      "case_id": "life-0303",
+      "question": "请问在深圳，电动自行车加装彩灯上路会被处罚吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-10-28__szjj__12459757__禁止对销售后的电动自行车实施下列行为。",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12459757.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "如今深圳的电动自行车越来越多，有些年轻人为了追赶潮流、彰显个性，驾驶加装了一些“炫酷”却不符合国家技术标准的彩灯的电动自行车上路。请问交警要怎么处罚？",
+          "document_id": "2023-06-30__szjj__10684181__如今深圳的电动自行车越来越多，有些年轻人为了追赶潮流、彰显个性",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10684181.html",
+          "score": 0.93067
+        },
+        {
+          "rank": 2,
+          "title": "在深圳经济特区内，驾驶电动自行车不按交通信号灯行驶会被交警处罚吗？",
+          "document_id": "2025-09-30__szjj__12422006__在深圳经济特区内，驾驶电动自行车不按交通信号灯行驶会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12422006.html",
+          "score": 0.768157
+        },
+        {
+          "rank": 3,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.701116
+        },
+        {
+          "rank": 4,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.672014
+        },
+        {
+          "rank": 5,
+          "title": "关于印发《深圳市道路交通安全违法行为行政处罚裁量基准》的通知",
+          "document_id": "2025-04-18__szga__12134359__关于印发深圳市道路交通安全违法行为行政处罚裁量基准的通知",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12134359.html",
+          "score": 0.667225
+        }
+      ]
+    },
+    {
+      "case_id": "life-0304",
+      "question": "请问在深圳，电动车改装电池还能上牌吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-10-28__szjj__12459757__禁止对销售后的电动自行车实施下列行为。",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12459757.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "《深圳市公安局交通管理局电动自行车登记实施办法》的政策解读",
+          "document_id": "2025-07-18__szga__12287147__深圳市公安局交通管理局电动自行车登记实施办法的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12287147.html",
+          "score": 0.817906
+        },
+        {
+          "rank": 2,
+          "title": "重要提醒，购买电动自行车须合规，这几类车辆一律无法上牌",
+          "document_id": "2026-03-19__szga__12692155__重要提醒，购买电动自行车须合规，这几类车辆一律无法上牌",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12692/post_12692155.html",
+          "score": 0.815302
+        },
+        {
+          "rank": 3,
+          "title": "深圳市公安局交通管理局电动自行车登记实施办法",
+          "document_id": "2025-07-18__szga__12286620__深圳市公安局交通管理局电动自行车登记实施办法",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12286620.html",
+          "score": 0.759415
+        },
+        {
+          "rank": 4,
+          "title": "如今深圳的电动自行车越来越多，有些年轻人为了追赶潮流、彰显个性，驾驶加装了一些“炫酷”却不符合国家技术标准的彩灯的电动自行车上路。请问交警要怎么处罚？",
+          "document_id": "2023-06-30__szjj__10684181__如今深圳的电动自行车越来越多，有些年轻人为了追赶潮流、彰显个性",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10684181.html",
+          "score": 0.750555
+        },
+        {
+          "rank": 5,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.733286
+        }
+      ]
+    },
+    {
+      "case_id": "life-0305",
+      "question": "请问在深圳，买了不合规电动自行车能不能登记？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-10-28__szjj__12459757__禁止对销售后的电动自行车实施下列行为。",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12459757.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "《深圳市公安局交通管理局电动自行车登记实施办法》的政策解读",
+          "document_id": "2025-07-18__szga__12287147__深圳市公安局交通管理局电动自行车登记实施办法的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12287147.html",
+          "score": 0.877514
+        },
+        {
+          "rank": 2,
+          "title": "深圳市公安局交通管理局电动自行车登记实施办法",
+          "document_id": "2025-07-18__szga__12286620__深圳市公安局交通管理局电动自行车登记实施办法",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12286620.html",
+          "score": 0.873209
+        },
+        {
+          "rank": 3,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.869255
+        },
+        {
+          "rank": 4,
+          "title": "《深圳市公安局交通管理局电动自行车登记实施办法》的政策解读",
+          "document_id": "2025-07-18__szga__12287147__深圳市公安局交通管理局电动自行车登记实施办法的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12287147.html",
+          "score": 0.840343
+        },
+        {
+          "rank": 5,
+          "title": "重要提醒，购买电动自行车须合规，这几类车辆一律无法上牌",
+          "document_id": "2026-03-19__szga__12692155__重要提醒，购买电动自行车须合规，这几类车辆一律无法上牌",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12692/post_12692155.html",
+          "score": 0.831431
+        }
+      ]
+    },
+    {
+      "case_id": "life-0306",
+      "question": "请问在深圳，深圳电动自行车怎么上牌？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-10-28__szjj__12459757__禁止对销售后的电动自行车实施下列行为。",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12459757.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市公安局交通管理局电动自行车登记实施办法",
+          "document_id": "2025-07-18__szga__12286620__深圳市公安局交通管理局电动自行车登记实施办法",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12286620.html",
+          "score": 0.896032
+        },
+        {
+          "rank": 2,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.886182
+        },
+        {
+          "rank": 3,
+          "title": "《深圳市公安局交通管理局电动自行车登记实施办法》的政策解读",
+          "document_id": "2025-07-18__szga__12287147__深圳市公安局交通管理局电动自行车登记实施办法的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12287147.html",
+          "score": 0.855855
+        },
+        {
+          "rank": 4,
+          "title": "深圳市公安局交通管理局电动自行车登记实施办法",
+          "document_id": "2025-07-18__szga__12286620__深圳市公安局交通管理局电动自行车登记实施办法",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12286620.html",
+          "score": 0.85251
+        },
+        {
+          "rank": 5,
+          "title": "深圳市公安局交通管理局电动自行车登记实施办法",
+          "document_id": "2025-07-18__szga__12286620__深圳市公安局交通管理局电动自行车登记实施办法",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12286620.html",
+          "score": 0.808133
+        }
+      ]
+    },
+    {
+      "case_id": "life-0307",
+      "question": "请问在深圳，电动车改了速度还能正常骑吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-10-28__szjj__12459757__禁止对销售后的电动自行车实施下列行为。",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12459757.html",
+      "hit_rank": 3,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.3333333333333333,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "如今深圳的电动自行车越来越多，有些年轻人为了追赶潮流、彰显个性，驾驶加装了一些“炫酷”却不符合国家技术标准的彩灯的电动自行车上路。请问交警要怎么处罚？",
+          "document_id": "2023-06-30__szjj__10684181__如今深圳的电动自行车越来越多，有些年轻人为了追赶潮流、彰显个性",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10684181.html",
+          "score": 0.789247
+        },
+        {
+          "rank": 2,
+          "title": "在深圳经济特区内，驾驶电动自行车不按交通信号灯行驶会被交警处罚吗？",
+          "document_id": "2025-09-30__szjj__12422006__在深圳经济特区内，驾驶电动自行车不按交通信号灯行驶会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12422006.html",
+          "score": 0.729432
+        },
+        {
+          "rank": 3,
+          "title": "禁止对销售后的电动自行车实施下列行为。",
+          "document_id": "2025-10-28__szjj__12459757__禁止对销售后的电动自行车实施下列行为。",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12459757.html",
+          "score": 0.721253
+        },
+        {
+          "rank": 4,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.715453
+        },
+        {
+          "rank": 5,
+          "title": "重要提醒，购买电动自行车须合规，这几类车辆一律无法上牌",
+          "document_id": "2026-03-19__szga__12692155__重要提醒，购买电动自行车须合规，这几类车辆一律无法上牌",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12692/post_12692155.html",
+          "score": 0.712031
+        }
+      ]
+    },
+    {
+      "case_id": "life-0308",
+      "question": "请问在深圳，门店帮我改装电动车出事故会不会有责任？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-10-28__szjj__12459757__禁止对销售后的电动自行车实施下列行为。",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12459757.html",
+      "hit_rank": 5,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.2,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳交警办理全省首例电动自行车非法改装门店纳入事故定责",
+          "document_id": "2026-03-25__szjj__12699744__深圳交警办理全省首例电动自行车非法改装门店纳入事故定责",
+          "source_url": "https://szjj.sz.gov.cn/szsgajjtjcjwzgkml/szsgajjtjcjwzgkml/qt/gzdt/content/post_12699744.html",
+          "score": 0.995437
+        },
+        {
+          "rank": 2,
+          "title": "深圳交警办理全省首例电动自行车非法改装门店纳入事故定责",
+          "document_id": "2026-03-25__szjj__12699744__深圳交警办理全省首例电动自行车非法改装门店纳入事故定责",
+          "source_url": "https://szjj.sz.gov.cn/szsgajjtjcjwzgkml/szsgajjtjcjwzgkml/qt/gzdt/content/post_12699744.html",
+          "score": 0.867361
+        },
+        {
+          "rank": 3,
+          "title": "如今深圳的电动自行车越来越多，有些年轻人为了追赶潮流、彰显个性，驾驶加装了一些“炫酷”却不符合国家技术标准的彩灯的电动自行车上路。请问交警要怎么处罚？",
+          "document_id": "2023-06-30__szjj__10684181__如今深圳的电动自行车越来越多，有些年轻人为了追赶潮流、彰显个性",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10684181.html",
+          "score": 0.833366
+        },
+        {
+          "rank": 4,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.747586
+        },
+        {
+          "rank": 5,
+          "title": "禁止对销售后的电动自行车实施下列行为。",
+          "document_id": "2025-10-28__szjj__12459757__禁止对销售后的电动自行车实施下列行为。",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12459757.html",
+          "score": 0.706424
+        }
+      ]
+    },
+    {
+      "case_id": "life-0309",
+      "question": "请问在深圳，买电动自行车要注意哪些合规要求？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-10-28__szjj__12459757__禁止对销售后的电动自行车实施下列行为。",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12459757.html",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.927685
+        },
+        {
+          "rank": 2,
+          "title": "重要提醒，购买电动自行车须合规，这几类车辆一律无法上牌",
+          "document_id": "2026-03-19__szga__12692155__重要提醒，购买电动自行车须合规，这几类车辆一律无法上牌",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12692/post_12692155.html",
+          "score": 0.89669
+        },
+        {
+          "rank": 3,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.866613
+        },
+        {
+          "rank": 4,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.841258
+        },
+        {
+          "rank": 5,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.836462
+        }
+      ]
+    },
+    {
+      "case_id": "life-0310",
+      "question": "请问在深圳，电动自行车登记依据是什么？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-10-28__szjj__12459757__禁止对销售后的电动自行车实施下列行为。",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12459757.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市公安局交通管理局电动自行车登记实施办法",
+          "document_id": "2025-07-18__szga__12286620__深圳市公安局交通管理局电动自行车登记实施办法",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12286620.html",
+          "score": 0.979292
+        },
+        {
+          "rank": 2,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.934933
+        },
+        {
+          "rank": 3,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.912137
+        },
+        {
+          "rank": 4,
+          "title": "《深圳市公安局交通管理局电动自行车登记实施办法》的政策解读",
+          "document_id": "2025-07-18__szga__12287147__深圳市公安局交通管理局电动自行车登记实施办法的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12287147.html",
+          "score": 0.900523
+        },
+        {
+          "rank": 5,
+          "title": "深圳市公安局交通管理局电动自行车登记实施办法",
+          "document_id": "2025-07-18__szga__12286620__深圳市公安局交通管理局电动自行车登记实施办法",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12286620.html",
+          "score": 0.89503
+        }
+      ]
+    },
+    {
+      "case_id": "life-0311",
+      "question": "请问在深圳，电动平衡车可以上机动车道吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-01-30__szjj__11979062__驾驶电动平衡车不小心驶入机动车道会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11979062.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "驾驶电动平衡车不小心驶入机动车道会被交警处罚吗？",
+          "document_id": "2025-01-30__szjj__11979062__驾驶电动平衡车不小心驶入机动车道会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11979062.html",
+          "score": 0.912435
+        },
+        {
+          "rank": 2,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.842618
+        },
+        {
+          "rank": 3,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.766974
+        },
+        {
+          "rank": 4,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.728478
+        },
+        {
+          "rank": 5,
+          "title": "关于对电动自行车等非机动车实施通行管理措施的通告",
+          "document_id": "2026-03-20__szga__12694657__关于对电动自行车等非机动车实施通行管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12694/post_12694657.html",
+          "score": 0.726415
+        }
+      ]
+    },
+    {
+      "case_id": "life-0312",
+      "question": "请问在深圳，我骑平衡车进机动车道会不会被罚？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-01-30__szjj__11979062__驾驶电动平衡车不小心驶入机动车道会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11979062.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "驾驶电动平衡车不小心驶入机动车道会被交警处罚吗？",
+          "document_id": "2025-01-30__szjj__11979062__驾驶电动平衡车不小心驶入机动车道会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11979062.html",
+          "score": 0.92822
+        },
+        {
+          "rank": 2,
+          "title": "在深圳经济特区内，驾驶电动自行车不按交通信号灯行驶会被交警处罚吗？",
+          "document_id": "2025-09-30__szjj__12422006__在深圳经济特区内，驾驶电动自行车不按交通信号灯行驶会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12422006.html",
+          "score": 0.789725
+        },
+        {
+          "rank": 3,
+          "title": "如今深圳的电动自行车越来越多，有些年轻人为了追赶潮流、彰显个性，驾驶加装了一些“炫酷”却不符合国家技术标准的彩灯的电动自行车上路。请问交警要怎么处罚？",
+          "document_id": "2023-06-30__szjj__10684181__如今深圳的电动自行车越来越多，有些年轻人为了追赶潮流、彰显个性",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10684181.html",
+          "score": 0.782806
+        },
+        {
+          "rank": 4,
+          "title": "我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "document_id": "2024-06-30__szjj__11394968__我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11394968.html",
+          "score": 0.768323
+        },
+        {
+          "rank": 5,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.75482
+        }
+      ]
+    },
+    {
+      "case_id": "life-0313",
+      "question": "请问在深圳，深圳电动平衡车能不能当交通工具上路？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-01-30__szjj__11979062__驾驶电动平衡车不小心驶入机动车道会被交警处罚吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11979062.html",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.877334
+        },
+        {
+          "rank": 2,
+          "title": "驾驶电动平衡车不小心驶入机动车道会被交警处罚吗？",
+          "document_id": "2025-01-30__szjj__11979062__驾驶电动平衡车不小心驶入机动车道会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11979062.html",
+          "score": 0.825475
+        },
+        {
+          "rank": 3,
+          "title": "如今深圳的电动自行车越来越多，有些年轻人为了追赶潮流、彰显个性，驾驶加装了一些“炫酷”却不符合国家技术标准的彩灯的电动自行车上路。请问交警要怎么处罚？",
+          "document_id": "2023-06-30__szjj__10684181__如今深圳的电动自行车越来越多，有些年轻人为了追赶潮流、彰显个性",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10684181.html",
+          "score": 0.753926
+        },
+        {
+          "rank": 4,
+          "title": "关于对电动自行车等非机动车实施通行管理措施的通告",
+          "document_id": "2026-03-20__szga__12694657__关于对电动自行车等非机动车实施通行管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12694/post_12694657.html",
+          "score": 0.72137
+        },
+        {
+          "rank": 5,
+          "title": "深圳市公安局交通管理局电动自行车登记实施办法",
+          "document_id": "2025-07-18__szga__12286620__深圳市公安局交通管理局电动自行车登记实施办法",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12286620.html",
+          "score": 0.706462
+        }
+      ]
+    },
+    {
+      "case_id": "life-0314",
+      "question": "请问在深圳，深圳摩托车现在还能上路吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+          "score": 0.938793
+        },
+        {
+          "rank": 2,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.906695
+        },
+        {
+          "rank": 3,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.870712
+        },
+        {
+          "rank": 4,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+          "score": 0.742929
+        },
+        {
+          "rank": 5,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.73567
+        }
+      ]
+    },
+    {
+      "case_id": "life-0315",
+      "question": "请问在深圳，深圳哪些路禁止摩托车行驶？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+          "score": 1.006437
+        },
+        {
+          "rank": 2,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.949846
+        },
+        {
+          "rank": 3,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.93267
+        },
+        {
+          "rank": 4,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+          "score": 0.909319
+        },
+        {
+          "rank": 5,
+          "title": "关于继续实施便利部分中型厢式货车在城市道路通行措施的通告",
+          "document_id": "2025-11-21__szga__12511063__关于继续实施便利部分中型厢式货车在城市道路通行措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511063.html",
+          "score": 0.82123
+        }
+      ]
+    },
+    {
+      "case_id": "life-0316",
+      "question": "请问在深圳，外地摩托车能不能进深圳市区？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+          "score": 0.888108
+        },
+        {
+          "rank": 2,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.816812
+        },
+        {
+          "rank": 3,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.797663
+        },
+        {
+          "rank": 4,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.763768
+        },
+        {
+          "rank": 5,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.747546
+        }
+      ]
+    },
+    {
+      "case_id": "life-0317",
+      "question": "请问在深圳，摩托车禁行通告现在还有效吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+          "score": 0.984251
+        },
+        {
+          "rank": 2,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.894028
+        },
+        {
+          "rank": 3,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.875542
+        },
+        {
+          "rank": 4,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+          "score": 0.851473
+        },
+        {
+          "rank": 5,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.836936
+        }
+      ]
+    },
+    {
+      "case_id": "life-0318",
+      "question": "请问在深圳，我骑摩托车去深圳会不会被限行？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+          "score": 0.951876
+        },
+        {
+          "rank": 2,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.914848
+        },
+        {
+          "rank": 3,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.845964
+        },
+        {
+          "rank": 4,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.837682
+        },
+        {
+          "rank": 5,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.798976
+        }
+      ]
+    },
+    {
+      "case_id": "life-0319",
+      "question": "请问在深圳，危险品运输车在深圳哪些路不能走？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+          "score": 0.88446
+        },
+        {
+          "rank": 2,
+          "title": "关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+          "score": 0.846488
+        },
+        {
+          "rank": 3,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.842585
+        },
+        {
+          "rank": 4,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.830677
+        },
+        {
+          "rank": 5,
+          "title": "关于继续实施便利部分中型厢式货车在城市道路通行措施的通告",
+          "document_id": "2025-11-21__szga__12511063__关于继续实施便利部分中型厢式货车在城市道路通行措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511063.html",
+          "score": 0.782806
+        }
+      ]
+    },
+    {
+      "case_id": "life-0320",
+      "question": "请问在深圳，深圳危险货物运输车辆今天限行吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+          "score": 0.902285
+        },
+        {
+          "rank": 2,
+          "title": "关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+          "score": 0.896519
+        },
+        {
+          "rank": 3,
+          "title": "深圳市区内泥头车可以通行吗？",
+          "document_id": "2025-12-02__szjj__12527272__深圳市区内泥头车可以通行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12527272.html",
+          "score": 0.806175
+        },
+        {
+          "rank": 4,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.78878
+        },
+        {
+          "rank": 5,
+          "title": "关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+          "score": 0.774295
+        }
+      ]
+    },
+    {
+      "case_id": "life-0321",
+      "question": "请问在深圳，危险货物运输车夜间可以进深圳市区吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+          "score": 0.778323
+        },
+        {
+          "rank": 2,
+          "title": "关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+          "score": 0.763641
+        },
+        {
+          "rank": 3,
+          "title": "关于继续对重型、中型自卸货车和自卸半挂车实施通行管理措施的通告",
+          "document_id": "2025-12-27__szga__12574356__关于继续对重型、中型自卸货车和自卸半挂车实施通行管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12574356.html",
+          "score": 0.758966
+        },
+        {
+          "rank": 4,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.699918
+        },
+        {
+          "rank": 5,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.675976
+        }
+      ]
+    },
+    {
+      "case_id": "life-0322",
+      "question": "请问在深圳，危险品车走高速和市区道路有什么限制？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+          "score": 0.859284
+        },
+        {
+          "rank": 2,
+          "title": "关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+          "score": 0.837201
+        },
+        {
+          "rank": 3,
+          "title": "关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "document_id": "2025-10-26__szga__12456818__关于继续在我市部分道路对危险货物运输车辆实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12456818.html",
+          "score": 0.723688
+        },
+        {
+          "rank": 4,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.717125
+        },
+        {
+          "rank": 5,
+          "title": "道路交通安全违法行为记分管理办法",
+          "document_id": "2021-12-27__govcn__5712880__道路交通安全违法行为记分管理办法",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712880.htm",
+          "score": 0.710286
+        }
+      ]
+    },
+    {
+      "case_id": "life-0323",
+      "question": "请问在深圳，深圳货车今天哪里限行？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-07-18__szga__12285586__关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12285586.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.905832
+        },
+        {
+          "rank": 2,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.899811
+        },
+        {
+          "rank": 3,
+          "title": "关于在宝安区部分道路对大货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-12-07__szga__12535583__关于在宝安区部分道路对大货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12535583.html",
+          "score": 0.891942
+        },
+        {
+          "rank": 4,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.873006
+        },
+        {
+          "rank": 5,
+          "title": "关于在坪山区部分道路对大型货车实施限制通行交通管理措施的通告",
+          "document_id": "2026-01-30__szga__12625837__关于在坪山区部分道路对大型货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12625837.html",
+          "score": 0.868751
+        }
+      ]
+    },
+    {
+      "case_id": "life-0324",
+      "question": "请问在深圳，货车早晚高峰能不能进深圳市区？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-07-18__szga__12285586__关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12285586.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.825981
+        },
+        {
+          "rank": 2,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.797645
+        },
+        {
+          "rank": 3,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.795616
+        },
+        {
+          "rank": 4,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.794249
+        },
+        {
+          "rank": 5,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.792648
+        }
+      ]
+    },
+    {
+      "case_id": "life-0325",
+      "question": "请问在深圳，大货车进宝安哪些路有限制？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-07-18__szga__12285586__关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12285586.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于在宝安区部分道路对大货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-12-07__szga__12535583__关于在宝安区部分道路对大货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12535583.html",
+          "score": 0.974153
+        },
+        {
+          "rank": 2,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.921222
+        },
+        {
+          "rank": 3,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.918954
+        },
+        {
+          "rank": 4,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.903677
+        },
+        {
+          "rank": 5,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.848201
+        }
+      ]
+    }
+  ]
+}

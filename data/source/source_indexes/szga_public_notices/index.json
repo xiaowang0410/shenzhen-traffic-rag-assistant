@@ -1,0 +1,44 @@
+{
+  "source_id": "szga_public_notices",
+  "source_name": "深圳公安通知公告",
+  "source_org": "深圳市公安局",
+  "index_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/",
+  "fetched_at": "2026-04-29T10:19:39.045388",
+  "page_hash": "0ee1518a0eb31bf7c405b96ff186b7c089fa420d840c4e9f03458a69c9a0209c",
+  "item_count": 3,
+  "new_item_count": 0,
+  "dropped_from_snapshot_count": 17,
+  "items": [
+    {
+      "title": "关于2026年广东省城市足球超级联赛比赛期间对光明区部分道路采取临时交通管理措施的通告",
+      "url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12757725.html",
+      "publish_date": "2026-04-28",
+      "summary": null,
+      "fingerprint": "ca2727cf835df57e",
+      "source_id": "szga_public_notices",
+      "source_name": "深圳公安通知公告",
+      "source_org": "深圳市公安局"
+    },
+    {
+      "title": "关于赤湾二路西延段（月亮湾大道-赤湾五路段）工程施工调整道路交通组织的通告",
+      "url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12756299.html",
+      "publish_date": "2026-04-28",
+      "summary": null,
+      "fingerprint": "ec2282375eb370ab",
+      "source_id": "szga_public_notices",
+      "source_name": "深圳公安通知公告",
+      "source_org": "深圳市公安局"
+    },
+    {
+      "title": "关于发布1名外国人居留事由发生变更超过十日未申报的公告",
+      "url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12755960.html",
+      "publish_date": "2026-04-28",
+      "summary": null,
+      "fingerprint": "1299f48deab2b9fc",
+      "source_id": "szga_public_notices",
+      "source_name": "深圳公安通知公告",
+      "source_org": "深圳市公安局"
+    }
+  ],
+  "fetch_method": "curl"
+}

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>通知公告&laquo;机构职能&laquo;深圳市公安局</title>
+    <meta name="Keywords" content="深圳市公安局,深圳公安,深圳警察,互联网门户网站,ga.sz.gov.cn" />
+    <meta name="Description" content="深圳市公安局互联网门户网站是深圳市公安局唯一通过国际互联网对外发布警务信息和提供服务的正式网站，主要提供深圳公安警务资讯，办事指南，警民互动以及其他便民服务等信息。" />
+    <meta name="SiteName" content="深圳市公安局网站">
+<meta name="SiteDomain" content="ga.sz.gov.cn">
+<meta name="SiteIDCode" content="4403000002">
+<meta name="ColumnName" content="通知公告">
+<meta name="ColumnDescription" content="发布公安局相关业务事项通知公告等">
+<meta name="ColumnKeywords" content="通知、公告、通告">
+<meta name="ColumnType" content="通知公告">
+<script src="/js/font.js"></script>
+    <meta name="robots" content="index, follow" />
+    <meta name="googlebot" content="index, follow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0,user-scalable=no" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="/css/base_20171211.css" />
+    <link rel="stylesheet" href="/images/header_footer_2019110.css" />
+    <link rel="stylesheet" href="/css/jwgk_20171211.css" />
+    <script type="text/javascript" src="/js/jquery.min.js"></script>
+    <script src="/images/header_footer_2019110.js"></script>
+    
+    <script type="text/javascript" src="/js/page_util.js"></script>
+    <script type="text/javascript" src="/js/tree.js"></script>
+    <!--<script type="text/javascript">$(function(){$("#Tip91972").show();});</script>-->
+    <style>
+        /*移动端子栏目*/
+        .wrapper	{position:relative;height:36px; width:100%; overflow:hidden; margin:0 auto; line-height:36px; display:none;overflow-x:scroll;}
+        .wrapper .scroller{position:absolute; float:left;}
+        .wrapper .scroller ul	{float:left;white-space:nowrap;width:100%;display:inline-block;}
+        .wrapper .scroller li	{height:25px; color:#333; line-height:25px; font-size:14px; text-align:center;display:inline-block;}
+        .wrapper .scroller li a	{color:#333;display:block;margin:0 6px;}
+        @media (max-width: 792px) {
+            .wrapper {display:block;}
+        }
+    </style>
+</head>
+<body class="jwgks">
+<!--头部-->
+<div class="szga-header">
+    <script language="javascript" type="text/javascript">header("");</script>
+</div>
+<div class="line"></div>
+<!--内容区-->
+<div class="content">
+    <div class="container">
+        <div class="sitemap">当前位置：<a href="https://ga.sz.gov.cn/">首页</a>&nbsp;&gt;&nbsp;<a href="https://ga.sz.gov.cn/ZWGK/">警务公开</a>&nbsp;&gt;&nbsp;<a href="https://ga.sz.gov.cn/ZWGK/QT/">其他</a>&nbsp;&gt;&nbsp;<a href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/">通知公告</a></div>
+        <div class="listCon">
+            <div class="fl listLeft">
+                <table cellpadding="0" cellspacing="0" width="100%" border="0">
+                    <tr><td><p class="colTitle"></p></td></tr>
+                    <tr>
+                        <td>
+                            <ul id="sideMenu">
+                            </ul>
+                            <script>
+                                var url="/postmeta/i/59201.json";
+                                var pid="59201";
+                                $.ajax({
+                                    type:"get",
+                                    url:url,
+                                    async:false,
+                                    dataType:"json",
+                                    success:function (data) {
+                                        var parent=data.category.parent;
+                                        var urls="/postmeta/i/"+parent+".json";
+                                        $.ajax({
+                                            type:"get",
+                                            url:urls,
+                                            async: false,
+                                            dataType: "json",
+                                            success:function (datas) {
+                                                var y_id = datas.category.id;
+                                                if(datas.category.name!="警务公开"){
+                                                    $('.colTitle').append(datas.category.name);
+                                                }else{
+                                                    $('.colTitle').append('警务公开目录');
+                                                }
+                                                var lens=datas.children.length;
+                                                for(var i=0;i<lens;i++){
+                                                    var tps=datas.children[i];
+                                                    if(tps.id==pid){
+                                                        var _html2='<li class="first"><span style="padding-left:30px;" onclick="gotoDataList(\'/'+tps.pub_point+'\', \''+tps.id+'\', \''+ y_id +'\', \'0\'); return false;">'+tps.name+'</span>';
+                                                        _html2+='<ul id="Tip'+tps.id+'" class="gktree" style=""></ul></li>';
+                                                        $('#sideMenu').append(_html2);
+                                                    }else if(tps.jump_url){
+                                                        var _html1='<li class="first"><span style="padding-left:30px;" onclick="gotoDataList(\''+tps.jump_url+'\', \''+tps.id+'\', \''+ y_id +'\', \'0\'); return false;">'+tps.name+'</span>';
+                                                        _html1+='<ul id="Tip'+tps.id+'" class="gktree" style="display: none"></ul></li>';
+                                                        $('#sideMenu').append(_html1);
+                                                    }else{
+                                                        var _html2='<li class="first"><span style="padding-left:30px;" onclick="gotoDataList(\'/'+tps.pub_point+'\', \''+tps.id+'\', \''+ y_id +'\', \'0\'); return false;">'+tps.name+'</span>';
+                                                        _html2+='<ul id="Tip'+tps.id+'" class="gktree" style="display: none"></ul></li>';
+                                                        $('#sideMenu').append(_html2);
+                                                    }
+                                                    var urlss="/postmeta/i/"+tps.id+".json";
+                                                    $.ajax({
+                                                        type:"get",
+                                                        url:urlss,
+                                                        async:false,
+                                                        dataType:"json",
+                                                        success:function (datass) {
+                                                            var lenss=datass.children.length;
+                                                            for(var j=0;j<lenss;j++){
+                                                                var tpss=datass.children[j];
+                                                                if(tpss.jump_url){
+                                                                    $('#Tip'+tps.id).append('<li class="sec"><a style="text-decoration:none;" href="'+tpss.jump_url+'">'+tpss.name+'</a></li>');
+                                                                }else{
+                                                                    $('#Tip'+tps.id).append('<li class="sec"><a style="text-decoration:none;" href="/'+tpss.pub_point+'">'+tpss.name+'</a></li>');
+                                                                }
+                                                            }
+                                                        }
+                                                    })
+                                                }
+                                            }
+                                        })
+                                    }
+                                });
+
+                            </script>
+
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <div class="listRight fl">
+                <div class="wrapper" id="retrs">
+                    <div class="scroller">
+                       <ul id="rightList"> 
+            
+                        </ul> 
+                        <script>
+                            var url="/postmeta/i/59201.json";
+                            $.ajax({
+                                type:"get",
+                                url:url,
+                                async:false,
+                                dataType:"json",
+                                success:function (data) {
+                                    var rightList = "";
+                                    for(var j=0;j<data.children.length;j++){
+                                        var cats=data.children[j];
+                                        if(cats.jump_url){
+                                            rightList += '<li><a href="'+cats.jump_url+'">'+cats.name+'</a></li>'
+                                        }else{
+                                            rightList += '<li><a href="/'+cats.pub_point+'">'+cats.name+'</a></li>'
+                                        }
+                                    }
+                                    $('#rightList').append(rightList);
+
+                                }
+                            })
+                        </script>
+                    </div>
+                </div>
+                <table id="mytable" cellpadding="5" cellspacing="0" border="0" width="100%" bgcolor="#6699cc" class="txt">
+                    <tr>
+                        <th align="center" width="40">序号</th>
+                        <th align="center">名称</th>
+                        <th align="center" width="100">发文日期</th>
+                    </tr>
+                                                                <tr class="txt_num">
+                            <td style="text-align:center; width:8% !important;">1</td>
+                            <td class="txt_left"><a href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12757725.html" title="关于2026年广东省城市足球超级联赛比赛期间对光明区部分道路采取临时交通管理措施的通告" target="_blank" rel="noopener noreferrer">关于2026年广东省城市足球超级联赛比赛期间对光明区部分道路采取临时交通管理措施的通告</a></td>
+                            <td width="15%" style="text-align:center;">2026年04月28日</td>
+                        </tr>
+                                                                    <tr class="txt_num">
+                            <td style="text-align:center; width:8% !important;">2</td>
+                            <td class="txt_left"><a href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12756299.html" title="关于赤湾二路西延段（月亮湾大道-赤湾五路段）工程施工调整道路交通组织的通告" target="_blank" rel="noopener noreferrer">关于赤湾二路西延段（月亮湾大道-赤湾五路段）工程施工调整道路交通组织的通告</a></td>
+                            <td width="15%" style="text-align:center;">2026年04月28日</td>
+                        </tr>
+                                                                    <tr class="txt_num">
+                            <td style="text-align:center; width:8% !important;">3</td>
+                            <td class="txt_left"><a href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12755960.html" title="关于发布1名外国人居留事由发生变更超过十日未申报的公告" target="_blank" rel="noopener noreferrer">关于发布1名外国人居留事由发生变更超过十日未申报的公告</a></td>
+                            <td width="15%" style="text-align:center;">2026年04月28日</td>
+                        </tr>
+                                                                    <tr class="txt_num">
+                            <td style="text-align:center; width:8% !important;">4</td>
+                            <td class="txt_left"><a href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12755349.html" title="关于空港新城综合管廊二期工程施工期间调整交通组织的通告" target="_blank" rel="noopener noreferrer">关于空港新城综合管廊二期工程施工期间调整交通组织的通告</a></td>
+                            <td width="15%" style="text-align:center;">2026年04月27日</td>
+                        </tr>
+                                                                    <tr class="txt_num">
+                            <td style="text-align:center; width:8% !important;">5</td>
+                            <td class="txt_left"><a href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12754909.html" title="关于在东部景区道路实施相关交通管理措施的通告" target="_blank" rel="noopener noreferrer">关于在东部景区道路实施相关交通管理措施的通告</a></td>
+                            <td width="15%" style="text-align:center;">2026年04月27日</td>
+                        </tr>
+                                                                    <tr class="txt_num">
+                            <td style="text-align:center; width:8% !important;">6</td>
+                            <td class="txt_left"><a href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12750870.html" title="深圳市公安局交通管理支队车辆管理所关于对达到强制报废标准机动车登记证书、号牌、行驶证予以作废的公告" target="_blank" rel="noopener noreferrer">深圳市公安局交通管理支队车辆管理所关于对达到强制报废标准机动车登记证书、号牌、行驶证予以作废的公告</a></td>
+                            <td width="15%" style="text-align:center;">2026年04月23日</td>
+                        </tr>
+                                                                    <tr class="txt_num">
+                            <td style="text-align:center; width:8% !important;">7</td>
+                            <td class="txt_left"><a href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12750867.html" title="关于对达到强制报废标准机动车登记证书、号牌、行驶证予以作废的公告" target="_blank" rel="noopener noreferrer">关于对达到强制报废标准机动车登记证书、号牌、行驶证予以作废的公告</a></td>
+                            <td width="15%" style="text-align:center;">2026年04月23日</td>
+                        </tr>
+                                                                    <tr class="txt_num">
+                            <td style="text-align:center; width:8% !important;">8</td>
+                            <td class="txt_left"><a href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12750419.html" title="关于我市部分高速匝道施工期间调整交通组织的通告" target="_blank" rel="noopener noreferrer">关于我市部分高速匝道施工期间调整交通组织的通告</a></td>
+                            <td width="15%" style="text-align:center;">2026年04月23日</td>
+                        </tr>
+                                                                    <tr class="txt_num">
+                            <td style="text-align:center; width:8% !important;">9</td>
+                            <td class="txt_left"><a href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html" title="关于公布启用60套交通技术监控设备的公告" target="_blank" rel="noopener noreferrer">关于公布启用60套交通技术监控设备的公告</a></td>
+                            <td width="15%" style="text-align:center;">2026年04月22日</td>
+                        </tr>
+                                                                    <tr class="txt_num">
+                            <td style="text-align:center; width:8% !important;">10</td>
+                            <td class="txt_left"><a href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12746573.html" title="关于发布11名外国人居留事由发生变更超过十日未申报的公告" target="_blank" rel="noopener noreferrer">关于发布11名外国人居留事由发生变更超过十日未申报的公告</a></td>
+                            <td width="15%" style="text-align:center;">2026年04月21日</td>
+                        </tr>
+                                                                    <tr class="txt_num">
+                            <td style="text-align:center; width:8% !important;">11</td>
+                            <td class="txt_left"><a href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12746570.html" title="关于发布13名外国人居留事由发生变更超过十日未申报的公告" target="_blank" rel="noopener noreferrer">关于发布13名外国人居留事由发生变更超过十日未申报的公告</a></td>
+                            <td width="15%" style="text-align:center;">2026年04月21日</td>
+                        </tr>
+                                                                    <tr class="txt_num">
+                            <td style="text-align:center; width:8% !important;">12</td>
+                            <td class="txt_left"><a href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742957.html" title="关于继续实行我市公交专用车道管理措施的通告" target="_blank" rel="noopener noreferrer">关于继续实行我市公交专用车道管理措施的通告</a></td>
+                            <td width="15%" style="text-align:center;">2026年04月17日</td>
+                        </tr>
+                                                                    <tr class="txt_num">
+                            <td style="text-align:center; width:8% !important;">13</td>
+                            <td class="txt_left"><a href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742956.html" title="关于继续执行原有多乘员车辆专用车道管理措施的通告" target="_blank" rel="noopener noreferrer">关于继续执行原有多乘员车辆专用车道管理措施的通告</a></td>
+                            <td width="15%" style="text-align:center;">2026年04月17日</td>
+                        </tr>
+                                                                    <tr class="txt_num">
+                            <td style="text-align:center; width:8% !important;">14</td>
+                            <td class="txt_left"><a href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12742100.html" title="关于对7名外国人所持签证证件宣布作废的公告" target="_blank" rel="noopener noreferrer">关于对7名外国人所持签证证件宣布作废的公告</a></td>
+                            <td width="15%" style="text-align:center;">2026年04月17日</td>
+                        </tr>
+                                                                    <tr class="txt_num">
+                            <td style="text-align:center; width:8% !important;">15</td>
+                            <td class="txt_left"><a href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12739968.html" title="深圳市公安局交通管理支队车辆管理所关于对达到强制报废标准机动车登记证书、号牌、行驶证予以作废的公告" target="_blank" rel="noopener noreferrer">深圳市公安局交通管理支队车辆管理所关于对达到强制报废标准机动车登记证书、号牌、行驶证予以作废的公告</a></td>
+                            <td width="15%" style="text-align:center;">2026年04月16日</td>
+                        </tr>
+                                                                    <tr class="txt_num">
+                            <td style="text-align:center; width:8% !important;">16</td>
+                            <td class="txt_left"><a href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12739940.html" title="关于对达到强制报废标准机动车登记证书、号牌、行驶证予以作废的公告" target="_blank" rel="noopener noreferrer">关于对达到强制报废标准机动车登记证书、号牌、行驶证予以作废的公告</a></td>
+                            <td width="15%" style="text-align:center;">2026年04月16日</td>
+                        </tr>
+                                                                    <tr class="txt_num">
+                            <td style="text-align:center; width:8% !important;">17</td>
+                            <td class="txt_left"><a href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12735446.html" title="关于机动车驾驶证停止使用的公告" target="_blank" rel="noopener noreferrer">关于机动车驾驶证停止使用的公告</a></td>
+                            <td width="15%" style="text-align:center;">2026年04月14日</td>
+                        </tr>
+                                                                    <tr class="txt_num">
+                            <td style="text-align:center; width:8% !important;">18</td>
+                            <td class="txt_left"><a href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12735413.html" title="深圳市公安局交通管理支队车辆管理所关于未收回机动车驾驶证作废的公告" target="_blank" rel="noopener noreferrer">深圳市公安局交通管理支队车辆管理所关于未收回机动车驾驶证作废的公告</a></td>
+                            <td width="15%" style="text-align:center;">2026年04月14日</td>
+                        </tr>
+                                                                    <tr class="txt_num">
+                            <td style="text-align:center; width:8% !important;">19</td>
+                            <td class="txt_left"><a href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12735384.html" title="深圳市公安局交通管理支队车辆管理所关于送达《注销机动车驾驶许可决定书》的公告" target="_blank" rel="noopener noreferrer">深圳市公安局交通管理支队车辆管理所关于送达《注销机动车驾驶许可决定书》的公告</a></td>
+                            <td width="15%" style="text-align:center;">2026年04月14日</td>
+                        </tr>
+                                                                    <tr class="txt_num">
+                            <td style="text-align:center; width:8% !important;">20</td>
+                            <td class="txt_left"><a href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12735341.html" title="深圳市公安局交通管理支队车辆管理所关于未收回机动车驾驶证作废的公告" target="_blank" rel="noopener noreferrer">深圳市公安局交通管理支队车辆管理所关于未收回机动车驾驶证作废的公告</a></td>
+                            <td width="15%" style="text-align:center;">2026年04月14日</td>
+                        </tr>
+                                                            </table>
+                <div class="page">
+                                            <a class="first" href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/index.html">
+                            第一页
+                        </a>
+                                            <a class="current" href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/index.html">
+                            1
+                        </a>
+                                            <a class="normal" href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/index_2.html">
+                            2
+                        </a>
+                                            <a class="normal" href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/index_3.html">
+                            3
+                        </a>
+                                            <a class="normal" href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/index_4.html">
+                            4
+                        </a>
+                                            <a class="normal" href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/index_5.html">
+                            5
+                        </a>
+                                            <a class="next" href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/index_2.html">
+                            下一页
+                        </a>
+                                            <a class="last" href="https://ga.sz.gov.cn/ZWGK/QT/GSGG/index_110.html">
+                            最后一页
+                        </a>
+                                    </div>
+
+                <script>
+                    $(function(){
+                        // 获取总页数
+                        var totalPage = Math.ceil(2873/20);
+                        if (totalPage < 2) {
+                            $(".page").hide();
+                        }
+                    })
+                </script>
+            </div>
+        </div>
+    </div>
+</div>
+  <style>
+      .current{
+          background-color:green !important;
+      }
+  </style>
+<div class="clearfix"></div>
+
+<!--页脚-->
+<div class="szga-footer">
+	<script language="javascript" type="text/javascript">footer("");</script>
+</div> 
+
+<script src='/js/common_20171211.js'></script>
+<script src="/images/crumbs_nav.js"></script>
+<script>
+    $(function(){
+        $("#Tip140396 .sec").remove();
+        $("#Tip140396").css("display","none");
+        $("#Tip140396").parent().click(function(){
+            window.location.href="/ZWGK/XZZFXXGS";
+        })
+    })
+</script>
+</body>
+</html>

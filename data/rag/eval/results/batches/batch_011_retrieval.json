@@ -1,0 +1,1322 @@
+{
+  "summary": {
+    "total_cases": 25,
+    "scored_cases": 16,
+    "out_of_scope_cases": 9,
+    "top_k": 5,
+    "use_vector": true,
+    "use_rerank": true,
+    "workers": 25,
+    "recall_at_1": 0.8125,
+    "recall_at_3": 0.9375,
+    "recall_at_5": 1.0,
+    "mrr": 0.8802,
+    "avg_source_group_coverage": 1.0,
+    "full_source_group_hit_rate": 1.0,
+    "miss_count": 0,
+    "elapsed_seconds": 24.692,
+    "avg_latency_seconds": 0.988
+  },
+  "results": [
+    {
+      "case_id": "life-0251",
+      "question": "线下处理违章应该去哪个交警大队？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-11-21__szjj__12509802__各区交警大队交通违法处理地址查询",
+      "expected_source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "document_id": "2024-09-04__gdgov__2529991__深圳经济特区道路交通安全违法行为处罚条例",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "score": 0.732676
+        },
+        {
+          "rank": 2,
+          "title": "各区交警大队交通违法处理地址查询",
+          "document_id": "2025-11-21__szjj__12509802__各区交警大队交通违法处理地址查询",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "score": 0.634658
+        },
+        {
+          "rank": 3,
+          "title": "关于印发《深圳市道路交通安全违法行为行政处罚裁量基准》的通知",
+          "document_id": "2025-04-18__szga__12134359__关于印发深圳市道路交通安全违法行为行政处罚裁量基准的通知",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12134359.html",
+          "score": 0.623944
+        },
+        {
+          "rank": 4,
+          "title": "关于印发《深圳市道路交通安全违法行为行政处罚裁量基准》的通知",
+          "document_id": "2025-04-18__szga__12134359__关于印发深圳市道路交通安全违法行为行政处罚裁量基准的通知",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12134359.html",
+          "score": 0.621986
+        },
+        {
+          "rank": 5,
+          "title": "关于印发《深圳市道路交通安全违法行为行政处罚裁量基准》的通知",
+          "document_id": "2025-04-18__szga__12134359__关于印发深圳市道路交通安全违法行为行政处罚裁量基准的通知",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12134359.html",
+          "score": 0.621492
+        }
+      ]
+    },
+    {
+      "case_id": "life-0252",
+      "question": "举报严重交通违法有奖励吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+      "expected_source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "score": 0.95361
+        },
+        {
+          "rank": 2,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "score": 0.952908
+        },
+        {
+          "rank": 3,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "score": 0.940581
+        },
+        {
+          "rank": 4,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "score": 0.937743
+        },
+        {
+          "rank": 5,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "score": 0.935798
+        }
+      ]
+    },
+    {
+      "case_id": "life-0253",
+      "question": "深圳交通违法举报奖励怎么申请？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+      "expected_source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "score": 0.88617
+        },
+        {
+          "rank": 2,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "score": 0.879225
+        },
+        {
+          "rank": 3,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "score": 0.878119
+        },
+        {
+          "rank": 4,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "score": 0.853362
+        },
+        {
+          "rank": 5,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "score": 0.819046
+        }
+      ]
+    },
+    {
+      "case_id": "life-0254",
+      "question": "哪些交通违法举报可以拿奖励？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+      "expected_source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "score": 0.906716
+        },
+        {
+          "rank": 2,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "score": 0.897256
+        },
+        {
+          "rank": 3,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "score": 0.858332
+        },
+        {
+          "rank": 4,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "score": 0.850993
+        },
+        {
+          "rank": 5,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "score": 0.850971
+        }
+      ]
+    },
+    {
+      "case_id": "life-0255",
+      "question": "匿名举报交通违法能不能奖励？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+      "expected_source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "score": 0.904789
+        },
+        {
+          "rank": 2,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "score": 0.886883
+        },
+        {
+          "rank": 3,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "score": 0.879061
+        },
+        {
+          "rank": 4,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "score": 0.876509
+        },
+        {
+          "rank": 5,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "score": 0.84144
+        }
+      ]
+    },
+    {
+      "case_id": "life-0256",
+      "question": "举报线索需要包含哪些信息？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+      "expected_source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "score": 0.918709
+        },
+        {
+          "rank": 2,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "score": 0.86302
+        },
+        {
+          "rank": 3,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "document_id": "2024-01-23__szga__11529066__深圳市公安局关于印发深圳市公安局严重道路交通安全违法行为举报奖励实施办法的通知",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "score": 0.74354
+        },
+        {
+          "rank": 4,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.693214
+        },
+        {
+          "rank": 5,
+          "title": "公安机关及其交通管理部门接到报警的，应当受理，制作受案登记表并记录下列内容。",
+          "document_id": "2026-04-20__szjj__12744330__公安机关及其交通管理部门接到报警的，应当受理，制作受案登记表并记录下列内容。",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12744330.html",
+          "score": 0.690825
+        }
+      ]
+    },
+    {
+      "case_id": "life-0257",
+      "question": "交通罚款逾期不交会怎样？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2022-12-12__szjj__10334941__当事人逾期不履行行政处罚决定的，作出行政处罚决定的公安机关交通部门会采取哪些措施？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10334941.html",
+      "hit_rank": 3,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.3333333333333333,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通安全违法行为处理程序规定",
+          "document_id": "2021-12-25__govcn__5712868__道路交通安全违法行为处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712868.htm",
+          "score": 0.796739
+        },
+        {
+          "rank": 2,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.781674
+        },
+        {
+          "rank": 3,
+          "title": "当事人逾期不履行行政处罚决定的，作出行政处罚决定的公安机关交通部门会采取哪些措施？",
+          "document_id": "2022-12-12__szjj__10334941__当事人逾期不履行行政处罚决定的，作出行政处罚决定的公安机关交通部门会采取哪些措施？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10334941.html",
+          "score": 0.763669
+        },
+        {
+          "rank": 4,
+          "title": "中华人民共和国行政处罚法",
+          "document_id": "2021-01-22__flk__ff8080817703add20177373df6a43e33__中华人民共和国行政处罚法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8080817703add20177373df6a43e33&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E6%B3%95",
+          "score": 0.758804
+        },
+        {
+          "rank": 5,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.711698
+        }
+      ]
+    },
+    {
+      "case_id": "life-0258",
+      "question": "不履行交通行政处罚决定会有什么后果？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2022-12-12__szjj__10334941__当事人逾期不履行行政处罚决定的，作出行政处罚决定的公安机关交通部门会采取哪些措施？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10334941.html",
+      "hit_rank": 4,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.25,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通安全违法行为处理程序规定",
+          "document_id": "2021-12-25__govcn__5712868__道路交通安全违法行为处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712868.htm",
+          "score": 0.858156
+        },
+        {
+          "rank": 2,
+          "title": "中华人民共和国行政处罚法",
+          "document_id": "2021-01-22__flk__ff8080817703add20177373df6a43e33__中华人民共和国行政处罚法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8080817703add20177373df6a43e33&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E6%B3%95",
+          "score": 0.830059
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.769765
+        },
+        {
+          "rank": 4,
+          "title": "当事人逾期不履行行政处罚决定的，作出行政处罚决定的公安机关交通部门会采取哪些措施？",
+          "document_id": "2022-12-12__szjj__10334941__当事人逾期不履行行政处罚决定的，作出行政处罚决定的公安机关交通部门会采取哪些措施？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10334941.html",
+          "score": 0.721499
+        },
+        {
+          "rank": 5,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.714499
+        }
+      ]
+    },
+    {
+      "case_id": "life-0259",
+      "question": "交通罚款到期没交会不会加处罚款？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2022-12-12__szjj__10334941__当事人逾期不履行行政处罚决定的，作出行政处罚决定的公安机关交通部门会采取哪些措施？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10334941.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "当事人逾期不履行行政处罚决定的，作出行政处罚决定的公安机关交通部门会采取哪些措施？",
+          "document_id": "2022-12-12__szjj__10334941__当事人逾期不履行行政处罚决定的，作出行政处罚决定的公安机关交通部门会采取哪些措施？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10334941.html",
+          "score": 0.843401
+        },
+        {
+          "rank": 2,
+          "title": "道路交通安全违法行为处理程序规定",
+          "document_id": "2021-12-25__govcn__5712868__道路交通安全违法行为处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712868.htm",
+          "score": 0.826435
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.805155
+        },
+        {
+          "rank": 4,
+          "title": "中华人民共和国行政处罚法",
+          "document_id": "2021-01-22__flk__ff8080817703add20177373df6a43e33__中华人民共和国行政处罚法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8080817703add20177373df6a43e33&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E6%B3%95",
+          "score": 0.78712
+        },
+        {
+          "rank": 5,
+          "title": "我在驾驶证清分期前处理一宗需要扣2分罚300元的交通违法，但我打单后忘记缴费，直到清分期后才缴纳罚款，请问这个记分是计入前一周期还是下一周期？",
+          "document_id": "2026-01-30__szjj__12621554__我在驾驶证清分期前处理一宗需要扣2分罚300元的交通违法，但我打单后忘记缴费",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12621554.html",
+          "score": 0.669808
+        }
+      ]
+    },
+    {
+      "case_id": "life-0260",
+      "question": "深圳新启用的电子警察在哪里？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-03-05__szjj__12669062__关于公布启用64套交通技术监控设备的公告",
+      "expected_source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "document_id": "2026-03-05__szjj__12669062__关于公布启用64套交通技术监控设备的公告",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "score": 0.866738
+        },
+        {
+          "rank": 2,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "document_id": "2026-04-22__szga__12747262__关于公布启用60套交通技术监控设备的公告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "score": 0.856176
+        },
+        {
+          "rank": 3,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "document_id": "2026-03-05__szjj__12669062__关于公布启用64套交通技术监控设备的公告",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "score": 0.755526
+        },
+        {
+          "rank": 4,
+          "title": "曝光！电动车闯隧道、走快速路被抓拍，全部依法查处！",
+          "document_id": "2026-02-28__szjj__12660601__曝光！电动车闯隧道、走快速路被抓拍，全部依法查处！",
+          "source_url": "https://szjj.sz.gov.cn/JTAQ/DXAL/content/post_12660601.html",
+          "score": 0.751157
+        },
+        {
+          "rank": 5,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "document_id": "2026-04-22__szga__12747262__关于公布启用60套交通技术监控设备的公告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "score": 0.733971
+        }
+      ]
+    },
+    {
+      "case_id": "life-0261",
+      "question": "交通技术监控设备启用公告怎么看？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-03-05__szjj__12669062__关于公布启用64套交通技术监控设备的公告",
+      "expected_source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "document_id": "2026-03-05__szjj__12669062__关于公布启用64套交通技术监控设备的公告",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "score": 0.883566
+        },
+        {
+          "rank": 2,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "document_id": "2026-04-22__szga__12747262__关于公布启用60套交通技术监控设备的公告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "score": 0.873642
+        },
+        {
+          "rank": 3,
+          "title": "道路交通安全违法行为处理程序规定",
+          "document_id": "2021-12-25__govcn__5712868__道路交通安全违法行为处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712868.htm",
+          "score": 0.680523
+        },
+        {
+          "rank": 4,
+          "title": "道路交通安全违法行为处理程序规定",
+          "document_id": "2021-12-25__govcn__5712868__道路交通安全违法行为处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712868.htm",
+          "score": 0.593502
+        },
+        {
+          "rank": 5,
+          "title": "道路交通安全违法行为处理程序规定",
+          "document_id": "2021-12-25__govcn__5712868__道路交通安全违法行为处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712868.htm",
+          "score": 0.588142
+        }
+      ]
+    },
+    {
+      "case_id": "life-0262",
+      "question": "哪些地方新增了抓拍设备？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-03-05__szjj__12669062__关于公布启用64套交通技术监控设备的公告",
+      "expected_source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "document_id": "2026-03-05__szjj__12669062__关于公布启用64套交通技术监控设备的公告",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "score": 0.718072
+        },
+        {
+          "rank": 2,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "document_id": "2026-03-05__szjj__12669062__关于公布启用64套交通技术监控设备的公告",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "score": 0.69296
+        },
+        {
+          "rank": 3,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "document_id": "2026-04-22__szga__12747262__关于公布启用60套交通技术监控设备的公告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "score": 0.686598
+        },
+        {
+          "rank": 4,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "document_id": "2026-03-05__szjj__12669062__关于公布启用64套交通技术监控设备的公告",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "score": 0.667678
+        },
+        {
+          "rank": 5,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "document_id": "2026-04-22__szga__12747262__关于公布启用60套交通技术监控设备的公告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "score": 0.663391
+        }
+      ]
+    },
+    {
+      "case_id": "life-0263",
+      "question": "深圳下雨天开车要注意什么？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-22__szjj__12406195__雨天安全行车攻略",
+      "expected_source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12406/post_12406195.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "雨天安全行车攻略",
+          "document_id": "2025-09-22__szjj__12406195__雨天安全行车攻略",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12406/post_12406195.html",
+          "score": 0.808205
+        },
+        {
+          "rank": 2,
+          "title": "雨天安全行车攻略",
+          "document_id": "2025-09-22__szjj__12406195__雨天安全行车攻略",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12406/post_12406195.html",
+          "score": 0.716507
+        },
+        {
+          "rank": 3,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.706111
+        },
+        {
+          "rank": 4,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.674569
+        },
+        {
+          "rank": 5,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.649723
+        }
+      ]
+    },
+    {
+      "case_id": "life-0264",
+      "question": "雨天开车怎么避免事故？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-22__szjj__12406195__雨天安全行车攻略",
+      "expected_source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12406/post_12406195.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "雨天安全行车攻略",
+          "document_id": "2025-09-22__szjj__12406195__雨天安全行车攻略",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12406/post_12406195.html",
+          "score": 0.805321
+        },
+        {
+          "rank": 2,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.732473
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.65857
+        },
+        {
+          "rank": 4,
+          "title": "发生道路交通事故后应该怎么处理？",
+          "document_id": "2021-12-21__szjj__9466782__发生道路交通事故后应该怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/9/9466/post_9466782.html",
+          "score": 0.589599
+        },
+        {
+          "rank": 5,
+          "title": "发生死亡事故、伤人事故的或者发生财产损失事故时，当事人应当如何保护现场并立即报警？",
+          "document_id": "2023-02-07__szjj__10414350__发生死亡事故、伤人事故的或者发生财产损失事故时，当事人应当如何保护现场并立即报警？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10414350.html",
+          "score": 0.575288
+        }
+      ]
+    },
+    {
+      "case_id": "life-0265",
+      "question": "暴雨天行车有什么安全建议？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-22__szjj__12406195__雨天安全行车攻略",
+      "expected_source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12406/post_12406195.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "雨天安全行车攻略",
+          "document_id": "2025-09-22__szjj__12406195__雨天安全行车攻略",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12406/post_12406195.html",
+          "score": 0.806653
+        },
+        {
+          "rank": 2,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.705747
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.668857
+        },
+        {
+          "rank": 4,
+          "title": "驾驶机动车时在哪些情形下应当减速行驶，或者按照规定让行？",
+          "document_id": "2024-11-27__szjj__11822068__驾驶机动车时在哪些情形下应当减速行驶，或者按照规定让行？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_11822068.html",
+          "score": 0.655632
+        },
+        {
+          "rank": 5,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.63964
+        }
+      ]
+    },
+    {
+      "case_id": "life-0266",
+      "question": "雨天路滑应该怎么开车？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-22__szjj__12406195__雨天安全行车攻略",
+      "expected_source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12406/post_12406195.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "雨天安全行车攻略",
+          "document_id": "2025-09-22__szjj__12406195__雨天安全行车攻略",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12406/post_12406195.html",
+          "score": 0.780447
+        },
+        {
+          "rank": 2,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.669065
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.663847
+        },
+        {
+          "rank": 4,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.662727
+        },
+        {
+          "rank": 5,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.65807
+        }
+      ]
+    },
+    {
+      "case_id": "life-0267",
+      "question": "广州今天限行吗？",
+      "case_type": "out_of_scope",
+      "expected_document_id": null,
+      "expected_source_url": null,
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 0,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.712579
+        },
+        {
+          "rank": 2,
+          "title": "关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+          "document_id": "2025-07-18__szga__12285586__关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12285586.html",
+          "score": 0.659132
+        },
+        {
+          "rank": 3,
+          "title": "关于在宝安区部分道路对大货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-12-07__szga__12535583__关于在宝安区部分道路对大货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12535583.html",
+          "score": 0.658527
+        },
+        {
+          "rank": 4,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.6431
+        },
+        {
+          "rank": 5,
+          "title": "《深圳市公安局交通管理局关于对电动自行车等非机动车实施通行管理措施的通告》的政策解读",
+          "document_id": "2026-03-20__szga__12694661__深圳市公安局交通管理局关于对电动自行车等非机动车实施通行管理措施的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12694661.html",
+          "score": 0.638647
+        }
+      ]
+    },
+    {
+      "case_id": "life-0268",
+      "question": "北京外地车早高峰怎么限行？",
+      "case_type": "out_of_scope",
+      "expected_document_id": null,
+      "expected_source_url": null,
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 0,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.657456
+        },
+        {
+          "rank": 2,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.656192
+        },
+        {
+          "rank": 3,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.633669
+        },
+        {
+          "rank": 4,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.57373
+        },
+        {
+          "rank": 5,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.571107
+        }
+      ]
+    },
+    {
+      "case_id": "life-0269",
+      "question": "上海电动自行车能不能上高架？",
+      "case_type": "out_of_scope",
+      "expected_document_id": null,
+      "expected_source_url": null,
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 0,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "《深圳市公安局交通管理局关于对电动自行车等非机动车实施通行管理措施的通告》的政策解读",
+          "document_id": "2026-03-20__szga__12694661__深圳市公安局交通管理局关于对电动自行车等非机动车实施通行管理措施的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12694661.html",
+          "score": 0.745626
+        },
+        {
+          "rank": 2,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.735364
+        },
+        {
+          "rank": 3,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.698721
+        },
+        {
+          "rank": 4,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.668903
+        },
+        {
+          "rank": 5,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "document_id": "2021-05-18__szsf__8774939__深圳市电动自行车管理规定试行",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "score": 0.664937
+        }
+      ]
+    },
+    {
+      "case_id": "life-0270",
+      "question": "杭州小客车摇号政策是什么？",
+      "case_type": "out_of_scope",
+      "expected_document_id": null,
+      "expected_source_url": null,
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 0,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市机动车道路临时停放管理办法",
+          "document_id": "2024-05-13__szgov__12339289__深圳市机动车道路临时停放管理办法",
+          "source_url": "https://www.sz.gov.cn/attachment/1/1699/1699044/12339289.pdf",
+          "score": 0.524037
+        },
+        {
+          "rank": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.461005
+        },
+        {
+          "rank": 3,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.459005
+        },
+        {
+          "rank": 4,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.421781
+        },
+        {
+          "rank": 5,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.414952
+        }
+      ]
+    },
+    {
+      "case_id": "life-0271",
+      "question": "成都货车今天限行吗？",
+      "case_type": "out_of_scope",
+      "expected_document_id": null,
+      "expected_source_url": null,
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 0,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于在坪山区部分道路对大型货车实施限制通行交通管理措施的通告",
+          "document_id": "2026-01-30__szga__12625837__关于在坪山区部分道路对大型货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12625837.html",
+          "score": 0.73714
+        },
+        {
+          "rank": 2,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.709757
+        },
+        {
+          "rank": 3,
+          "title": "关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+          "document_id": "2025-07-18__szga__12285586__关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12285586.html",
+          "score": 0.662051
+        },
+        {
+          "rank": 4,
+          "title": "关于继续实施便利部分中型厢式货车在城市道路通行措施的通告",
+          "document_id": "2025-11-21__szga__12511063__关于继续实施便利部分中型厢式货车在城市道路通行措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511063.html",
+          "score": 0.636721
+        },
+        {
+          "rank": 5,
+          "title": "关于继续对重型、中型自卸货车和自卸半挂车实施通行管理措施的通告",
+          "document_id": "2025-12-27__szga__12574356__关于继续对重型、中型自卸货车和自卸半挂车实施通行管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12574356.html",
+          "score": 0.626603
+        }
+      ]
+    },
+    {
+      "case_id": "life-0272",
+      "question": "武汉交通事故复核去哪里办？",
+      "case_type": "out_of_scope",
+      "expected_document_id": null,
+      "expected_source_url": null,
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 0,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.779812
+        },
+        {
+          "rank": 2,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.776018
+        },
+        {
+          "rank": 3,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.765188
+        },
+        {
+          "rank": 4,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.760239
+        },
+        {
+          "rank": 5,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.759133
+        }
+      ]
+    },
+    {
+      "case_id": "life-0273",
+      "question": "佛山摩托车禁行区域有哪些？",
+      "case_type": "out_of_scope",
+      "expected_document_id": null,
+      "expected_source_url": null,
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 0,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "document_id": "2025-12-18__szga__12561375__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告的政策解读",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "score": 0.588519
+        },
+        {
+          "rank": 2,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.563566
+        },
+        {
+          "rank": 3,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "document_id": "2025-12-18__szgov__12554074__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_url": "https://www.sz.gov.cn/zfgb/2025/gb1397/content/post_12554074.html",
+          "score": 0.559649
+        },
+        {
+          "rank": 4,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+          "score": 0.512651
+        },
+        {
+          "rank": 5,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "document_id": "2025-12-18__szga__12559576__深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+          "score": 0.49401
+        }
+      ]
+    },
+    {
+      "case_id": "life-0274",
+      "question": "东莞新能源货车限行吗？",
+      "case_type": "out_of_scope",
+      "expected_document_id": null,
+      "expected_source_url": null,
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 0,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.668673
+        },
+        {
+          "rank": 2,
+          "title": "关于继续在华强北片区设立货车限时通行区的通告",
+          "document_id": "2025-09-16__szga__12399651__关于继续在华强北片区设立货车限时通行区的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399651.html",
+          "score": 0.64112
+        },
+        {
+          "rank": 3,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.596118
+        },
+        {
+          "rank": 4,
+          "title": "关于继续实施便利部分中型厢式货车在城市道路通行措施的通告",
+          "document_id": "2025-11-21__szga__12511063__关于继续实施便利部分中型厢式货车在城市道路通行措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511063.html",
+          "score": 0.57562
+        },
+        {
+          "rank": 5,
+          "title": "关于在坪山区部分道路对大型货车实施限制通行交通管理措施的通告",
+          "document_id": "2026-01-30__szga__12625837__关于在坪山区部分道路对大型货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12625837.html",
+          "score": 0.575009
+        }
+      ]
+    },
+    {
+      "case_id": "life-0275",
+      "question": "香港私家车进入深圳需要什么手续？",
+      "case_type": "out_of_scope",
+      "expected_document_id": null,
+      "expected_source_url": null,
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 0,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.829733
+        },
+        {
+          "rank": 2,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.822729
+        },
+        {
+          "rank": 3,
+          "title": "外地车办理临时通行许可的流程？",
+          "document_id": "2025-08-05__szjj__12312526__外地车办理临时通行许可的流程？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12312526.html",
+          "score": 0.711356
+        },
+        {
+          "rank": 4,
+          "title": "外地小汽车如何申请免限行的行驶备案？",
+          "document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+          "score": 0.665112
+        },
+        {
+          "rank": 5,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.642483
+        }
+      ]
+    }
+  ]
+}

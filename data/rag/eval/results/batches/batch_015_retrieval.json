@@ -1,0 +1,1322 @@
+{
+  "summary": {
+    "total_cases": 25,
+    "scored_cases": 25,
+    "out_of_scope_cases": 0,
+    "top_k": 5,
+    "use_vector": true,
+    "use_rerank": true,
+    "workers": 25,
+    "recall_at_1": 0.8,
+    "recall_at_3": 0.88,
+    "recall_at_5": 0.92,
+    "mrr": 0.8413,
+    "avg_source_group_coverage": 0.84,
+    "full_source_group_hit_rate": 0.84,
+    "miss_count": 2,
+    "elapsed_seconds": 21.76,
+    "avg_latency_seconds": 0.87
+  },
+  "results": [
+    {
+      "case_id": "life-0351",
+      "question": "请问在深圳，开车误入单向通行道路怎么办？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-28__szga__12660484__关于继续对市区部分道路实行单向通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12660484.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "document_id": "2024-06-30__szjj__11394968__我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11394968.html",
+          "score": 0.784536
+        },
+        {
+          "rank": 2,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "document_id": "2026-03-05__szjj__12669062__关于公布启用64套交通技术监控设备的公告",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "score": 0.782656
+        },
+        {
+          "rank": 3,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "document_id": "2026-03-05__szjj__12669062__关于公布启用64套交通技术监控设备的公告",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "score": 0.761521
+        },
+        {
+          "rank": 4,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "document_id": "2026-04-22__szga__12747262__关于公布启用60套交通技术监控设备的公告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "score": 0.750075
+        },
+        {
+          "rank": 5,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "document_id": "2026-03-05__szjj__12669062__关于公布启用64套交通技术监控设备的公告",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "score": 0.743702
+        }
+      ]
+    },
+    {
+      "case_id": "life-0352",
+      "question": "请问在深圳，单向通行通告现在还有效吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-28__szga__12660484__关于继续对市区部分道路实行单向通行交通管理措施的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12660484.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "document_id": "2026-02-28__szga__12660484__关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12660484.html",
+          "score": 0.90395
+        },
+        {
+          "rank": 2,
+          "title": "关于对龙岗区部分道路实行单向通行交通管理措施的通告",
+          "document_id": "2026-03-20__szga__12694628__关于对龙岗区部分道路实行单向通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12694/post_12694628.html",
+          "score": 0.892317
+        },
+        {
+          "rank": 3,
+          "title": "关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "document_id": "2026-02-28__szga__12660484__关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12660484.html",
+          "score": 0.802609
+        },
+        {
+          "rank": 4,
+          "title": "关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "document_id": "2026-02-28__szga__12660484__关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12660484.html",
+          "score": 0.741286
+        },
+        {
+          "rank": 5,
+          "title": "关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "document_id": "2026-02-28__szga__12660484__关于继续对市区部分道路实行单向通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12660484.html",
+          "score": 0.739012
+        }
+      ]
+    },
+    {
+      "case_id": "life-0353",
+      "question": "请问在深圳，今天外地车来深圳限行吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.862409
+        },
+        {
+          "rank": 2,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.81039
+        },
+        {
+          "rank": 3,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.770579
+        },
+        {
+          "rank": 4,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.73333
+        },
+        {
+          "rank": 5,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.72709
+        }
+      ]
+    },
+    {
+      "case_id": "life-0354",
+      "question": "请问在深圳，外地牌小汽车早高峰能进深圳吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.853156
+        },
+        {
+          "rank": 2,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.803892
+        },
+        {
+          "rank": 3,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.784152
+        },
+        {
+          "rank": 4,
+          "title": "外地小汽车如何申请免限行的行驶备案？",
+          "document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+          "score": 0.781077
+        },
+        {
+          "rank": 5,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.774235
+        }
+      ]
+    },
+    {
+      "case_id": "life-0355",
+      "question": "请问在深圳，非深牌车晚上来深圳会限行吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.906397
+        },
+        {
+          "rank": 2,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.825766
+        },
+        {
+          "rank": 3,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.775648
+        },
+        {
+          "rank": 4,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.745427
+        },
+        {
+          "rank": 5,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "document_id": "2025-11-23__szga__12511649__关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "score": 0.721341
+        }
+      ]
+    },
+    {
+      "case_id": "life-0356",
+      "question": "请问在深圳，节假日外地车在深圳限行吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.844721
+        },
+        {
+          "rank": 2,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.780675
+        },
+        {
+          "rank": 3,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.717494
+        },
+        {
+          "rank": 4,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.710178
+        },
+        {
+          "rank": 5,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.701199
+        }
+      ]
+    },
+    {
+      "case_id": "life-0357",
+      "question": "请问在深圳，外地车周末去深圳需要避开早晚高峰吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.833155
+        },
+        {
+          "rank": 2,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.798368
+        },
+        {
+          "rank": 3,
+          "title": "外地小汽车如何申请免限行的行驶备案？",
+          "document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+          "score": 0.777634
+        },
+        {
+          "rank": 4,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.750774
+        },
+        {
+          "rank": 5,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.747181
+        }
+      ]
+    },
+    {
+      "case_id": "life-0358",
+      "question": "请问在深圳，非深圳号牌载客汽车限行到什么时候？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.937613
+        },
+        {
+          "rank": 2,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.857602
+        },
+        {
+          "rank": 3,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.85373
+        },
+        {
+          "rank": 4,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.825118
+        },
+        {
+          "rank": 5,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.773132
+        }
+      ]
+    },
+    {
+      "case_id": "life-0359",
+      "question": "请问在深圳，我外地牌车今天要进深圳市区怎么办？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+      "hit_rank": 5,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.2,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.899418
+        },
+        {
+          "rank": 2,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.888954
+        },
+        {
+          "rank": 3,
+          "title": "外地车办理临时通行许可的流程？",
+          "document_id": "2025-08-05__szjj__12312526__外地车办理临时通行许可的流程？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12312526.html",
+          "score": 0.789331
+        },
+        {
+          "rank": 4,
+          "title": "外地小汽车如何申请免限行的行驶备案？",
+          "document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+          "score": 0.779814
+        },
+        {
+          "rank": 5,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.752791
+        }
+      ]
+    },
+    {
+      "case_id": "life-0360",
+      "question": "请问在深圳，外地车工作日早上七点半能不能进深圳？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+      "expected_source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.806834
+        },
+        {
+          "rank": 2,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.804179
+        },
+        {
+          "rank": 3,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.799992
+        },
+        {
+          "rank": 4,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.758703
+        },
+        {
+          "rank": 5,
+          "title": "节假日可以申办非深圳号牌车辆临时通行许可证吗？",
+          "document_id": "2025-10-09__szjj__12424512__节假日可以申办非深圳号牌车辆临时通行许可证吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12424512.html",
+          "score": 0.750807
+        }
+      ]
+    },
+    {
+      "case_id": "life-0361",
+      "question": "请问在深圳，外地小汽车怎么申请免限行？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.865944
+        },
+        {
+          "rank": 2,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.863137
+        },
+        {
+          "rank": 3,
+          "title": "外地小汽车如何申请免限行的行驶备案？",
+          "document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+          "score": 0.825866
+        },
+        {
+          "rank": 4,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.810795
+        },
+        {
+          "rank": 5,
+          "title": "外地车办理临时通行许可的流程？",
+          "document_id": "2025-08-05__szjj__12312526__外地车办理临时通行许可的流程？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12312526.html",
+          "score": 0.735944
+        }
+      ]
+    },
+    {
+      "case_id": "life-0362",
+      "question": "请问在深圳，非深牌一个月一天通行证怎么申请？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "外地小汽车如何申请免限行的行驶备案？",
+          "document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+          "score": 0.908618
+        },
+        {
+          "rank": 2,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.896479
+        },
+        {
+          "rank": 3,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.893945
+        },
+        {
+          "rank": 4,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.886844
+        },
+        {
+          "rank": 5,
+          "title": "外地车办理临时通行许可的流程？",
+          "document_id": "2025-08-05__szjj__12312526__外地车办理临时通行许可的流程？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12312526.html",
+          "score": 0.863246
+        }
+      ]
+    },
+    {
+      "case_id": "life-0363",
+      "question": "请问在深圳，外地车临时来深圳办事怎么申请通行？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.915644
+        },
+        {
+          "rank": 2,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.915176
+        },
+        {
+          "rank": 3,
+          "title": "外地车办理临时通行许可的流程？",
+          "document_id": "2025-08-05__szjj__12312526__外地车办理临时通行许可的流程？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12312526.html",
+          "score": 0.9117
+        },
+        {
+          "rank": 4,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.871775
+        },
+        {
+          "rank": 5,
+          "title": "外地小汽车如何申请免限行的行驶备案？",
+          "document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+          "score": 0.849737
+        }
+      ]
+    },
+    {
+      "case_id": "life-0364",
+      "question": "请问在深圳，申请免限行要不要提前办？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.829388
+        },
+        {
+          "rank": 2,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.823597
+        },
+        {
+          "rank": 3,
+          "title": "外地小汽车如何申请免限行的行驶备案？",
+          "document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+          "score": 0.80916
+        },
+        {
+          "rank": 4,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.771545
+        },
+        {
+          "rank": 5,
+          "title": "非深圳号牌车辆办理临时通行许可需要缴费吗？",
+          "document_id": "2025-11-04__szjj__12472916__非深圳号牌车辆办理临时通行许可需要缴费吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12472916.html",
+          "score": 0.717218
+        }
+      ]
+    },
+    {
+      "case_id": "life-0365",
+      "question": "请问在深圳，非深圳号牌临时通行许可要收费吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+      "hit_rank": 3,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.3333333333333333,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "非深圳号牌车辆办理临时通行许可需要缴费吗？",
+          "document_id": "2025-11-04__szjj__12472916__非深圳号牌车辆办理临时通行许可需要缴费吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12472916.html",
+          "score": 0.955852
+        },
+        {
+          "rank": 2,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.753014
+        },
+        {
+          "rank": 3,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.72575
+        },
+        {
+          "rank": 4,
+          "title": "外地车办理临时通行许可的流程？",
+          "document_id": "2025-08-05__szjj__12312526__外地车办理临时通行许可的流程？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12312526.html",
+          "score": 0.720742
+        },
+        {
+          "rank": 5,
+          "title": "外地小汽车如何申请免限行的行驶备案？",
+          "document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+          "score": 0.71697
+        }
+      ]
+    },
+    {
+      "case_id": "life-0366",
+      "question": "请问在深圳，外地车来深圳参加会展会被限行吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "document_id": "2026-02-04__szjj__12632715__非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "score": 0.851946
+        },
+        {
+          "rank": 2,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.796418
+        },
+        {
+          "rank": 3,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.784452
+        },
+        {
+          "rank": 4,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.764803
+        },
+        {
+          "rank": 5,
+          "title": "外地车来深圳参加会展是否会被限行？",
+          "document_id": "2026-03-16__szjj__12686202__外地车来深圳参加会展是否会被限行？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12686202.html",
+          "score": 0.756012
+        }
+      ]
+    },
+    {
+      "case_id": "life-0367",
+      "question": "请问在深圳，节假日可以申办非深圳号牌临时通行许可证吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.841705
+        },
+        {
+          "rank": 2,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.8357
+        },
+        {
+          "rank": 3,
+          "title": "外地车办理临时通行许可的流程？",
+          "document_id": "2025-08-05__szjj__12312526__外地车办理临时通行许可的流程？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12312526.html",
+          "score": 0.829397
+        },
+        {
+          "rank": 4,
+          "title": "节假日可以申办非深圳号牌车辆临时通行许可证吗？",
+          "document_id": "2025-10-09__szjj__12424512__节假日可以申办非深圳号牌车辆临时通行许可证吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12424512.html",
+          "score": 0.817519
+        },
+        {
+          "rank": 5,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.808372
+        }
+      ]
+    },
+    {
+      "case_id": "life-0368",
+      "question": "请问在深圳，我明天外地车进深圳，今天还能申请免限行吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.820105
+        },
+        {
+          "rank": 2,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.802236
+        },
+        {
+          "rank": 3,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.786942
+        },
+        {
+          "rank": 4,
+          "title": "外地小汽车如何申请免限行的行驶备案？",
+          "document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+          "score": 0.760641
+        },
+        {
+          "rank": 5,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.759355
+        }
+      ]
+    },
+    {
+      "case_id": "life-0369",
+      "question": "请问在深圳，短期非深号牌通行证在哪里申请？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "外地车办理临时通行许可的流程？",
+          "document_id": "2025-08-05__szjj__12312526__外地车办理临时通行许可的流程？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12312526.html",
+          "score": 0.916472
+        },
+        {
+          "rank": 2,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.916315
+        },
+        {
+          "rank": 3,
+          "title": "外地小汽车如何申请免限行的行驶备案？",
+          "document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+          "score": 0.912395
+        },
+        {
+          "rank": 4,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.910499
+        },
+        {
+          "rank": 5,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.824472
+        }
+      ]
+    },
+    {
+      "case_id": "life-0370",
+      "question": "请问在深圳，外地车办理临时通行许可流程是什么？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "外地车办理临时通行许可的流程？",
+          "document_id": "2025-08-05__szjj__12312526__外地车办理临时通行许可的流程？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12312526.html",
+          "score": 0.968641
+        },
+        {
+          "rank": 2,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.905047
+        },
+        {
+          "rank": 3,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.900575
+        },
+        {
+          "rank": 4,
+          "title": "外地小汽车如何申请免限行的行驶备案？",
+          "document_id": "2025-09-02__szjj__12358596__外地小汽车如何申请免限行的行驶备案？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12358596.html",
+          "score": 0.785293
+        },
+        {
+          "rank": 5,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "document_id": "2025-09-16__szga__12399650__关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "score": 0.773999
+        }
+      ]
+    },
+    {
+      "case_id": "life-0371",
+      "question": "请问在深圳，去大鹏半岛开车需要预约吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-04-29__szjj__12151100__临近五一假期，驾驶机动车去大小梅沙、大鹏需要预约吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12151100.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "临近五一假期，驾驶机动车去大小梅沙、大鹏需要预约吗？",
+          "document_id": "2025-04-29__szjj__12151100__临近五一假期，驾驶机动车去大小梅沙、大鹏需要预约吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12151100.html",
+          "score": 0.948802
+        },
+        {
+          "rank": 2,
+          "title": "1月份的工作日私家车去往大鹏半岛需要提前预约吗？",
+          "document_id": "2026-01-04__szjj__12584056__1月份的工作日私家车去往大鹏半岛需要提前预约吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12584056.html",
+          "score": 0.941899
+        },
+        {
+          "rank": 3,
+          "title": "3月份开车去往大鹏半岛游玩需要预约吗？",
+          "document_id": "2026-03-04__szjj__12668012__3月份开车去往大鹏半岛游玩需要预约吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12668012.html",
+          "score": 0.927521
+        },
+        {
+          "rank": 4,
+          "title": "端午节私家车去往大鹏游玩需要提前预约吗？",
+          "document_id": "2025-05-30__szjj__12204303__端午节私家车去往大鹏游玩需要提前预约吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12204303.html",
+          "score": 0.907497
+        },
+        {
+          "rank": 5,
+          "title": "暑假私家车去往大鹏半岛游玩需要提前预约吗?",
+          "document_id": "2025-07-03__szjj__12261633__暑假私家车去往大鹏半岛游玩需要提前预约吗_",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12261633.html",
+          "score": 0.906485
+        }
+      ]
+    },
+    {
+      "case_id": "life-0372",
+      "question": "请问在深圳，端午节私家车去大鹏要不要预约？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-04-29__szjj__12151100__临近五一假期，驾驶机动车去大小梅沙、大鹏需要预约吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12151100.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "临近五一假期，驾驶机动车去大小梅沙、大鹏需要预约吗？",
+          "document_id": "2025-04-29__szjj__12151100__临近五一假期，驾驶机动车去大小梅沙、大鹏需要预约吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12151100.html",
+          "score": 0.924455
+        },
+        {
+          "rank": 2,
+          "title": "3月份开车去往大鹏半岛游玩需要预约吗？",
+          "document_id": "2026-03-04__szjj__12668012__3月份开车去往大鹏半岛游玩需要预约吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12668012.html",
+          "score": 0.903853
+        },
+        {
+          "rank": 3,
+          "title": "暑假私家车去往大鹏半岛游玩需要提前预约吗?",
+          "document_id": "2025-07-03__szjj__12261633__暑假私家车去往大鹏半岛游玩需要提前预约吗_",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12261633.html",
+          "score": 0.894604
+        },
+        {
+          "rank": 4,
+          "title": "端午节私家车去往大鹏游玩需要提前预约吗？",
+          "document_id": "2025-05-30__szjj__12204303__端午节私家车去往大鹏游玩需要提前预约吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12204303.html",
+          "score": 0.894202
+        },
+        {
+          "rank": 5,
+          "title": "1月份的工作日私家车去往大鹏半岛需要提前预约吗？",
+          "document_id": "2026-01-04__szjj__12584056__1月份的工作日私家车去往大鹏半岛需要提前预约吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12584056.html",
+          "score": 0.882201
+        }
+      ]
+    },
+    {
+      "case_id": "life-0373",
+      "question": "请问在深圳，暑假去大鹏半岛自驾要预约吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-04-29__szjj__12151100__临近五一假期，驾驶机动车去大小梅沙、大鹏需要预约吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12151100.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "临近五一假期，驾驶机动车去大小梅沙、大鹏需要预约吗？",
+          "document_id": "2025-04-29__szjj__12151100__临近五一假期，驾驶机动车去大小梅沙、大鹏需要预约吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12151100.html",
+          "score": 0.94482
+        },
+        {
+          "rank": 2,
+          "title": "暑假私家车去往大鹏半岛游玩需要提前预约吗?",
+          "document_id": "2025-07-03__szjj__12261633__暑假私家车去往大鹏半岛游玩需要提前预约吗_",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12261633.html",
+          "score": 0.915757
+        },
+        {
+          "rank": 3,
+          "title": "端午节私家车去往大鹏游玩需要提前预约吗？",
+          "document_id": "2025-05-30__szjj__12204303__端午节私家车去往大鹏游玩需要提前预约吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12204303.html",
+          "score": 0.91559
+        },
+        {
+          "rank": 4,
+          "title": "3月份开车去往大鹏半岛游玩需要预约吗？",
+          "document_id": "2026-03-04__szjj__12668012__3月份开车去往大鹏半岛游玩需要预约吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12668012.html",
+          "score": 0.912745
+        },
+        {
+          "rank": 5,
+          "title": "1月份的工作日私家车去往大鹏半岛需要提前预约吗？",
+          "document_id": "2026-01-04__szjj__12584056__1月份的工作日私家车去往大鹏半岛需要提前预约吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12584056.html",
+          "score": 0.903548
+        }
+      ]
+    },
+    {
+      "case_id": "life-0374",
+      "question": "请问在深圳，三月份开车去大鹏需要预约吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-04-29__szjj__12151100__临近五一假期，驾驶机动车去大小梅沙、大鹏需要预约吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12151100.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "3月份开车去往大鹏半岛游玩需要预约吗？",
+          "document_id": "2026-03-04__szjj__12668012__3月份开车去往大鹏半岛游玩需要预约吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12668012.html",
+          "score": 0.970353
+        },
+        {
+          "rank": 2,
+          "title": "临近五一假期，驾驶机动车去大小梅沙、大鹏需要预约吗？",
+          "document_id": "2025-04-29__szjj__12151100__临近五一假期，驾驶机动车去大小梅沙、大鹏需要预约吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12151100.html",
+          "score": 0.876791
+        },
+        {
+          "rank": 3,
+          "title": "1月份的工作日私家车去往大鹏半岛需要提前预约吗？",
+          "document_id": "2026-01-04__szjj__12584056__1月份的工作日私家车去往大鹏半岛需要提前预约吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12584056.html",
+          "score": 0.857246
+        },
+        {
+          "rank": 4,
+          "title": "端午节私家车去往大鹏游玩需要提前预约吗？",
+          "document_id": "2025-05-30__szjj__12204303__端午节私家车去往大鹏游玩需要提前预约吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12204303.html",
+          "score": 0.825823
+        },
+        {
+          "rank": 5,
+          "title": "暑假私家车去往大鹏半岛游玩需要提前预约吗?",
+          "document_id": "2025-07-03__szjj__12261633__暑假私家车去往大鹏半岛游玩需要提前预约吗_",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12261633.html",
+          "score": 0.825475
+        }
+      ]
+    },
+    {
+      "case_id": "life-0375",
+      "question": "请问在深圳，一月份工作日去大鹏要预约吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2025-04-29__szjj__12151100__临近五一假期，驾驶机动车去大小梅沙、大鹏需要预约吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12151100.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "1月份的工作日私家车去往大鹏半岛需要提前预约吗？",
+          "document_id": "2026-01-04__szjj__12584056__1月份的工作日私家车去往大鹏半岛需要提前预约吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12584056.html",
+          "score": 0.974153
+        },
+        {
+          "rank": 2,
+          "title": "临近五一假期，驾驶机动车去大小梅沙、大鹏需要预约吗？",
+          "document_id": "2025-04-29__szjj__12151100__临近五一假期，驾驶机动车去大小梅沙、大鹏需要预约吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12151100.html",
+          "score": 0.865808
+        },
+        {
+          "rank": 3,
+          "title": "各区交警大队交通违法处理地址查询",
+          "document_id": "2025-11-21__szjj__12509802__各区交警大队交通违法处理地址查询",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "score": 0.827422
+        },
+        {
+          "rank": 4,
+          "title": "暑假私家车去往大鹏半岛游玩需要提前预约吗?",
+          "document_id": "2025-07-03__szjj__12261633__暑假私家车去往大鹏半岛游玩需要提前预约吗_",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12261633.html",
+          "score": 0.812565
+        },
+        {
+          "rank": 5,
+          "title": "端午节私家车去往大鹏游玩需要提前预约吗？",
+          "document_id": "2025-05-30__szjj__12204303__端午节私家车去往大鹏游玩需要提前预约吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12204303.html",
+          "score": 0.809112
+        }
+      ]
+    }
+  ]
+}

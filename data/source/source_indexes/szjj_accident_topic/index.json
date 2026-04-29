@@ -1,0 +1,44 @@
+{
+  "source_id": "szjj_accident_topic",
+  "source_name": "深圳交警业务知识库-交通事故",
+  "source_org": "深圳市公安局交通警察局",
+  "index_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/",
+  "fetched_at": "2026-04-29T10:19:39.867600",
+  "page_hash": "35884ebc0b10f39097eba1b3dfd3c0bcaa410de0c1ae6130fc573d94a207c3a1",
+  "item_count": 3,
+  "new_item_count": 0,
+  "dropped_from_snapshot_count": 17,
+  "items": [
+    {
+      "title": "20 2026-04 公安机关及其交通管理部门接到报警的，应当受... （一）报警方式、时间、报警人姓名、联系方式，电话报警的，还应当记录报警电话； （二）发生或者发现道路交通事故的时间、地点； （三）人员伤亡情况； （四）车辆类型、车辆号牌号码，是否载有危险物品以及危险物品的种类、是否发生泄漏等； （五）涉嫌交通肇事逃逸的，还应当询问并记录肇事车辆的车型、颜色、特征及其逃逸方向、逃逸驾驶人的体貌特征等有关情况。 报警人不报姓名的，应当记录在案。报警人不愿意公开姓名的，应当为其保密。 relaceHTML(12744330);",
+      "url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12744330.html",
+      "publish_date": "2022-08-03",
+      "summary": null,
+      "fingerprint": "3e98a665b70a7ee4",
+      "source_id": "szjj_accident_topic",
+      "source_name": "深圳交警业务知识库-交通事故",
+      "source_org": "深圳市公安局交通警察局"
+    },
+    {
+      "title": "23 2026-03 公安机关交通管理部门受理调解申请后，应当按... （一）造成人员死亡的，从规定的办理丧葬事宜时间结束之日起； （二）造成人员受伤的，从治疗终结之日起； （三）因伤致残的，从定残之日起； （四）造成财产损失的，从确定损失之日起。 公安机关交通管理部门受理调解申请时已超过前款规定的时间，调解自受理调解申请之日起开始。 公安机关交通管理部门应当自调解开始之日起十日内制作道路交通事故损害赔偿调解书或者道路交通事故损害赔偿调解终结书。 relaceHTML(12696422);",
+      "url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12696422.html",
+      "publish_date": "2026-03-23",
+      "summary": null,
+      "fingerprint": "2d0e66b82c99d60b",
+      "source_id": "szjj_accident_topic",
+      "source_name": "深圳交警业务知识库-交通事故",
+      "source_org": "深圳市公安局交通警察局"
+    },
+    {
+      "title": "25 2026-02 道路交通事故认定书应当载明以下内容。 （一）道路交通事故当事人、车辆、道路和交通环境等基本情况； （二）道路交通事故发生经过； （三）道路交通事故证据及事故形成原因分析； （四）当事人导致道路交通事故的过错及责任或者意外原因； （五）作出道路交通事故认定的公安机关交通管理部门名称和日期。 道路交通事故认定书应当由交通警察签名或者盖章，加盖公安机关交通管理部门道路交通事故处理专用章。 relaceHTML(12652648);",
+      "url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12652648.html",
+      "publish_date": "2026-02-25",
+      "summary": null,
+      "fingerprint": "41b02009b1655d85",
+      "source_id": "szjj_accident_topic",
+      "source_name": "深圳交警业务知识库-交通事故",
+      "source_org": "深圳市公安局交通警察局"
+    }
+  ],
+  "fetch_method": "curl"
+}

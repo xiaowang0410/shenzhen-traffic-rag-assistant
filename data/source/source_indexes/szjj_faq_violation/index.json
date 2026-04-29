@@ -1,0 +1,44 @@
+{
+  "source_id": "szjj_faq_violation",
+  "source_name": "深圳交警业务知识库-交通违法",
+  "source_org": "深圳市公安局交通警察局",
+  "index_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/",
+  "fetched_at": "2026-04-29T10:19:42.142157",
+  "page_hash": "e0c3202e5243873ae8453dfed9db05cb743f9de292ffd54f43928726e4c5433e",
+  "item_count": 3,
+  "new_item_count": 0,
+  "dropped_from_snapshot_count": 17,
+  "items": [
+    {
+      "title": "30 2026-03 驾驶机动车在高速公路上行驶时发生故障了，只... 答：尊敬的市民朋友、您好，根据《深圳经济特区道路交通安全违法行为处罚条例》第二十一条第一款规定：驾驶机动车在高速公路、城市快速干道行驶，遇紧急情况临时停车未按照规定设置警示标志的，处五百元罚款。根据《道路交通安全违法行为记分管理办法》第十一条第十一款规定：在道路上车辆发生故障、事故停车后，不按规定使用灯光或者设置警告标志的，一次记3分。 relaceHTML(12710521);",
+      "url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12710521.html",
+      "publish_date": "2022-08-03",
+      "summary": null,
+      "fingerprint": "c1767a28d4e54e72",
+      "source_id": "szjj_faq_violation",
+      "source_name": "深圳交警业务知识库-交通违法",
+      "source_org": "深圳市公安局交通警察局"
+    },
+    {
+      "title": "28 2026-02 在深圳经济特区内，驾驶机动车没有礼让行人，... 答：根据《深圳经济特区道路交通安全违法行为处罚条例》第十七条第一款规定：驾驶机动车行经无交通信号灯控制的人行横道或者行经显示绿色交通信号灯的人行横道，未减速行驶或者遇行人正在通过时未停车避让的，处五百元罚款；根据《道路交通安全违法行为记分管理办法》第十一条第七款规定：驾驶机动车行经人行横道不按规定减速、停车、避让行人的，一次记3分。 relaceHTML(12658815);",
+      "url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12658815.html",
+      "publish_date": "2026-02-28",
+      "summary": null,
+      "fingerprint": "5a05b78db9958788",
+      "source_id": "szjj_faq_violation",
+      "source_name": "深圳交警业务知识库-交通违法",
+      "source_org": "深圳市公安局交通警察局"
+    },
+    {
+      "title": "30 2026-01 我在驾驶证清分期前处理一宗需要扣2分罚30... 答：尊敬的市民朋友，您好，根据《道路交通安全违法行为记分管理办法》第十五条规定：机动车驾驶人在一个周期期限届满，累计记分未满12分的，该记分周期内的记分予以清除；累计记分虽未满12分，但有罚款逾期未缴纳的，该记分周期内尚未缴纳罚款的交通违法行为记分分值转入下一记分周期。 relaceHTML(12621554);",
+      "url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12621554.html",
+      "publish_date": "2026-01-30",
+      "summary": null,
+      "fingerprint": "ace5aefc23186ee3",
+      "source_id": "szjj_faq_violation",
+      "source_name": "深圳交警业务知识库-交通违法",
+      "source_org": "深圳市公安局交通警察局"
+    }
+  ],
+  "fetch_method": "curl"
+}

@@ -1,0 +1,44 @@
+{
+  "source_id": "szga_policy_interpretations",
+  "source_name": "深圳公安政策解读列表",
+  "source_org": "深圳市公安局",
+  "index_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/",
+  "fetched_at": "2026-04-29T10:19:38.695548",
+  "page_hash": "365256bfc52800740a0c80a2c3294cf2a11fdb05184d90b5ff87a832a140ac17",
+  "item_count": 3,
+  "new_item_count": 0,
+  "dropped_from_snapshot_count": 17,
+  "items": [
+    {
+      "title": "电子边境管理区通行证签发服务指南",
+      "url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12754978.html",
+      "publish_date": "2026-04-27",
+      "summary": null,
+      "fingerprint": "dadb4f2cbd1b1c64",
+      "source_id": "szga_policy_interpretations",
+      "source_name": "深圳公安政策解读列表",
+      "source_org": "深圳市公安局"
+    },
+    {
+      "title": "“两高”相关部门负责人就《办理掩饰、隐瞒犯罪所得、犯罪所得收益刑事案件适用法律若干问题的解释》答记者问",
+      "url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12742032.html",
+      "publish_date": "2026-04-27",
+      "summary": null,
+      "fingerprint": "1380a6882c06bfa0",
+      "source_id": "szga_policy_interpretations",
+      "source_name": "深圳公安政策解读列表",
+      "source_org": "深圳市公安局"
+    },
+    {
+      "title": "《深圳市公安局交通管理局关于对电动自行车等非机动车实施通行管理措施的通告》的政策解读",
+      "url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12694661.html",
+      "publish_date": "2026-04-17",
+      "summary": null,
+      "fingerprint": "8d9cdceecef6df0f",
+      "source_id": "szga_policy_interpretations",
+      "source_name": "深圳公安政策解读列表",
+      "source_org": "深圳市公安局"
+    }
+  ],
+  "fetch_method": "curl"
+}

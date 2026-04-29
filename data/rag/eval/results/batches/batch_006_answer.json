@@ -1,0 +1,1101 @@
+{
+  "summary": {
+    "total_cases": 25,
+    "answer_scored_cases": 25,
+    "out_of_scope_cases": 0,
+    "top_k": 5,
+    "use_vector": true,
+    "use_rerank": true,
+    "workers": 25,
+    "answer_pass_rate": 0.76,
+    "source_correct_rate": 0.8,
+    "avg_term_coverage": 0.8033,
+    "avg_source_group_coverage": 0.8,
+    "out_of_scope_accuracy": 0.0,
+    "elapsed_seconds": 31.334,
+    "avg_latency_seconds": 1.253
+  },
+  "results": [
+    {
+      "case_id": "life-0126",
+      "question": "高速故障停车应该怎么做？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "在高速公路上车辆发生故障时，应当采取以下措施：\n\n1. 立即开启危险报警闪光灯（双闪灯），夜间还应当同时开启示廓灯和后位灯。[1][2]\n2. 将车辆移至不妨碍交通的地方停放；如果车辆无法移动，必须持续开启危险报警闪光灯。[1]\n3. 在故障车来车方向一百五十米以外设置警告标志。[3]\n4. 车上人员应当迅速转移到右侧路肩上或者应急车道内，不得在车道内或者骑、轧车行道分界线检修车辆。[2][3]\n5. 迅速报警说明故障情况。[1][3]\n6. 车辆无法正常行驶的，应当由救援车、清障车拖曳、牵引。[3]\n\n需要特别注意的是，在高速公路遇紧急情况临时停车，未按照规定设置警示标志的，将面临五百元罚款，并记3分。[4]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.8576899718410349
+        },
+        {
+          "index": 2,
+          "title": "广东省道路交通安全条例",
+          "source_org": "广东省交通运输厅（来源：广东省人民代表大会常务委员会）",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "publish_date": "2023-01-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/广东地方性法规",
+          "score": 0.8380777306160693
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.8026505557608159
+        },
+        {
+          "index": 4,
+          "title": "驾驶机动车在高速公路上行驶时发生故障了，只打开了双闪灯忘记放警告标志会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12710521.html",
+          "publish_date": "2026-03-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.7734752566792764
+        }
+      ]
+    },
+    {
+      "case_id": "life-0127",
+      "question": "高速发生故障忘记放三角牌怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《深圳经济特区道路交通安全违法行为处罚条例》第二十一条第一款规定，驾驶机动车在高速公路行驶，遇紧急情况临时停车未按照规定设置警示标志的，处五百元罚款。同时，根据《道路交通安全违法行为记分管理办法》第十一条第十一款规定，在道路上车辆发生故障、事故停车后，不按规定使用灯光或者设置警告标志的，一次记3分。[1]\n\n因此，在高速公路上发生故障仅打开双闪灯但忘记放置三角警告标志，属于未按规定设置警示标志的违法行为，将面临五百元罚款和记3分的处罚。正确的做法是：立即开启危险报警闪光灯，将车辆移至不妨碍交通的地点停放；若车辆无法移动，应持续开启危险报警闪光灯，并在来车方向一百五十米以外设置警告标志，车上人员迅速转移至右侧路肩或应急车道等安全地带，并迅速报警。[1][3][4]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "驾驶机动车在高速公路上行驶时发生故障了，只打开了双闪灯忘记放警告标志会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12710521.html",
+          "publish_date": "2026-03-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.7439725867550074
+        },
+        {
+          "index": 3,
+          "title": "在高速公路遇到事故或故障后，如何迅速正确地处置，避免引发二次事故？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/ZWGK/QT/YJGL/content/post_11522587.html",
+          "publish_date": "2024-08-25",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "应急与特殊天气交通规范/极端天气事故责任说明",
+          "score": 0.72253240517148
+        },
+        {
+          "index": 4,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.6727715566244395
+        }
+      ]
+    },
+    {
+      "case_id": "life-0128",
+      "question": "高速路上车辆故障怎样避免二次事故？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.75,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "在高速公路上车辆发生故障时，为避免二次事故，应严格遵循以下处置步骤：\n\n1. 车靠边：立即开启危险报警闪光灯（双闪灯）。若车辆还能移动且确保安全，应将车移至右侧应急车道。在车辆后方正确放置三角警示牌，警示牌应设置在故障车来车方向150米以外，并持续关注来车方向以便紧急规避。[1][3]\n2. 人撤离：将车辆妥善安置后，车上人员必须立即撤离到高速护栏外的安全地带。即使车辆无法移动，人员也应在第一时间快速转移至右侧护栏外，严禁在车道内逗留。[1][3]\n3. 速报警：完成上述操作后，应迅速报警说明故障情况。[3]\n\n需要特别注意的是，根据《深圳经济特区道路交通安全管理条例》第一百二十八条，驾驶人未按规定设置警告标志的，将被处以三百元罚款；若因此引发交通事故，将被处以五百元罚款，并依法承担相应的赔偿责任。[2]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在高速公路遇到事故或故障后，如何迅速正确地处置，避免引发二次事故？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/ZWGK/QT/YJGL/content/post_11522587.html",
+          "publish_date": "2024-08-25",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "应急与特殊天气交通规范/极端天气事故责任说明",
+          "score": 0.8948612425277768
+        },
+        {
+          "index": 2,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.7788370106940574
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7567397287381343
+        }
+      ]
+    },
+    {
+      "case_id": "life-0129",
+      "question": "高速开太慢会被处罚吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳经济特区的规定，在高速公路上行驶速度低于规定最低时速，会被处罚。\n\n具体处罚标准如下：\n1. 罚款：在正常情况下低于规定的最低时速行驶的，处五百元罚款 [1][2][3]。\n2. 记分：一次记3分 [2]。\n3. 加重处罚：一年内有上述行为三次以上的，除罚款外，从第三次起每次并处暂扣机动车驾驶证三个月 [2][3]。\n\n请注意，上述规定适用于高速公路及城市快速干道，且以“正常情况下”为前提。实际行驶中，还需遵守具体路段交通标志标线标明的限速要求。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳经济特区内，驾驶机动车在城市快速干道上行驶低于规定的最低时速时会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12576483.html",
+          "publish_date": "2025-12-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.8672992537480321
+        },
+        {
+          "index": 2,
+          "title": "在深圳经济特区内，驾驶机动车在高速公路上行驶时低于规定时速行驶会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12302072.html",
+          "publish_date": "2025-07-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.857781928584913
+        },
+        {
+          "index": 3,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "source_org": "广东省人民政府门户网站（来源：广东人大网）",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "publish_date": "2024-09-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.7854580819951267
+        }
+      ]
+    },
+    {
+      "case_id": "life-0130",
+      "question": "城市快速干道低于最低时速会罚吗？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.75,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "会的。根据《深圳经济特区道路交通安全违法行为处罚条例》第二十一条第一款第二项规定，驾驶机动车在城市快速干道行驶，在正常情况下低于规定的最低时速行驶的，处五百元罚款 [1][3]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳经济特区内，驾驶机动车在城市快速干道上行驶低于规定的最低时速时会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12576483.html",
+          "publish_date": "2025-12-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.9573832553232533
+        },
+        {
+          "index": 3,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "source_org": "广东省人民政府门户网站（来源：广东人大网）",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "publish_date": "2024-09-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.8691838395835334
+        }
+      ]
+    },
+    {
+      "case_id": "life-0131",
+      "question": "新手在快速路开得很慢有没有问题？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳经济特区的交通法规，新手在快速路（城市快速干道）上开得很慢，如果低于规定的最低时速，是会被处罚的。\n\n1. 处罚依据：根据《深圳经济特区道路交通安全违法行为处罚条例》，驾驶机动车在城市快速干道行驶时，在正常情况下低于规定的最低时速行驶，会被处以五百元罚款 [1]。如果一年内有该行为三次以上，从第三次起每次还会并处暂扣机动车驾驶证三个月 [2]。\n2. 记分说明：需要特别注意的是，上述记分规定（一次记3分）在官方依据中明确针对的是“在高速公路上行驶低于规定最低时速”的情形 [2]。对于在城市快速干道上低于最低时速行驶是否记分，当前提供的官方依据中未明确提及。\n3. 补充说明：作为新手，虽然谨慎驾驶很重要，但在快速路上行驶仍需遵守最低限速规定，以确保整体交通流畅和安全。具体的最低限速数值，需以道路上设置的限速标志、标线为准。\n\n因此，新手在快速路上开得很慢，如果低于了规定的最低时速，就属于违法行为，会面临罚款处罚。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳经济特区内，驾驶机动车在城市快速干道上行驶低于规定的最低时速时会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12576483.html",
+          "publish_date": "2025-12-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.7519565341856149
+        },
+        {
+          "index": 2,
+          "title": "在深圳经济特区内，驾驶机动车在高速公路上行驶时低于规定时速行驶会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12302072.html",
+          "publish_date": "2025-07-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.7425912515256053
+        }
+      ]
+    },
+    {
+      "case_id": "life-0132",
+      "question": "深圳快速路最低速度有没有处罚规定？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《深圳经济特区道路交通安全违法行为处罚条例》第二十一条第一款第二项规定，驾驶机动车在城市快速干道行驶，在正常情况下低于规定的最低时速行驶的，处五百元罚款 [1]。若一年内有上述行为三次以上的，除罚款外，从第三次起每次并处暂扣机动车驾驶证三个月 [2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳经济特区内，驾驶机动车在城市快速干道上行驶低于规定的最低时速时会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12576483.html",
+          "publish_date": "2025-12-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.9026814739226149
+        },
+        {
+          "index": 2,
+          "title": "在深圳经济特区内，驾驶机动车在高速公路上行驶时低于规定时速行驶会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12302072.html",
+          "publish_date": "2025-07-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.8707077929233158
+        }
+      ]
+    },
+    {
+      "case_id": "life-0133",
+      "question": "深圳违停一般罚多少钱？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市现行有效的官方依据，机动车违停罚款金额根据具体路段和情形分档处罚，标准如下：\n\n1. 在立交、隧道、高架桥上（含匝道），或高速路（不含收费站广场）、快速路（不含辅道）上违停的，处500元罚款 [1][2]。\n2. 在公安机关交通管理部门依法划定的交通繁忙路段、施划有道路临时停车收费泊位的路段，以及小区、单位出入口，社会道路消防通道、黄方格、公共汽车站点违停的，处500元罚款 [2]。\n3. 在公安机关交通管理部门发布交通管制措施，明确不得停放、临时停车的路段违停的，处1250元罚款 [2]。\n4. 因违停导致发生交通事故或道路交通拥堵的，处2000元罚款 [2]。\n5. 除上述明确列明的情形外，在其他道路、路段违停的，处200元罚款 [2]。\n\n请注意，上述标准依据《关于继续执行机动车违反停放、临时停车规定分档处罚具体执行标准的通告》（深公交〔2023〕167号）及《深圳市道路交通安全违法行为行政处罚裁量基准》，当前通告有效期至2026年6月30日 [1][2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "关于继续执行机动车违反停放、临时停车规定分档处罚具体执行标准的通告",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/ZWGK/TZGG/GGQT/content/post_10672866.html",
+          "publish_date": "2023-06-28",
+          "effective_date": "2023-07-01",
+          "expire_date": "2026-06-30",
+          "status": "现行",
+          "category": "交通违法判定与处罚/特殊场景违法",
+          "score": 0.8286153248116371
+        },
+        {
+          "index": 2,
+          "title": "关于印发《深圳市道路交通安全违法行为行政处罚裁量基准》的通知",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12134359.html",
+          "publish_date": "2025-04-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/深圳处罚标准",
+          "score": 0.7832091547820345
+        }
+      ]
+    },
+    {
+      "case_id": "life-0134",
+      "question": "临时停车被贴条怎么处罚？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据您提供的信息，在深圳临时停车被贴条（即违反机动车停放、临时停车规定）的处罚，需依据具体情形适用不同规定，核心结论如下：\n\n1. 一般情形下的罚款幅度：根据《深圳经济特区道路交通安全违法行为处罚条例》第十二条，违反规定停放或临时停车的，处二百元以上二千元以下罚款；若在实施道路临时停车收费的路段违法停车，则处五百元以上二千元以下罚款 [1]。\n\n2. 特定禁停区域的加重处理：在机场、口岸、码头、车站等禁停区域违法临时停车的，依据该条例第五十九条，交警会责令立即驶离并依法处罚；若驾驶人不在现场或拒绝立即驶离，可将车辆拖移至指定地点，且拖车不收费 [1]。\n\n3. 上位法的一般规定：根据《中华人民共和国道路交通安全法》第九十三条，对于此类违法行为，可以指出并口头警告令其立即驶离。若驾驶人不在现场或虽在现场但拒绝立即驶离，且妨碍其他车辆、行人通行的，处二十元以上二百元以下罚款，并可拖移车辆 [2]。在深圳经济特区范围内，应优先适用处罚更具体的特区条例 [1]。\n\n4. 超时停放的特殊情况：如果您是在临时停车位超时停放，则适用《深圳市停车场规划建设和机动车停放管理条例》第五十二条，超时一小时以内按两倍收费标准补缴欠款；超时一小时以上，除补缴欠款外，还可按每超时一小时以内五十元的标准处以罚款 [4]。\n\n请注意，具体处罚金额由执法部门根据违法情节、所在路段是否属于交通繁忙路段或收费路段等因素，在法定幅度内裁量。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "source_org": "广东省人民政府门户网站（来源：广东人大网）",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "publish_date": "2024-09-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.7875127890512218
+        },
+        {
+          "index": 2,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7821215245728858
+        },
+        {
+          "index": 4,
+          "title": "深圳市停车场规划建设和机动车停放管理条例",
+          "source_org": "广东省人民政府门户网站（来源：深圳人大网）",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529928.html",
+          "publish_date": "2023-05-05",
+          "effective_date": "2004-01-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.7414259129800269
+        }
+      ]
+    },
+    {
+      "case_id": "life-0135",
+      "question": "路边停车几分钟也算违停吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.3333,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据现行法规，路边停车是否构成违停，并不完全取决于停车时长，而是取决于停车地点和是否妨碍通行。\n\n1. 在允许临时停车的路段，如果驾驶人未离开车辆，且未妨碍其他车辆、行人通行，交警可以指出违法行为并予以口头警告，令其立即驶离，此时通常不直接罚款 [1]。但如果驾驶人不在现场，或虽在现场但拒绝立即驶离，并妨碍了其他车辆、行人通行，则会被处以罚款，并可能被拖移车辆 [1]。\n\n2. 在设置有道路停车位的路段，必须按照规定的时间和车位停放，并启动缴费流程、足额缴纳费用 [2]。如果未按规定停放，即使只停了几分钟，也属于违规停车。\n\n3. 在禁止停车的路段（如设有禁停标志、标线的路段，或交通繁忙路段、机场、口岸、码头、车站等禁停区域），只要违规停放或临时停车，就会被依法处罚 [3]。在这些区域，即使驾驶人未离开车辆且只停片刻，也构成违停。\n\n因此，不能简单认为“停几分钟不算违停”，关键要看停车地点是否允许临时停车或设置有合法停车位，以及停车行为是否妨碍通行。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.6543389608516448
+        },
+        {
+          "index": 2,
+          "title": "深圳市机动车道路临时停放管理办法",
+          "source_org": "深圳市人民政府",
+          "source_url": "https://www.sz.gov.cn/attachment/1/1699/1699044/12339289.pdf",
+          "publish_date": "2024-05-13",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/停车与临时停放",
+          "score": 0.6510515994994541
+        },
+        {
+          "index": 3,
+          "title": "关于继续执行机动车违反停放、临时停车规定分档处罚具体执行标准的通告",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/ZWGK/TZGG/GGQT/content/post_10672866.html",
+          "publish_date": "2023-06-28",
+          "effective_date": "2023-07-01",
+          "expire_date": "2026-06-30",
+          "status": "现行",
+          "category": "交通违法判定与处罚/特殊场景违法",
+          "score": 0.6402799466033706
+        }
+      ]
+    },
+    {
+      "case_id": "life-0136",
+      "question": "深圳违法停车分档处罚是什么意思？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市公安局交通警察局发布的《关于继续执行机动车违反停放、临时停车规定分档处罚具体执行标准的通告》，深圳对违规停车实施分档处罚，是指根据违停地点、路段的不同，处以不同金额的罚款。具体标准如下：\n\n1. 在立交、隧道、高架桥上（含匝道），以及高速路（不含收费站广场）、快速路（不含辅道）上违规停车的，处500元罚款 [1]。\n2. 在公安机关交通管理部门发布交通管制措施，明确不得停放、临时停车的路段违规停车的，处1250元罚款 [2]。\n3. 除上述两类情形外，在其他道路、路段违规停车的，处200元罚款 [1][2]。\n4. 如果同时符合两种及以上情形的，按照“就高不就低”的原则处罚 [1]。\n5. 对确有证据证明属于首辆违规停放车辆并引发其他车辆效仿的，在分档处罚幅度内加倍处罚 [1]。\n\n该分档处罚执行标准的有效期为2023年7月1日至2026年6月30日 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "关于继续执行机动车违反停放、临时停车规定分档处罚具体执行标准的通告",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/ZWGK/TZGG/GGQT/content/post_10672866.html",
+          "publish_date": "2023-06-28",
+          "effective_date": "2023-07-01",
+          "expire_date": "2026-06-30",
+          "status": "现行",
+          "category": "交通违法判定与处罚/特殊场景违法",
+          "score": 0.8672894364952931
+        },
+        {
+          "index": 2,
+          "title": "关于印发《深圳市道路交通安全违法行为行政处罚裁量基准》的通知",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12134359.html",
+          "publish_date": "2025-04-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/深圳处罚标准",
+          "score": 0.7292604244919368
+        }
+      ]
+    },
+    {
+      "case_id": "life-0137",
+      "question": "机动车道路临时停放有什么管理办法？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.3333,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据深圳市现行规定，机动车道路临时停放的管理主要依据《深圳市机动车道路临时停放管理办法》和《深圳市停车场规划建设和机动车停放管理条例》。核心管理要求如下：\n\n1. 适用范围：道路临时停放管理适用于在供公众出行且已纳入市政设施管理的道路红线范围内设置的停车位、收费设备及标志标线等设施。允许临时停放的机动车包括微型、小型、中型客车及微型、轻型货车，其他机动车另行规定 [1]。\n\n2. 停放规则：在道路临时停放路段停放车辆时，驾驶员应当在划定的停车位内按照道路顺行方向停车，并按照实际占用的停车位数缴纳停车位使用费 [2]。\n\n3. 收费规定：在临时停放路段收费时间内停放的，应当缴纳停车位使用费。收费可采取计时累进费率方式，每次交费停放时间最长不得超过两小时。收费标准由市市场监管部门根据地理位置、停车需求和时间长短等情况确定，可高于其他经营性停车场 [2]。\n\n4. 设置与公告：市公安交管部门在道路临时停车位使用、变更前，应将设置地点、停车种类、收费时间、收费方式、费率等事项进行公告，并在该路段设置明显标牌。若因大型活动等特殊情况需临时调整，应将调整情况以显著标志告知 [2]。\n\n5. 方案编制：市交通运输部门应会同相关部门编制道路临时停放方案，方案需遵循不影响道路交通安全畅通、该区域缺少机动车停放场所、方便市民停车等原则，且方案草案公告期不得少于三十日 [2]。\n\n请注意，具体停放行为还需遵守现场交通标志、标线及交警指挥。上述依据的《深圳市机动车道路临时停放管理办法》于2024年5月13日修正，自2018年5月1日起施行 [1]；《深圳市停车场规划建设和机动车停放管理条例》自2004年1月1日起施行 [2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "深圳市机动车道路临时停放管理办法",
+          "source_org": "深圳市人民政府",
+          "source_url": "https://www.sz.gov.cn/attachment/1/1699/1699044/12339289.pdf",
+          "publish_date": "2024-05-13",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/停车与临时停放",
+          "score": 0.8773956343890517
+        },
+        {
+          "index": 2,
+          "title": "深圳市停车场规划建设和机动车停放管理条例",
+          "source_org": "广东省人民政府门户网站（来源：深圳人大网）",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529928.html",
+          "publish_date": "2023-05-05",
+          "effective_date": "2004-01-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.7979821687760762
+        }
+      ]
+    },
+    {
+      "case_id": "life-0138",
+      "question": "进了直行车道后左转会被处罚吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《深圳经济特区道路交通安全违法行为处罚条例》第十四条第一款规定，进入导向车道后不按照规定方向行驶的，处三百元罚款 [1]。同时，《中华人民共和国道路交通安全法实施条例》第五十一条第一项也规定，机动车通过有交通信号灯控制的交叉路口，在划有导向车道的路口，应按所需行进方向驶入导向车道 [4]。\n\n因此，您进入直行导向车道后左转，属于不按规定方向行驶的违法行为，会被处以三百元罚款。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11394968.html",
+          "publish_date": "2024-06-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/特殊场景违法",
+          "score": 0.7597153329731399
+        },
+        {
+          "index": 4,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.6368410579024191
+        }
+      ]
+    },
+    {
+      "case_id": "life-0139",
+      "question": "导向车道走错了怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "在深圳，如果您驾驶机动车进入导向车道后走错了，即未按所需行进方向行驶，属于交通违法行为。\n\n根据《深圳经济特区道路交通安全违法行为处罚条例》第十四条第一款规定，进入导向车道后变更车道或者不按照规定方向行驶的，处三百元罚款 [1][3]。\n\n需要特别提醒的是，即使走错了导向车道，也应按当前车道指示方向继续行驶，到前方允许掉头或转弯的位置再调整路线，切勿在导向车道内强行变更车道，否则同样会因“进入导向车道后变更车道”被处以三百元罚款 [1][3]。同时，深圳已启用多套交通技术监控设备，专门抓拍此类违法行为，例如宝安区金湾大道、洲石路等多个路口均设有电子抓拍 [2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11394968.html",
+          "publish_date": "2024-06-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/特殊场景违法",
+          "score": 0.8667100213029292
+        },
+        {
+          "index": 2,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "publish_date": "2026-04-22",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/电子抓拍与取证",
+          "score": 0.7718188353566064
+        },
+        {
+          "index": 3,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "source_org": "广东省人民政府门户网站（来源：广东人大网）",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "publish_date": "2024-09-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.7129408115854444
+        }
+      ]
+    },
+    {
+      "case_id": "life-0140",
+      "question": "不按照导向车道方向行驶会罚吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "会。根据《深圳经济特区道路交通安全违法行为处罚条例》第十四条第一款规定，进入导向车道后不按照规定方向行驶的，处三百元罚款 [1][3]。目前深圳已启用多套交通技术监控设备，专门对此类违法行为进行抓拍 [2][4]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我驾驶机动车进入导向车道后，不按照规定方向行驶会被交警处罚吗？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11394968.html",
+          "publish_date": "2024-06-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/特殊场景违法",
+          "score": 0.9234965555226665
+        },
+        {
+          "index": 2,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "publish_date": "2026-03-05",
+          "effective_date": "2026-03-05",
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/电子抓拍与取证",
+          "score": 0.8783427707564795
+        },
+        {
+          "index": 3,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "source_org": "广东省人民政府门户网站（来源：广东人大网）",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "publish_date": "2024-09-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.8636333558263544
+        },
+        {
+          "index": 4,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "publish_date": "2026-04-22",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/电子抓拍与取证",
+          "score": 0.8612504103721147
+        }
+      ]
+    },
+    {
+      "case_id": "life-0141",
+      "question": "车道减少路段不交替通行会被罚吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "在深圳经济特区内，驾驶机动车在车道减少的路段未按规定依次交替通行的，会被处罚。\n\n根据《深圳经济特区道路交通安全违法行为处罚条例》第十四条第四款规定，在车道减少的路口、路段，未按照规定依次交替通行的，处三百元罚款 [1][3]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳经济特区内，驾驶机动车在车道减少的路段未交替通行会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12521124.html",
+          "publish_date": "2025-11-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.9518742674366423
+        },
+        {
+          "index": 3,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "source_org": "广东省人民政府门户网站（来源：广东人大网）",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "publish_date": "2024-09-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.8394497828336553
+        }
+      ]
+    },
+    {
+      "case_id": "life-0142",
+      "question": "加塞没有按交替通行走算违法吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据您提供的信息，“加塞”行为本身在现行法规中并非一个独立的法律术语，但若该行为发生在车道减少的路段、路口，且未按规定依次交替通行，则构成违法。\n\n具体依据如下：\n\n1. 根据《中华人民共和国道路交通安全法》第四十五条，在车道减少的路段、路口，遇到停车排队等候或者缓慢行驶时，机动车应当依次交替通行 [2]。\n2. 在深圳经济特区内，根据《深圳经济特区道路交通安全违法行为处罚条例》第十四条第四款，驾驶机动车在车道减少的路口、路段，未按照规定依次交替通行的，处三百元罚款 [1][4]。\n3. 在广东省其他地区，根据《广东省道路交通安全条例》第五十七条，违反依次交替通行规定的，责令改正，处警告或者一百元罚款 [3]。\n\n因此，在车道减少的路段、路口，不按交替通行规则“加塞”属于违法行为。但需注意，该违法行为的认定以“车道减少的路口、路段”且“遇有停车排队等候或缓慢行驶”为前提条件，并非所有“加塞”都直接适用交替通行规则，具体仍需服从现场交通标志标线和交警指挥。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳经济特区内，驾驶机动车在车道减少的路段未交替通行会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12521124.html",
+          "publish_date": "2025-11-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.9050020824439853
+        },
+        {
+          "index": 2,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.8332557697863896
+        },
+        {
+          "index": 3,
+          "title": "广东省道路交通安全条例",
+          "source_org": "广东省交通运输厅（来源：广东省人民代表大会常务委员会）",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "publish_date": "2023-01-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/广东地方性法规",
+          "score": 0.8044874647456358
+        },
+        {
+          "index": 4,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "source_org": "广东省人民政府门户网站（来源：广东人大网）",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "publish_date": "2024-09-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.7890989410574483
+        }
+      ]
+    },
+    {
+      "case_id": "life-0143",
+      "question": "深圳车道变少时应该怎么通行？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "在深圳经济特区内，驾驶机动车遇到车道减少的路口或路段时，应当依次交替通行。未按照规定依次交替通行的，会被处以三百元罚款 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳经济特区内，驾驶机动车在车道减少的路段未交替通行会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12521124.html",
+          "publish_date": "2025-11-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.8910693881680882
+        }
+      ]
+    },
+    {
+      "case_id": "life-0144",
+      "question": "车窗贴防爆膜上路会被处罚吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《深圳经济特区道路交通安全违法行为处罚条例》（2019年修正）第十六条规定，道路行驶的机动车违反规定粘贴防爆膜、遮阳膜，影响道路交通安全驾驶和安全检查的，会被责令改正，并处三百元罚款 [1][2]。因此，车窗贴防爆膜上路是否会被处罚，关键在于粘贴的防爆膜是否“影响道路交通安全驾驶和安全检查”。如果所贴防爆膜不符合规定（例如透光率过低、镜面反光等），影响了安全驾驶或交警检查，就属于违法行为，会面临上述处罚。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我的机动车粘贴了防爆膜上路行驶会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12046582.html",
+          "publish_date": "2025-02-28",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.910365920524486
+        },
+        {
+          "index": 2,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "source_org": "广东省人民政府门户网站（来源：广东人大网）",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "publish_date": "2024-09-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.8488250134495589
+        }
+      ]
+    },
+    {
+      "case_id": "life-0145",
+      "question": "汽车贴膜太深深圳交警会查吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《深圳经济特区道路交通安全违法行为处罚条例》（2019年修正）第十六条规定，道路行驶的机动车违反规定粘贴防爆膜、遮阳膜影响道路交通安全驾驶和安全检查的，责令改正，处三百元罚款。[1][4]\n\n因此，如果您的汽车贴膜颜色过深，达到了影响安全驾驶（如视线受阻）或妨碍安全检查（如无法看清车内情况）的程度，深圳交警会依法进行查处。具体是否构成“影响”，需由现场执法交警根据实际情况和相关技术标准进行认定。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我的机动车粘贴了防爆膜上路行驶会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12046582.html",
+          "publish_date": "2025-02-28",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.8682917122526831
+        },
+        {
+          "index": 4,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "source_org": "广东省人民政府门户网站（来源：广东人大网）",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "publish_date": "2024-09-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.6424140923083832
+        }
+      ]
+    },
+    {
+      "case_id": "life-0146",
+      "question": "驾驶证清分期前打单后过期缴费，记分算哪一期？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《道路交通安全违法行为记分管理办法》第十五条规定，机动车驾驶人在一个记分周期期限届满，累积记分未满12分的，该记分周期内的记分予以清除；但如果有罚款逾期未缴纳的，该记分周期内尚未缴纳罚款的交通违法行为记分分值转入下一记分周期 [1][2]。因此，您在清分期前打单但逾期至清分期后才缴费，该笔记分会转入下一记分周期。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我在驾驶证清分期前处理一宗需要扣2分罚300元的交通违法，但我打单后忘记缴费，直到清分期后才缴纳罚款，请问这个记分是计入前一周期还是下一周期？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12621554.html",
+          "publish_date": "2026-01-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.7839900855843759
+        },
+        {
+          "index": 2,
+          "title": "道路交通安全违法行为记分管理办法",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712880.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.691685438883549
+        }
+      ]
+    },
+    {
+      "case_id": "life-0147",
+      "question": "扣分罚款什么时候计入驾驶证周期？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行法规，交通违法记分计入哪个驾驶证记分周期，主要取决于罚款是否在记分周期结束前缴纳。\n\n具体规则如下：\n\n1. 如果在一个记分周期内，累计记分未满12分，且罚款已经缴纳，该记分周期内的记分将被清除，不会转入下一周期 [2][3]。\n2. 如果在一个记分周期内，累计记分虽未满12分，但有罚款逾期未缴纳，那么这笔未缴款违法所对应的记分，将转入下一个记分周期 [1][2][3]。\n\n结合您提到的“打单后忘记缴费，直到清分期后才缴纳罚款”的情况，由于罚款是在记分周期结束后才缴纳的，属于逾期未缴纳，因此该笔2分的记分将转入下一个记分周期 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我在驾驶证清分期前处理一宗需要扣2分罚300元的交通违法，但我打单后忘记缴费，直到清分期后才缴纳罚款，请问这个记分是计入前一周期还是下一周期？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12621554.html",
+          "publish_date": "2026-01-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.7517766681188484
+        },
+        {
+          "index": 2,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.6547479844272204
+        },
+        {
+          "index": 3,
+          "title": "道路交通安全违法行为记分管理办法",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712880.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.6430844111891625
+        }
+      ]
+    },
+    {
+      "case_id": "life-0148",
+      "question": "清分期后才交罚款会影响下一周期吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《道路交通安全违法行为记分管理办法》第十五条规定，机动车驾驶人在一个记分周期期限届满，累积记分未满12分，但有罚款逾期未缴纳的，该记分周期内尚未缴纳罚款的交通违法行为记分分值转入下一记分周期 [1][2]。因此，您在清分期后才缴纳罚款，该笔记分会转入下一记分周期。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我在驾驶证清分期前处理一宗需要扣2分罚300元的交通违法，但我打单后忘记缴费，直到清分期后才缴纳罚款，请问这个记分是计入前一周期还是下一周期？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12621554.html",
+          "publish_date": "2026-01-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.8184610306882035
+        },
+        {
+          "index": 2,
+          "title": "道路交通安全违法行为记分管理办法",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712880.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.7060331526470445
+        }
+      ]
+    },
+    {
+      "case_id": "life-0149",
+      "question": "道路交通违法记分依据是什么？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.75,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "道路交通违法记分的直接依据是《道路交通安全违法行为记分管理办法》（公安部令第163号），该办法根据《中华人民共和国道路交通安全法》及其实施条例制定。[1]\n\n具体来说，记分制度的核心规定如下：\n\n1. 公安机关交通管理部门对机动车驾驶人的交通违法行为，除依法给予行政处罚外，实行累积记分制度。[1]\n2. 记分周期为12个月。在一个记分周期内记分达到12分的，由公安机关交通管理部门扣留其机动车驾驶证，驾驶人需按规定参加学习和考试。[2]\n3. 应当给予记分的道路交通安全违法行为及其分值，由国务院公安部门根据危害程度规定。[2] 现行记分分值根据交通违法行为的严重程度，分为12分、9分、6分、3分、1分五个档次。[1]\n4. 公安机关交通管理部门在作出行政处罚决定的同时予以记分，并在处罚前告知拟作出的行政处罚决定和记分分值。[1]\n\n该办法自2022年4月1日起施行，现行有效。[1]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通安全违法行为记分管理办法",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712880.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8276496480812063
+        },
+        {
+          "index": 2,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7809704103568919
+        }
+      ]
+    },
+    {
+      "case_id": "life-0150",
+      "question": "办车管业务提示违法未处理但查不到怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "针对您办理车管业务时提示“违法未处理”但查询不到具体记录的情况，根据深圳市公安局交通警察局的官方办事指引，建议您按以下步骤处理：\n\n1. 携带本人身份证、机动车行驶证和驾驶证，前往深圳市车管所业务窗口或各辖区交警大队的违法处理窗口，申请进行“状态重算”，以更新机动车或驾驶证的状态。[3]\n2. 您也可以致电“深圳交警”热线0755-83333333，咨询交通违法业务，由后台协助更新系统状态。[3]\n\n需要说明的是，根据相关规定，交通技术监控设备记录的违法行为信息在录入系统后，公安机关交通管理部门会向社会提供查询并通知当事人。[1][2] 您遇到的情况可能属于系统状态未及时同步，通过上述官方渠道处理即可解决。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通安全违法行为处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712868.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2009-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.7170941236228449
+        },
+        {
+          "index": 2,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "source_org": "广东省人民政府门户网站（来源：广东人大网）",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "publish_date": "2024-09-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.6811118544957314
+        },
+        {
+          "index": 3,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "publish_date": "2025-05-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.6519970668571273
+        }
+      ]
+    }
+  ]
+}

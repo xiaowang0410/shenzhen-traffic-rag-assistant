@@ -1,0 +1,39 @@
+{
+  "polling_plan": [
+    {
+      "source_id": "szga_traffic_regulations",
+      "interval_hours": 2,
+      "purpose": "发现正式交通管理文件、通告、办法更新"
+    },
+    {
+      "source_id": "szga_policy_interpretations",
+      "interval_hours": 4,
+      "purpose": "发现政策解读和执行口径更新"
+    },
+    {
+      "source_id": "szga_public_notices",
+      "interval_hours": 2,
+      "purpose": "发现限行、货车、公交专用道、临时交通组织、电子警察等通知公告更新"
+    },
+    {
+      "source_id": "szjj_consultation",
+      "interval_hours": 4,
+      "purpose": "发现征求意见稿和拟调整规则"
+    },
+    {
+      "source_id": "szjj_knowledge_base",
+      "interval_hours": 12,
+      "purpose": "发现办事问答和业务知识更新"
+    },
+    {
+      "source_id": "szjj_cases",
+      "interval_hours": 12,
+      "purpose": "发现典型案例和风险解释素材"
+    },
+    {
+      "source_id": "sz_gazette",
+      "interval_hours": 24,
+      "purpose": "做正式发布与归档校验"
+    }
+  ]
+}

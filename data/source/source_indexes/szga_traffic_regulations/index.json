@@ -1,0 +1,44 @@
+{
+  "source_id": "szga_traffic_regulations",
+  "source_name": "深圳公安交通管理政策法规列表",
+  "source_org": "深圳市公安局",
+  "index_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/",
+  "fetched_at": "2026-04-29T10:19:39.450795",
+  "page_hash": "93b29d5db2ab36ed5697c224237dd08c59d85a1c8e74a580bd552abc31b83ffe",
+  "item_count": 3,
+  "new_item_count": 0,
+  "dropped_from_snapshot_count": 11,
+  "items": [
+    {
+      "title": "关于对电动自行车等非机动车实施通行管理措施的通告",
+      "url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12694656.html",
+      "publish_date": "2026-03-20",
+      "summary": null,
+      "fingerprint": "bdaa159325460479",
+      "source_id": "szga_traffic_regulations",
+      "source_name": "深圳公安交通管理政策法规列表",
+      "source_org": "深圳市公安局"
+    },
+    {
+      "title": "深圳市公安局交通管理局智能网联汽车登记办法",
+      "url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12649137.html",
+      "publish_date": "2026-03-20",
+      "summary": null,
+      "fingerprint": "e607f88677d47ebe",
+      "source_id": "szga_traffic_regulations",
+      "source_name": "深圳公安交通管理政策法规列表",
+      "source_org": "深圳市公安局"
+    },
+    {
+      "title": "公安部推出六项公安交管“一网通办”新措施公安交管网办业务将增至41项，预计每年惠及上亿办事群众",
+      "url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12588255.html",
+      "publish_date": "2026-02-14",
+      "summary": null,
+      "fingerprint": "0d95cb2a33c93e98",
+      "source_id": "szga_traffic_regulations",
+      "source_name": "深圳公安交通管理政策法规列表",
+      "source_org": "深圳市公安局"
+    }
+  ],
+  "fetch_method": "curl"
+}

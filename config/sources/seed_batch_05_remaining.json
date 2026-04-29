@@ -1,0 +1,77 @@
+{
+  "batch_name": "seed_batch_05_remaining",
+  "documents": [
+    {
+      "title": "电动自行车“任性”闯红灯！撞了，伤不起……",
+      "source_code": "szjj",
+      "source_org": "深圳市公安局交通警察局",
+      "source_url": "https://szjj.sz.gov.cn/JTAQ/DXAL/content/post_11652983.html",
+      "publish_date": "2024-10-21",
+      "effective_date": null,
+      "expire_date": null,
+      "status": "现行",
+      "category": "典型事故案例",
+      "subcategory": "违法诱因事故",
+      "tags": [
+        "电动自行车",
+        "闯红灯",
+        "头盔",
+        "路口碰撞"
+      ]
+    },
+    {
+      "title": "有它，不惧晴天or雨天？当心被“拿捏”！",
+      "source_code": "szjj",
+      "source_org": "深圳市公安局交通警察局",
+      "source_url": "https://szjj.sz.gov.cn/JTAQ/DXAL/content/post_11562151.html",
+      "publish_date": "2024-09-19",
+      "effective_date": null,
+      "expire_date": null,
+      "status": "现行",
+      "category": "典型事故案例",
+      "subcategory": "违法诱因事故",
+      "tags": [
+        "拖鞋驾车",
+        "操作失误",
+        "行车安全",
+        "事故案例"
+      ]
+    },
+    {
+      "title": "当随意开车门碰上电动车随意通行，意外产生…...",
+      "source_code": "szjj",
+      "source_org": "深圳市公安局交通警察局",
+      "source_url": "https://szjj.sz.gov.cn/JTAQ/DXAL/content/post_11450973.html",
+      "publish_date": "2024-03-18",
+      "effective_date": null,
+      "expire_date": null,
+      "status": "现行",
+      "category": "典型事故案例",
+      "subcategory": "违法诱因事故",
+      "tags": [
+        "开门杀",
+        "电动自行车",
+        "停车下客",
+        "荷氏开门法"
+      ]
+    },
+    {
+      "title": "酒醒≠人醒！“隔夜醉”后，司机开车撞树！",
+      "source_code": "szjj",
+      "source_org": "深圳市公安局交通警察局",
+      "source_url": "https://szjj.sz.gov.cn/JTAQ/DXAL/content/post_11274127.html",
+      "publish_date": "2024-03-04",
+      "effective_date": null,
+      "expire_date": null,
+      "status": "现行",
+      "category": "典型事故案例",
+      "subcategory": "违法诱因事故",
+      "tags": [
+        "隔夜醉",
+        "酒驾",
+        "单方事故",
+        "危险驾驶"
+      ]
+    }
+  ]
+}

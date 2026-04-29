@@ -1,0 +1,29 @@
+# Editor / IDE
+.idea/
+.vscode/
+*.iml
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local environments
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.egg-info/
+
+# Temporary crawl/probe artifacts
+data/source/_staging/
+data/source/_tmp*
+
+# Ad-hoc backup files
+*.bak
+
+# Generated vector stores and runtime logs
+data/rag/vector_db/
+KnowledgeBase/vector_db/
+data/rag/retrieval_logs/*.jsonl
+data/runtime_logs/

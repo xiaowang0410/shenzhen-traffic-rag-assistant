@@ -1,0 +1,1161 @@
+{
+  "summary": {
+    "total_cases": 25,
+    "answer_scored_cases": 16,
+    "out_of_scope_cases": 9,
+    "top_k": 5,
+    "use_vector": true,
+    "use_rerank": true,
+    "workers": 25,
+    "answer_pass_rate": 0.8125,
+    "source_correct_rate": 1.0,
+    "avg_term_coverage": 0.6302,
+    "avg_source_group_coverage": 1.0,
+    "out_of_scope_accuracy": 0.8889,
+    "elapsed_seconds": 46.803,
+    "avg_latency_seconds": 1.872
+  },
+  "results": [
+    {
+      "case_id": "life-0251",
+      "question": "线下处理违章应该去哪个交警大队？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据您提供的信息，您可以选择就近的交警大队处理交通违法。具体处理地址和办公时间，可参考深圳市公安局交通管理局公布的各大队服务厅信息 [2]。\n\n1. 各大队服务厅均可处理交通违法业务；各中队服务厅仅处理非现场交通违法业务 [2]。\n2. 各违法处理点的统一咨询电话为：0755-83333333 [2]。\n3. 当前日期为2026年4月29日（星期三），属于工作日。根据规定，各服务厅在工作日正常办公，具体办公时间需以您前往的具体大队服务厅公布的时间为准（例如深汕大队工作时间为9:00-12:00，14:00-18:00）[2]。\n4. 请注意，如果周末工作时间遇到法定节假日，办公时间会按全国统一调整安排 [2]。由于当前日期为工作日，此条暂不适用。\n\n建议您在前往办理前，先通过统一咨询电话确认具体服务厅的地址和当前办公状态。",
+      "sources": [
+        {
+          "index": 2,
+          "title": "各区交警大队交通违法处理地址查询",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "publish_date": "2025-11-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/办事入口与材料",
+          "score": 0.6430705005770673
+        }
+      ]
+    },
+    {
+      "case_id": "life-0252",
+      "question": "举报严重交通违法有奖励吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市现行有效的《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》（2024年1月15日生效，2029年1月14日失效），举报严重交通违法行为经查证属实并符合规定条件的，可以获得奖励 [1]。\n\n具体奖励标准如下：\n\n1. 举报伪造、故意制造交通事故进行敲诈勒索，在道路上追逐竞驶，伪造、故意制造交通事故骗取保险赔偿，从事校车业务或旅客运输严重超员涉嫌危险驾驶，以及未经批准从事道路危险品运输等行为，若达到追究刑事责任程度，每宗奖励3000元；若仅作出行政处罚，每宗奖励1000元。同一举报人每年奖励金累计不超过10000元 [1]。\n2. 举报伪造、变造或使用伪造、变造的汽车类机动车号牌、登记证书、行驶证，每宗奖励3000元，同一举报人每年奖励金累计不超过10000元 [1]。\n3. 举报驾驶拼装或已达报废标准的汽车上道路行驶，拼装或出售拼装、报废汽车，故意遮挡或不安装悬挂机动车号牌，以及悬挂其他车辆号牌上路行驶，每宗奖励2000元，同一举报人每年奖励金累计不超过10000元 [1]。\n4. 举报违反驾驶证申领规定应注销而未注销且仍驾驶机动车，买卖驾驶证记分，以及重型货车（六轴车）超载、“冲禁令”、改装等违法行为，每宗奖励1000元，同一举报人每年奖励金累计不超过5000元 [1]。\n\n举报人可以通过拨打0755-83333333等途径进行举报 [1]。奖励发放需满足举报线索事先未被交警部门掌握、查证属实并已作出行政处罚或采取刑事强制措施等条件 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "publish_date": "2024-01-23",
+          "effective_date": "2024-01-15",
+          "expire_date": "2029-01-14",
+          "status": "现行",
+          "category": "交管政务与便民规则/举报规则",
+          "score": 0.9533125927314261
+        }
+      ]
+    },
+    {
+      "case_id": "life-0253",
+      "question": "深圳交通违法举报奖励怎么申请？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.8,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市公安局发布的《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》，申请交通违法举报奖励需遵循以下流程和标准：\n\n1.  **举报途径**：公民可通过公开或匿名方式举报。主要途径为拨打举报电话：0755-83333333 [1]。\n\n2.  **奖励标准**：奖励金额根据举报线索查实的违法行为类型和处罚结果确定，具体标准如下：\n    *   举报伪造交通事故敲诈勒索、追逐竞驶、骗取保险赔偿、校车或旅客运输严重超员涉嫌危险驾驶、未经批准运输危险品等行为，达到追究刑事责任程度的，每宗奖励3000元；仅作出行政处罚的，每宗奖励1000元。同一举报人每年奖励金累计不超过10000元 [1]。\n    *   举报伪造、变造或使用伪造、变造的汽车类机动车号牌、登记证书、行驶证的，每宗奖励3000元。同一举报人每年奖励金累计不超过10000元 [1]。\n    *   举报驾驶拼装或已达报废标准的汽车上路、拼装或出售此类汽车、故意遮挡或不安装号牌、悬挂其他车辆号牌上路行驶的，每宗奖励2000元。同一举报人每年奖励金累计不超过10000元 [1]。\n    *   举报应注销驾驶证而未申请、身体条件不适合仍驾驶机动车、买卖驾驶证记分、重型货车（六轴车）超载或“冲禁令”或改装等行为的，每宗奖励1000元。同一举报人每年奖励金累计不超过5000元 [1]。\n\n3.  **适用对象与解释**：外国人、无国籍人举报同样适用本办法。协助交警抓获现行严重交通违法犯罪嫌疑人的公民，也参照本办法给予奖励。本办法由深圳市公安局交通警察局负责解释 [1]。\n\n4.  **时效**：本办法自2024年1月15日起施行，有效期5年。此前发布的《深圳市公安局道路交通安全违法行为举报奖励实施办法》（深公规〔2019〕2号）等文件同时废止。本办法实施后受理的举报线索按新标准执行 [1]。\n\n请注意，举报奖励的发放以公安交警部门调查属实并符合奖励条件为前提。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "publish_date": "2024-01-23",
+          "effective_date": "2024-01-15",
+          "expire_date": "2029-01-14",
+          "status": "现行",
+          "category": "交管政务与便民规则/举报规则",
+          "score": 0.8870297677645352
+        }
+      ]
+    },
+    {
+      "case_id": "life-0254",
+      "question": "哪些交通违法举报可以拿奖励？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》（2024年1月15日生效，2029年1月14日失效），举报下列交通违法行为经查证属实并符合奖励条件的，可获得相应奖励 [1]：\n\n1. 达到追究刑事责任程度的，按每宗3000元奖励；仅行政处罚的按每宗1000元奖励。同一举报人每年累计不超过10000元。具体行为包括：伪造、故意制造交通事故进行敲诈勒索；在道路上追逐竞驶；伪造、故意制造交通事故骗取保险赔偿；从事校车业务或旅客运输严重超员涉嫌危险驾驶；未经批准从事道路危险品运输 [1]。\n2. 伪造、变造或使用伪造、变造的汽车类机动车号牌、登记证书、行驶证的，按每宗3000元奖励，每年累计不超过10000元 [1]。\n3. 驾驶拼装或已达报废标准的汽车上路；拼装汽车或出售拼装、报废汽车；故意遮挡或不安装、悬挂机动车号牌；悬挂其他车辆号牌上路行驶的，按每宗2000元奖励，每年累计不超过10000元 [1]。\n4. 依法应注销驾驶证而未申请且仍驾驶机动车；身体条件不适合驾驶机动车仍驾驶；买卖驾驶证记分；重型货车（六轴车）超载、“冲禁令”、改装的，按每宗1000元奖励，每年累计不超过5000元 [1]。\n5. 客运车辆在高速公路上下客；重、中型自卸货车、自卸半挂车（泥头车）严重超载的，按每宗500元奖励，每年累计不超过3000元 [1]。\n6. 饮酒后驾驶机动车在公路、城市道路行驶，达到追究刑事责任程度的按每宗500元奖励，仅行政处罚的按每宗300元奖励，每年累计不超过3000元 [1]。\n7. 长期违法停放且3个检验周期以上未进行安全技术检验的机动车；驾驶改变、加装动力装置的机动车上道路行驶的，按每宗100元奖励，每月奖励不超过500元 [1]。\n8. 重、中型自卸货车、自卸半挂车（泥头车）逆行、冲红灯、“冲禁令”（需提供视频证据）的，按每宗100元奖励，每月奖励不超过500元 [1]。\n9. 发现行人进入高快速路及城市干道后报警，经查实每宗奖励50元，每月不超过500元；若在现场劝离或协助安全防护，发生在城市道路行车道坐卧的每宗奖励1000元，每月不超过2000元；发生在高速公路、快速干道行车道行走坐卧的，白天（7:00-19:00）每宗奖励3000元，夜间（19:00-次日7:00）每宗奖励5000元，每月不超过5000元 [1]。\n\n请注意，举报需满足实名或可验证身份、线索未被交警掌握且查证属实并已作出处罚等条件，奖励方可发放 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "publish_date": "2024-01-23",
+          "effective_date": "2024-01-15",
+          "expire_date": "2029-01-14",
+          "status": "现行",
+          "category": "交管政务与便民规则/举报规则",
+          "score": 0.8994427774392925
+        }
+      ]
+    },
+    {
+      "case_id": "life-0255",
+      "question": "匿名举报交通违法能不能奖励？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的规定，匿名举报在满足特定条件时可以获得奖励。\n\n具体来说，举报奖励的条件之一是“实名举报或者虽为匿名举报但可以验证举报人身份的”[1]。这意味着，如果您选择匿名举报，但举报系统或方式能够验证您的身份（例如通过注册账号、预留联系方式等），且举报线索经查证属实并符合其他奖励条件，您依然有资格获得奖励。如果完全无法验证举报人身份，则可能无法获得奖励。\n\n因此，匿名举报能否获得奖励，关键在于举报渠道是否支持在匿名状态下验证您的身份。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "publish_date": "2024-01-23",
+          "effective_date": "2024-01-15",
+          "expire_date": "2029-01-14",
+          "status": "现行",
+          "category": "交管政务与便民规则/举报规则",
+          "score": 0.9012499227572714
+        }
+      ]
+    },
+    {
+      "case_id": "life-0256",
+      "question": "举报线索需要包含哪些信息？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.4,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》第六条的规定，举报的线索应当包含交通违法行为内容、车型、车牌号码和时间、地点等具体信息。[1]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "深圳市公安局关于印发《深圳市公安局严重道路交通安全违法行为举报奖励实施办法》的通知",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/ZT/ZCJZTSPT/content/post_11529066.html",
+          "publish_date": "2024-01-23",
+          "effective_date": "2024-01-15",
+          "expire_date": "2029-01-14",
+          "status": "现行",
+          "category": "交管政务与便民规则/举报规则",
+          "score": 0.9187094407016441
+        }
+      ]
+    },
+    {
+      "case_id": "life-0257",
+      "question": "交通罚款逾期不交会怎样？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行法规，交通罚款逾期不交会产生以下后果：\n\n1. 加处罚款：到期不缴纳罚款的，每日按罚款数额的百分之三加处罚款，但加处罚款总额不得超出原罚款数额 [1][2][3][4]。\n2. 申请法院强制执行：作出处罚决定的公安机关交通管理部门可以申请人民法院强制执行 [1][2][3][4]。\n\n此外，根据《中华人民共和国道路交通安全法》第一百零八条，当事人应当自收到罚款的行政处罚决定书之日起十五日内缴纳罚款 [2]。请务必在期限内处理，避免产生额外费用和法律后果。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通安全违法行为处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712868.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2009-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.7967392378397674
+        },
+        {
+          "index": 2,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7816742721503501
+        },
+        {
+          "index": 3,
+          "title": "当事人逾期不履行行政处罚决定的，作出行政处罚决定的公安机关交通部门会采取哪些措施？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10334941.html",
+          "publish_date": "2022-12-12",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/执法规范",
+          "score": 0.7636689866845201
+        },
+        {
+          "index": 4,
+          "title": "中华人民共和国行政处罚法",
+          "source_org": "全国人民代表大会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8080817703add20177373df6a43e33&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E6%B3%95",
+          "publish_date": "2021-01-22",
+          "effective_date": "2021-07-15",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7588039689772534
+        }
+      ]
+    },
+    {
+      "case_id": "life-0258",
+      "question": "不履行交通行政处罚决定会有什么后果？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行法规，不履行交通行政处罚决定会产生以下后果：\n\n1. 加处罚款：到期不缴纳罚款的，作出处罚决定的公安机关交通管理部门可以每日按罚款数额的百分之三加处罚款，但加处罚款的总额不得超过原罚款数额。[1][2][3][4]\n2. 申请法院强制执行：公安机关交通管理部门可以依法申请人民法院强制执行。[1][2][3][4]\n\n此外，对于道路交通违法行为人，若无正当理由逾期未到公安机关交通管理部门接受处理，还可能面临吊销机动车驾驶证的处罚。[3]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通安全违法行为处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712868.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2009-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8524747462551435
+        },
+        {
+          "index": 2,
+          "title": "中华人民共和国行政处罚法",
+          "source_org": "全国人民代表大会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8080817703add20177373df6a43e33&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E6%B3%95",
+          "publish_date": "2021-01-22",
+          "effective_date": "2021-07-15",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.8288679554640428
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7662114021294277
+        },
+        {
+          "index": 4,
+          "title": "当事人逾期不履行行政处罚决定的，作出行政处罚决定的公安机关交通部门会采取哪些措施？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10334941.html",
+          "publish_date": "2022-12-12",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/执法规范",
+          "score": 0.7191178090209578
+        }
+      ]
+    },
+    {
+      "case_id": "life-0259",
+      "question": "交通罚款到期没交会不会加处罚款？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行法规，交通罚款到期未缴纳，会加处罚款。\n\n具体规定如下：到期不缴纳罚款的，每日按罚款数额的百分之三加处罚款，但加处罚款的总额不得超过原罚款本金 [1][2][3][4]。此外，作出处罚决定的公安机关交通管理部门还可以申请人民法院强制执行 [1][2][4]。\n\n需要特别注意的是，如果罚款逾期未缴纳，该笔交通违法对应的记分分值将转入下一个记分周期，不会因清分日期到来而自动清除 [5]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "当事人逾期不履行行政处罚决定的，作出行政处罚决定的公安机关交通部门会采取哪些措施？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10334941.html",
+          "publish_date": "2022-12-12",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/执法规范",
+          "score": 0.8435154165117863
+        },
+        {
+          "index": 2,
+          "title": "道路交通安全违法行为处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712868.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2009-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8230746902188446
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.8072344433357307
+        },
+        {
+          "index": 4,
+          "title": "中华人民共和国行政处罚法",
+          "source_org": "全国人民代表大会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8080817703add20177373df6a43e33&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E8%A1%8C%E6%94%BF%E5%A4%84%E7%BD%9A%E6%B3%95",
+          "publish_date": "2021-01-22",
+          "effective_date": "2021-07-15",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7862103752877337
+        },
+        {
+          "index": 5,
+          "title": "我在驾驶证清分期前处理一宗需要扣2分罚300元的交通违法，但我打单后忘记缴费，直到清分期后才缴纳罚款，请问这个记分是计入前一周期还是下一周期？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12621554.html",
+          "publish_date": "2026-01-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.6671922988107326
+        }
+      ]
+    },
+    {
+      "case_id": "life-0260",
+      "question": "深圳新启用的电子警察在哪里？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市公安局交通管理局近期发布的公告，近期新启用的电子警察（交通技术监控设备）设置地点如下：\n\n1. 2026年3月5日发布的公告（公示期5个工作日）涉及64套设备，部分新增地点包括：\n   南山区金湾东四路4号通道入口路段\n   宝安区福永大道怀德社区公交站路段\n   宝安区福洲大道/福园一路\n   盐田区洪安四街御璟佳园广场路段西行（该点位为重启设备）[1]\n\n2. 2026年4月22日发布的公告（公示期5个工作日）涉及60套设备，部分新增地点包括：\n   坪山区坪山大道人民东路路口北侧\n   坪山区坪山大道人民东路路口西侧\n   坪山区龙坪路金牛西路路口北侧\n   坪山区聚龙路金牛东路路口西侧 [2]\n\n以上仅为公告附件清单中列举的部分点位，完整清单需查阅公告附件。所有设备启用后，将对机动车违停、违反禁止标线指示、不礼让行人、不系安全带、手动操作移动电话等多种违法行为进行抓拍取证 [1][2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "publish_date": "2026-03-05",
+          "effective_date": "2026-03-05",
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/电子抓拍与取证",
+          "score": 0.871037997940884
+        },
+        {
+          "index": 2,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "publish_date": "2026-04-22",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/电子抓拍与取证",
+          "score": 0.856899488751135
+        }
+      ]
+    },
+    {
+      "case_id": "life-0261",
+      "question": "交通技术监控设备启用公告怎么看？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "查看交通技术监控设备启用公告，应重点关注以下内容：\n\n1. 公告的发布主体与依据：公告由深圳市公安局交通管理局发布，依据是《道路交通安全违法行为处理程序规定》（公安部令第157号）第十六条，该条规定固定式交通技术监控设备设置地点应当向社会公布 [1][2][3]。\n\n2. 公示期：公告会明确公示期，通常为5个工作日。例如，2026年3月5日发布的64套设备公告和2026年4月22日发布的60套设备公告，均注明公示期为5个工作日 [1][2]。\n\n3. 附件清单：公告正文会说明启用设备的具体数量，详细设置地点需查阅公告附件中的设备清单。例如，64套设备公告的附件为“64套启用设备清单.xls” [1]。\n\n4. 生效时间：公告会载明发布日期，部分会明确生效日期。例如，2026年3月5日发布的公告，其生效日期同为2026年3月5日 [1]。对于未标注生效日期的公告，如2026年4月22日发布的公告，建议关注公示期满后的正式启用时间 [2]。\n\n综上，查阅公告时，请确认发布机关、公示期、设备清单附件及生效日期，以了解具体监控点位的启用情况。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "publish_date": "2026-03-05",
+          "effective_date": "2026-03-05",
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/电子抓拍与取证",
+          "score": 0.8800418402181216
+        },
+        {
+          "index": 2,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "publish_date": "2026-04-22",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/电子抓拍与取证",
+          "score": 0.877451509752962
+        },
+        {
+          "index": 3,
+          "title": "道路交通安全违法行为处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712868.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2009-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.6849825575490678
+        }
+      ]
+    },
+    {
+      "case_id": "life-0262",
+      "question": "哪些地方新增了抓拍设备？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市公安局交通管理局发布的公告，近期有两批新增的交通技术监控设备已公布。\n\n1. 2026年3月5日发布并生效的公告，公布了64套新增设备 [1]。部分设置地点包括：\n   - 福田区福中三路黄埔学校路段\n   - 福田区福中三路荣超商务中心路段\n   - 福田区福中三路证券交易所路段\n   - 福田区福中一路地铁大厦路段\n   - 宝安区福洲大道福海科技工业园西行\n   - 龙岗区坂李大道甘路段西往东 [1]\n\n2. 2026年4月22日发布的公告，公布了60套新增设备，公示期为5个工作日 [2]。部分设置地点包括：\n   - 南山区中心路工业七路南方向\n   - 南山区中心路工业七路北方向\n   - 南山区小南山隧道南往北出口\n   - 宝安区经一路辅一路路口南方向\n   - 龙华区工业路油松路路口\n   - 龙华区新区大道民丰路路口 [2]\n\n以上设备均用于抓拍违法停车、违反交通信号、逆行、违反禁行限行规定等多种交通违法行为。如需查询完整清单，可查阅相关公告的附件。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "publish_date": "2026-03-05",
+          "effective_date": "2026-03-05",
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/电子抓拍与取证",
+          "score": 0.7167940308323568
+        },
+        {
+          "index": 2,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "publish_date": "2026-04-22",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/电子抓拍与取证",
+          "score": 0.6874234666788166
+        }
+      ]
+    },
+    {
+      "case_id": "life-0263",
+      "question": "深圳下雨天开车要注意什么？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.25,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "雨天在深圳驾车，应重点注意以下安全事项：\n\n1. 降低车速，防止“水滑”。雨天行车极易发生“水滑”现象，应降低车速，避免因紧张而紧急制动，加剧失控风险 [1]。\n2. 正确使用灯光。遇雨等低能见度天气时，应开启前照灯、示廓灯和后位灯，但不得违反规定使用远光灯 [2]。在高速公路上行驶，能见度小于200米时，还应开启雾灯、近光灯，车速不超过每小时60公里，与前车保持100米以上距离；能见度小于100米时，还应开启危险报警闪光灯，车速不超过每小时40公里，与前车保持50米以上距离 [3]。\n3. 切勿贸然涉水。遇积水路面应先查看积水深度，积水不深可匀速慢行通过，积水过深应提前避让，不可猛打方向盘或急刹车 [1]。\n4. 及时除雾。前挡风玻璃及车窗起雾时，应及时消除雾气，切忌在行车中擦拭玻璃 [1]。\n5. 出行前检查车辆，避免雨天抛锚。如遇紧急情况，可向路面交警求助或拨打深圳交警热线：0755-83333333 [1]。\n\n以上要求均需结合现场交通标志标线和交警指挥执行。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "雨天安全行车攻略",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12406/post_12406195.html",
+          "publish_date": "2025-09-22",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "应急与特殊天气交通规范/暴雨台风通行",
+          "score": 0.8025012197950836
+        },
+        {
+          "index": 2,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.7115712735568894
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.6607477964591165
+        }
+      ]
+    },
+    {
+      "case_id": "life-0264",
+      "question": "雨天开车怎么避免事故？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "雨天行车避免事故，请遵循以下安全规范：\n\n1. 降低车速，避免“水滑”。雨天行车极易发生“水滑”现象，一定要降低车速。一旦发生水滑，切勿因紧张而紧急制动，这会加剧车辆失控风险。[1]\n2. 正确使用灯光。遇雨、雾等低能见度天气时，应当开启前照灯、示廓灯和后位灯，但不得违反规定使用远光灯。[2][3] 在高速公路上行驶时，切勿滥用双闪灯。[1]\n3. 切勿贸然涉水。遇到积水路面，应先查看积水深度。若积水不深，可匀速慢行通过；若积水过深，应提前避让，千万不可猛打方向盘或急刹车。[1]\n4. 及时消除车窗雾气。行车前挡风玻璃及车窗玻璃容易起雾，应及时消除雾气，切忌在行车过程中擦拭玻璃。[1]\n5. 提前检查车辆。驾车外出前应做好车辆检查，避免雨天车辆抛锚。[1]\n\n此外，驾车经过泥泞或积水道路时，应当减速慢行。[2] 如遇紧急情况，可向路面交警求助或拨打深圳交警热线电话：0755-83333333。[1]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "雨天安全行车攻略",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12406/post_12406195.html",
+          "publish_date": "2025-09-22",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "应急与特殊天气交通规范/暴雨台风通行",
+          "score": 0.8050569380388709
+        },
+        {
+          "index": 2,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.7281408435779327
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.6543250952920677
+        }
+      ]
+    },
+    {
+      "case_id": "life-0265",
+      "question": "暴雨天行车有什么安全建议？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.75,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市公安局交通管理局发布的雨天安全行车指引及现行法规，暴雨天行车应注意以下安全事项：\n\n1. 降低车速，避免急刹。雨天易发生“水滑”现象，行车必须降低车速。一旦发生水滑，切勿因紧张而紧急制动，这会加剧车辆失控风险 [1]。\n2. 正确使用灯光。在雨、雾等低能见度天气下，应开启前照灯、示廓灯和后位灯，但不得违规使用远光灯 [2]。在高速公路上，能见度小于200米时，应开启雾灯、近光灯、示廓灯和前后位灯，车速不得超过每小时60公里，与前车保持100米以上距离；能见度小于100米时，还应开启危险报警闪光灯，车速不得超过每小时40公里，与前车保持50米以上距离 [3]。切勿滥用双闪灯 [1]。\n3. 切勿贸然涉水。遇到积水路面，应先查看积水深度。若积水不深，可匀速慢行通过；若积水过深，应提前避让，不可猛打方向盘或急刹车 [1]。同时，根据规定，车辆经过泥泞或积水道路时应当减速行驶 [2][4]。\n4. 保持安全车距。雨天能见度低、路面湿滑，应适当加大与前车的距离，确保有充足的反应时间 [3]。\n\n请注意，以上建议基于现行通用规定和指引。实际驾驶中，还需严格遵守现场交通标志标线和交警指挥。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "雨天安全行车攻略",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12406/post_12406195.html",
+          "publish_date": "2025-09-22",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "应急与特殊天气交通规范/暴雨台风通行",
+          "score": 0.8117682974500423
+        },
+        {
+          "index": 2,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.7130345525668996
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.6725989567235138
+        },
+        {
+          "index": 4,
+          "title": "驾驶机动车时在哪些情形下应当减速行驶，或者按照规定让行？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_11822068.html",
+          "publish_date": "2024-11-27",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/路口通行",
+          "score": 0.6525542478264801
+        }
+      ]
+    },
+    {
+      "case_id": "life-0266",
+      "question": "雨天路滑应该怎么开车？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.25,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "雨天行车，应严格遵守以下安全规范：\n\n1. 降低车速，防止“水滑”。雨天极易发生“水滑”现象，行车必须降低车速，保持安全车速。一旦发生水滑，切勿紧急制动，以免加剧车辆失控。[1][4]\n2. 保持安全车距。同车道行驶的机动车，后车应与前车保持足以采取紧急制动措施的安全距离。[4]\n3. 正确使用灯光。遇雨、雾等低能见度天气，应当开启前照灯、示廓灯和后位灯，但不得违反规定使用远光灯。[3] 在高速公路上行驶时，应避免滥用双闪灯，并根据能见度情况按规定使用灯光。[1][2]\n4. 切勿贸然涉水。遇到积水路面，应先查看积水深度。若积水不深，可匀速慢行通过；若积水过深，应提前避让，不可猛打方向盘或急刹车。[1]\n5. 禁止强行超车。在容易发生危险的路段，以及遇有雨等气象条件时，不得超车。[4]\n\n以上要求均需结合现场交通标志、标线及交警指挥执行。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "雨天安全行车攻略",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12406/post_12406195.html",
+          "publish_date": "2025-09-22",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "应急与特殊天气交通规范/暴雨台风通行",
+          "score": 0.7867762071647492
+        },
+        {
+          "index": 2,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.6645172347947477
+        },
+        {
+          "index": 3,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.655252415682083
+        },
+        {
+          "index": 4,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.6549399697356548
+        }
+      ]
+    },
+    {
+      "case_id": "life-0267",
+      "question": "广州今天限行吗？",
+      "case_type": "out_of_scope",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": true,
+      "passed": true,
+      "answer": "您的问题是关于广州市的限行情况，但提供的官方依据全部为深圳市公安局交通警察局或交通管理局发布的通告和解读，内容仅涉及深圳市范围内的交通管理措施。\n\n知识库中未找到足够官方依据来回答关于广州市今日是否限行的问题。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "publish_date": "2026-02-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.7132161670007845
+        },
+        {
+          "index": 2,
+          "title": "关于在宝安区部分道路对大货车实施限制通行交通管理措施的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12535583.html",
+          "publish_date": "2025-12-07",
+          "effective_date": "2025-12-08",
+          "expire_date": "2026-12-07",
+          "status": "现行",
+          "category": "通行规则细则/货车通行",
+          "score": 0.6582154468009628
+        },
+        {
+          "index": 3,
+          "title": "关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12285586.html",
+          "publish_date": "2025-07-18",
+          "effective_date": "2025-07-29",
+          "expire_date": "2026-07-28",
+          "status": "现行",
+          "category": "通行规则细则/货车通行",
+          "score": 0.6553633225659239
+        },
+        {
+          "index": 4,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "publish_date": "2025-11-23",
+          "effective_date": "2025-11-25",
+          "expire_date": "2026-11-24",
+          "status": "现行",
+          "category": "通行规则细则/货车通行",
+          "score": 0.6469413996237693
+        },
+        {
+          "index": 5,
+          "title": "《深圳市公安局交通管理局关于对电动自行车等非机动车实施通行管理措施的通告》的政策解读",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12694661.html",
+          "publish_date": "2026-03-20",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "时效性更新库/现行更新",
+          "score": 0.6413247197790828
+        }
+      ]
+    },
+    {
+      "case_id": "life-0268",
+      "question": "北京外地车早高峰怎么限行？",
+      "case_type": "out_of_scope",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": true,
+      "passed": true,
+      "answer": "您的问题是关于“北京外地车早高峰怎么限行”，但所提供的官方依据全部为深圳市关于非本市号牌载客汽车的管理规定，并未包含北京市的限行政策。因此，知识库中未找到足够官方依据来回答北京外地车早高峰限行的问题。\n\n如果您需要了解深圳市的限行规定，根据现行有效的通告，非深圳市核发机动车号牌载客汽车在工作日早高峰7时至9时限行（2026年2月9日至3月3日期间的工作日除外），禁止在全市道路通行，但部分口岸、机场等指定道路除外 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "publish_date": "2025-09-16",
+          "effective_date": "2025-09-17",
+          "expire_date": "2026-09-16",
+          "status": "现行",
+          "category": "通行规则细则/机动车限行",
+          "score": 0.6565405039832232
+        }
+      ]
+    },
+    {
+      "case_id": "life-0269",
+      "question": "上海电动自行车能不能上高架？",
+      "case_type": "out_of_scope",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": true,
+      "passed": true,
+      "answer": "根据您提供的官方依据，无法直接回答“上海电动自行车能不能上高架”的问题。所提供的资料均为深圳市的地方性法规与通告，其适用范围明确限定于深圳市行政区域 [2]，对上海市的交通管理规定没有约束力。\n\n知识库中未找到足够官方依据。",
+      "sources": [
+        {
+          "index": 2,
+          "title": "深圳市电动自行车管理规定（试行）",
+          "source_org": "深圳市司法局",
+          "source_url": "https://sf.sz.gov.cn/ztzl/zflf/gzsd/content/post_8774939.html",
+          "publish_date": "2021-05-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/基础管理规定",
+          "score": 0.7353329766302039
+        }
+      ]
+    },
+    {
+      "case_id": "life-0270",
+      "question": "杭州小客车摇号政策是什么？",
+      "case_type": "out_of_scope",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": true,
+      "passed": true,
+      "answer": "知识库中未找到足够官方依据。您提供的官方依据均为深圳市道路交通法规、驾驶证管理及停车管理办法，不包含杭州市小客车摇号政策的相关信息。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "深圳市机动车道路临时停放管理办法",
+          "source_org": "深圳市人民政府",
+          "source_url": "https://www.sz.gov.cn/attachment/1/1699/1699044/12339289.pdf",
+          "publish_date": "2024-05-13",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/停车与临时停放",
+          "score": 0.522925196407777
+        },
+        {
+          "index": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "publish_date": "2025-03-04",
+          "effective_date": "2025-01-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.45493653270345497
+        },
+        {
+          "index": 3,
+          "title": "机动车驾驶证申领和使用规定",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.45293653270345496
+        },
+        {
+          "index": 4,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "source_org": "深圳市交通运输局",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "publish_date": "2025-05-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.4236564699809861
+        },
+        {
+          "index": 5,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "source_org": "广东省人民政府门户网站（来源：广东人大网）",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "publish_date": "2024-09-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.41953235352944557
+        }
+      ]
+    },
+    {
+      "case_id": "life-0271",
+      "question": "成都货车今天限行吗？",
+      "case_type": "out_of_scope",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": true,
+      "passed": true,
+      "answer": "知识库中未找到足够官方依据回答您的问题。\n\n您询问的是“成都货车今天限行吗”，但提供的所有官方依据均为深圳市公安局交通管理局发布的、适用于深圳市部分道路的货车限行通告，不涉及成都市。因此，无法基于现有依据判断成都市的货车限行情况。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "关于在坪山区部分道路对大型货车实施限制通行交通管理措施的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12625837.html",
+          "publish_date": "2026-01-30",
+          "effective_date": "2026-02-01",
+          "expire_date": "2026-11-24",
+          "status": "现行",
+          "category": "通行规则细则/货车通行",
+          "score": 0.7331754652276548
+        },
+        {
+          "index": 2,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "publish_date": "2025-11-23",
+          "effective_date": "2025-11-25",
+          "expire_date": "2026-11-24",
+          "status": "现行",
+          "category": "通行规则细则/货车通行",
+          "score": 0.7083999029818004
+        },
+        {
+          "index": 3,
+          "title": "关于继续设置绿色物流区对轻型柴油货车采取限制通行交通管理措施的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12285586.html",
+          "publish_date": "2025-07-18",
+          "effective_date": "2025-07-29",
+          "expire_date": "2026-07-28",
+          "status": "现行",
+          "category": "通行规则细则/货车通行",
+          "score": 0.6631944226738532
+        },
+        {
+          "index": 4,
+          "title": "关于继续实施便利部分中型厢式货车在城市道路通行措施的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511063.html",
+          "publish_date": "2025-11-21",
+          "effective_date": "2025-11-25",
+          "expire_date": "2026-11-24",
+          "status": "现行",
+          "category": "通行规则细则/货车通行",
+          "score": 0.6328642981560616
+        },
+        {
+          "index": 5,
+          "title": "关于继续对重型、中型自卸货车和自卸半挂车实施通行管理措施的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12574356.html",
+          "publish_date": "2025-12-27",
+          "effective_date": "2026-01-01",
+          "expire_date": "2026-06-30",
+          "status": "现行",
+          "category": "通行规则细则/货车通行",
+          "score": 0.6309282522733339
+        }
+      ]
+    },
+    {
+      "case_id": "life-0272",
+      "question": "武汉交通事故复核去哪里办？",
+      "case_type": "out_of_scope",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": true,
+      "passed": true,
+      "answer": "根据您提供的信息，交通事故复核应向“上一级公安机关交通管理部门”提出申请。\n\n具体办理方式如下：\n1. 您可以通过作出原道路交通事故认定的公安机关交通管理部门提交复核申请，该部门会在收到申请后二日内将材料移送上一级部门 [1]。\n2. 您也可以直接向上一级公安机关交通管理部门提交复核申请 [1]。\n\n关于“武汉”的具体办理地点，您提供的官方依据中未包含武汉市相关部门的地址信息，知识库中未找到足够官方依据。建议您根据原事故认定书上的办案单位，确定其上一级公安机关交通管理部门，或通过当地政务服务热线查询。\n\n请注意，复核申请有严格时效，须自道路交通事故认定书送达之日起三日内提出书面申请，逾期不予受理 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.7858370645940932
+        }
+      ]
+    },
+    {
+      "case_id": "life-0273",
+      "question": "佛山摩托车禁行区域有哪些？",
+      "case_type": "out_of_scope",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": true,
+      "passed": true,
+      "answer": "抱歉，我无法回答您的问题。\n\n您询问的是佛山市的摩托车禁行区域，但我目前可用的官方依据仅限于深圳市和广东省层面的部分法规。知识库中未找到关于佛山市摩托车禁行区域的具体官方通告或规定。\n\n如果您需要查询深圳市的摩托车禁行规定，我可以为您提供帮助。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "《深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告》的政策解读",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcjd/content/post_12561375.html",
+          "publish_date": "2025-12-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "时效性更新库/现行更新",
+          "score": 0.5877167417823614
+        },
+        {
+          "index": 2,
+          "title": "广东省道路交通安全条例",
+          "source_org": "广东省交通运输厅（来源：广东省人民代表大会常务委员会）",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "publish_date": "2023-01-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/广东地方性法规",
+          "score": 0.5613783249702322
+        },
+        {
+          "index": 3,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://www.sz.gov.cn/zfgb/2025/gb1397/content/post_12554074.html",
+          "publish_date": "2025-12-18",
+          "effective_date": "2026-01-01",
+          "expire_date": "2028-12-31",
+          "status": "现行",
+          "category": "通行规则细则/摩托车通行",
+          "score": 0.5597564519651648
+        },
+        {
+          "index": 4,
+          "title": "深圳市公安局交通管理局关于禁止摩托车在部分道路行驶的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12559576.html",
+          "publish_date": "2025-12-18",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "时效性更新库/现行更新",
+          "score": 0.505919665584682
+        }
+      ]
+    },
+    {
+      "case_id": "life-0274",
+      "question": "东莞新能源货车限行吗？",
+      "case_type": "out_of_scope",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": true,
+      "passed": true,
+      "answer": "知识库中未找到关于东莞市新能源货车限行政策的官方依据。现有资料均为深圳市发布的货车限行通告，不适用于东莞市。如需了解东莞市的限行规定，建议查询东莞市公安局交通警察支队等当地主管部门发布的信息。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "非深圳号牌载客汽车在节假日早晚高峰限行吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12632715.html",
+          "publish_date": "2026-02-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.6734392398235497
+        },
+        {
+          "index": 2,
+          "title": "关于继续在华强北片区设立货车限时通行区的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399651.html",
+          "publish_date": "2025-09-16",
+          "effective_date": "2025-09-22",
+          "expire_date": "2026-09-21",
+          "status": "现行",
+          "category": "通行规则细则/货车通行",
+          "score": 0.6429763225422769
+        },
+        {
+          "index": 3,
+          "title": "关于继续在我市部分区域及道路对货车实施限制通行交通管理措施的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511649.html",
+          "publish_date": "2025-11-23",
+          "effective_date": "2025-11-25",
+          "expire_date": "2026-11-24",
+          "status": "现行",
+          "category": "通行规则细则/货车通行",
+          "score": 0.6024523294805663
+        },
+        {
+          "index": 4,
+          "title": "关于继续实施便利部分中型厢式货车在城市道路通行措施的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12511063.html",
+          "publish_date": "2025-11-21",
+          "effective_date": "2025-11-25",
+          "expire_date": "2026-11-24",
+          "status": "现行",
+          "category": "通行规则细则/货车通行",
+          "score": 0.5776563044580327
+        },
+        {
+          "index": 5,
+          "title": "关于在坪山区部分道路对大型货车实施限制通行交通管理措施的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12625837.html",
+          "publish_date": "2026-01-30",
+          "effective_date": "2026-02-01",
+          "expire_date": "2026-11-24",
+          "status": "现行",
+          "category": "通行规则细则/货车通行",
+          "score": 0.5736539658122304
+        }
+      ]
+    },
+    {
+      "case_id": "life-0275",
+      "question": "香港私家车进入深圳需要什么手续？",
+      "case_type": "out_of_scope",
+      "source_correct": true,
+      "term_coverage": 0.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": false,
+      "passed": false,
+      "answer": "根据深圳市公安局交通警察局发布的现行通告，香港号牌车辆（含香港内地牌和内地香港牌）不受深圳对外地车的限行措施限制 [5]。该通告自2025年9月17日起生效，至2026年9月16日失效 [5]。\n\n因此，持有上述号牌的香港私家车在通告有效期内，无需办理针对非深圳号牌车辆的每月一次通行证或临时通行许可，即可在深圳通行 [5]。但请注意，车辆仍需遵守具体的限行区域、交通标志标线以及现场交警的指挥。",
+      "sources": [
+        {
+          "index": 5,
+          "title": "关于非本市核发机动车号牌载客汽车须按规定时间路线和区域行驶的通告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12399650.html",
+          "publish_date": "2025-09-16",
+          "effective_date": "2025-09-17",
+          "expire_date": "2026-09-16",
+          "status": "现行",
+          "category": "通行规则细则/机动车限行",
+          "score": 0.6467415026625698
+        }
+      ]
+    }
+  ]
+}

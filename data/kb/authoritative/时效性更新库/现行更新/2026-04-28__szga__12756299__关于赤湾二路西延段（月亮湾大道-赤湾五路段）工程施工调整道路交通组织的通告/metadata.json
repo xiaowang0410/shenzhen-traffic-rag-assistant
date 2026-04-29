@@ -1,0 +1,27 @@
+{
+  "title": "关于赤湾二路西延段（月亮湾大道-赤湾五路段）工程施工调整道路交通组织的通告",
+  "source": {
+    "org": "深圳市公安局",
+    "url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12756299.html"
+  },
+  "dates": {
+    "publish": "2026-04-28",
+    "effective": "2026-04-29",
+    "expire": "2026-10-25"
+  },
+  "status": "现行",
+  "tags": [
+    "法规",
+    "交通管理",
+    "正式文件",
+    "施工交通组织"
+  ],
+  "summary": "",
+  "date_extraction": {
+    "effective_date": "2026-04-29",
+    "expire_date": "2026-10-25",
+    "matched_text": "2026年4月29日至2026年10月25日期间",
+    "method": "range",
+    "warnings": []
+  }
+}

@@ -1,0 +1,499 @@
+:root {
+  color-scheme: light;
+  --bg: #f6f7f2;
+  --panel: #ffffff;
+  --ink: #19201c;
+  --muted: #647067;
+  --line: #d9ded5;
+  --accent: #0e6b58;
+  --accent-strong: #094b3e;
+  --amber: #c87519;
+  --red: #b63a32;
+  --shadow: 0 18px 50px rgba(31, 43, 35, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  color: var(--ink);
+  background:
+    linear-gradient(90deg, rgba(14, 107, 88, 0.06) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(200, 117, 25, 0.06) 1px, transparent 1px),
+    var(--bg);
+  background-size: 44px 44px;
+  font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+  user-select: none;
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+.review-shell {
+  display: grid;
+  grid-template-rows: auto auto auto minmax(0, 1fr);
+  gap: 14px;
+  width: min(1480px, calc(100vw - 28px));
+  height: calc(100vh - 28px);
+  margin: 14px auto;
+}
+
+.review-top,
+.pipeline-actions,
+.stats article,
+.candidate-list,
+.detail-panel,
+.review-panel {
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.review-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 22px;
+}
+
+.eyebrow {
+  margin: 0 0 4px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: 26px;
+}
+
+h2 {
+  font-size: 18px;
+}
+
+.back-link {
+  padding: 9px 14px;
+  color: var(--accent-strong);
+  text-decoration: none;
+  border: 1px solid rgba(14, 107, 88, 0.28);
+  border-radius: 8px;
+  background: rgba(14, 107, 88, 0.08);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.stats article {
+  padding: 14px 16px;
+}
+
+.stats span {
+  color: var(--accent-strong);
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.stats p {
+  margin-top: 4px;
+  color: var(--muted);
+}
+
+.pipeline-actions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 136px 132px 142px 132px;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+}
+
+.pipeline-copy {
+  display: grid;
+  gap: 3px;
+}
+
+.pipeline-copy strong {
+  font-size: 15px;
+}
+
+.pipeline-copy span,
+.limit-field span {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.pipeline-copy span[data-tone="success"] {
+  color: var(--accent-strong);
+}
+
+.pipeline-copy span[data-tone="error"] {
+  color: var(--red);
+}
+
+.limit-field {
+  display: grid;
+  gap: 5px;
+}
+
+.limit-field input {
+  width: 100%;
+  height: 36px;
+  padding: 0 10px;
+  color: var(--ink);
+  background: #fbfcf8;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  outline: none;
+}
+
+.limit-field input:focus {
+  border-color: var(--accent);
+}
+
+.pipeline-actions button {
+  min-height: 38px;
+  cursor: pointer;
+  color: #fff;
+  background: var(--accent);
+  border: 0;
+  border-radius: 8px;
+  font-weight: 800;
+}
+
+.pipeline-actions button:nth-of-type(2) {
+  background: var(--accent-strong);
+}
+
+.pipeline-actions button:nth-of-type(3) {
+  background: var(--amber);
+}
+
+.pipeline-actions button:disabled,
+.action-row button:disabled {
+  cursor: wait;
+  opacity: 0.58;
+}
+
+.review-grid {
+  display: grid;
+  grid-template-columns: 340px minmax(0, 1fr) 380px;
+  gap: 14px;
+  min-height: 0;
+}
+
+.candidate-list,
+.detail-panel,
+.review-panel {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.candidate-list {
+  display: grid;
+  grid-template-rows: auto auto minmax(0, 1fr);
+}
+
+.panel-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 16px 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.panel-title button,
+.action-row button {
+  cursor: pointer;
+  border: 0;
+  border-radius: 8px;
+}
+
+#refresh-button {
+  padding: 7px 11px;
+  color: var(--accent-strong);
+  background: rgba(14, 107, 88, 0.1);
+  border: 1px solid rgba(14, 107, 88, 0.2);
+}
+
+.list-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  padding: 12px;
+  border-bottom: 1px solid var(--line);
+}
+
+.list-tabs button {
+  min-height: 34px;
+  cursor: pointer;
+  color: var(--muted);
+  background: #fbfcf8;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.list-tabs button.active {
+  color: #fff;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.candidate-items {
+  min-height: 0;
+  overflow-y: auto;
+  padding: 12px;
+}
+
+.candidate-card {
+  display: grid;
+  gap: 7px;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 12px;
+  text-align: left;
+  color: var(--ink);
+  background: #fbfcf8;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.candidate-card.active {
+  border-color: var(--accent);
+  box-shadow: inset 4px 0 0 var(--accent);
+}
+
+.candidate-card strong {
+  line-height: 1.45;
+}
+
+.candidate-card span,
+.meta {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.candidate-meta-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.confidence-badge {
+  flex: 0 0 auto;
+  padding: 3px 7px;
+  color: var(--accent-strong);
+  background: rgba(14, 107, 88, 0.08);
+  border: 1px solid rgba(14, 107, 88, 0.16);
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.status-chip {
+  padding: 5px 9px;
+  color: var(--amber);
+  background: rgba(200, 117, 25, 0.1);
+  border: 1px solid rgba(200, 117, 25, 0.18);
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+.detail-empty,
+.detail-content,
+.review-info {
+  height: calc(100% - 58px);
+  overflow-y: auto;
+  padding: 18px;
+}
+
+.detail-empty {
+  color: var(--muted);
+}
+
+.detail-content {
+  user-select: text;
+}
+
+.detail-content h3 {
+  margin: 0 0 14px;
+  font-size: 24px;
+  line-height: 1.35;
+}
+
+.field-grid {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr);
+  gap: 10px 14px;
+  margin: 16px 0;
+}
+
+.field-grid dt {
+  color: var(--muted);
+}
+
+.field-grid dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.detail-content a {
+  color: var(--accent);
+}
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag-row span {
+  padding: 5px 8px;
+  color: var(--accent-strong);
+  background: rgba(14, 107, 88, 0.08);
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+.review-panel {
+  display: grid;
+  grid-template-rows: auto auto minmax(0, 1fr) auto auto;
+}
+
+.confidence-panel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 14px 18px 0;
+}
+
+.confidence-panel div {
+  padding: 12px;
+  background: #fbfcf8;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.confidence-panel strong {
+  display: block;
+  margin-top: 4px;
+  color: var(--accent-strong);
+  font-size: 22px;
+}
+
+.review-info {
+  display: grid;
+  gap: 12px;
+}
+
+.review-block {
+  padding: 12px;
+  background: #fbfcf8;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.review-block h3 {
+  margin: 0 0 8px;
+  font-size: 15px;
+}
+
+.review-block pre {
+  margin: 0;
+  color: var(--muted);
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 13px;
+  line-height: 1.55;
+  user-select: text;
+}
+
+.note-box {
+  display: grid;
+  gap: 8px;
+  padding: 0 18px 14px;
+  color: var(--muted);
+}
+
+.note-box textarea {
+  resize: none;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  outline: none;
+  user-select: text;
+}
+
+.note-box textarea:focus {
+  border-color: var(--accent);
+}
+
+.action-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  padding: 0 18px 18px;
+}
+
+.action-row.compact {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.action-row button {
+  min-height: 42px;
+  color: #fff;
+  font-weight: 700;
+}
+
+.approve {
+  background: var(--accent);
+}
+
+.reject {
+  background: var(--red);
+}
+
+.quarantine {
+  background: var(--amber);
+}
+
+@media (max-width: 1100px) {
+  body {
+    overflow: auto;
+  }
+
+  .review-shell {
+    height: auto;
+  }
+
+  .stats,
+  .pipeline-actions,
+  .review-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .candidate-items,
+  .detail-empty,
+  .detail-content,
+  .review-info {
+    max-height: 420px;
+  }
+}

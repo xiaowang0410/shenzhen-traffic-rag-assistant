@@ -1,0 +1,1322 @@
+{
+  "summary": {
+    "total_cases": 25,
+    "scored_cases": 25,
+    "out_of_scope_cases": 0,
+    "top_k": 5,
+    "use_vector": true,
+    "use_rerank": true,
+    "workers": 25,
+    "recall_at_1": 0.56,
+    "recall_at_3": 0.68,
+    "recall_at_5": 0.8,
+    "mrr": 0.648,
+    "avg_source_group_coverage": 0.76,
+    "full_source_group_hit_rate": 0.76,
+    "miss_count": 5,
+    "elapsed_seconds": 24.031,
+    "avg_latency_seconds": 0.961
+  },
+  "results": [
+    {
+      "case_id": "life-0476",
+      "question": "请问在深圳，事故不适用调解时交警会怎么处理？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-01-26__szjj__12617525__有下列情形之一的，不适用调解，交通警察可以在道路事故认定书上载明有关情况后",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12617525.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.868071
+        },
+        {
+          "rank": 2,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.760672
+        },
+        {
+          "rank": 3,
+          "title": "当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "document_id": "2021-11-29__szjj__9404184__当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9404184.html",
+          "score": 0.756257
+        },
+        {
+          "rank": 4,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.74754
+        },
+        {
+          "rank": 5,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.729451
+        }
+      ]
+    },
+    {
+      "case_id": "life-0477",
+      "question": "请问在深圳，发生交通事故交强险怎么赔？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2019-03-02__flk__ff8080816f3cbb3c016f413475081cf7__机动车交通事故责任强制保险条例",
+      "expected_source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413475081cf7&title=%E6%9C%BA%E5%8A%A8%E8%BD%A6%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E8%B4%A3%E4%BB%BB%E5%BC%BA%E5%88%B6%E4%BF%9D%E9%99%A9%E6%9D%A1%E4%BE%8B",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "机动车交通事故责任强制保险条例",
+          "document_id": "2019-03-02__flk__ff8080816f3cbb3c016f413475081cf7__机动车交通事故责任强制保险条例",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413475081cf7&title=%E6%9C%BA%E5%8A%A8%E8%BD%A6%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E8%B4%A3%E4%BB%BB%E5%BC%BA%E5%88%B6%E4%BF%9D%E9%99%A9%E6%9D%A1%E4%BE%8B",
+          "score": 0.775273
+        },
+        {
+          "rank": 2,
+          "title": "最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "document_id": "2020-12-29__flk__ff808181799def980179b09032ff17a9__最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff808181799def980179b09032ff17a9&title=%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E6%8D%9F%E5%AE%B3%E8%B5%94%E5%81%BF%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A",
+          "score": 0.736749
+        },
+        {
+          "rank": 3,
+          "title": "机动车交通事故责任强制保险条例",
+          "document_id": "2019-03-02__flk__ff8080816f3cbb3c016f413475081cf7__机动车交通事故责任强制保险条例",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413475081cf7&title=%E6%9C%BA%E5%8A%A8%E8%BD%A6%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E8%B4%A3%E4%BB%BB%E5%BC%BA%E5%88%B6%E4%BF%9D%E9%99%A9%E6%9D%A1%E4%BE%8B",
+          "score": 0.714595
+        },
+        {
+          "rank": 4,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.711506
+        },
+        {
+          "rank": 5,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.675289
+        }
+      ]
+    },
+    {
+      "case_id": "life-0478",
+      "question": "请问在深圳，交通事故有人受伤保险公司先赔吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2019-03-02__flk__ff8080816f3cbb3c016f413475081cf7__机动车交通事故责任强制保险条例",
+      "expected_source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413475081cf7&title=%E6%9C%BA%E5%8A%A8%E8%BD%A6%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E8%B4%A3%E4%BB%BB%E5%BC%BA%E5%88%B6%E4%BF%9D%E9%99%A9%E6%9D%A1%E4%BE%8B",
+      "hit_rank": 5,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.2,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.797195
+        },
+        {
+          "rank": 2,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.781805
+        },
+        {
+          "rank": 3,
+          "title": "最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "document_id": "2020-12-29__flk__ff808181799def980179b09032ff17a9__最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff808181799def980179b09032ff17a9&title=%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E6%8D%9F%E5%AE%B3%E8%B5%94%E5%81%BF%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A",
+          "score": 0.781012
+        },
+        {
+          "rank": 4,
+          "title": "最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "document_id": "2020-12-29__flk__ff808181799def980179b09032ff17a9__最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff808181799def980179b09032ff17a9&title=%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E6%8D%9F%E5%AE%B3%E8%B5%94%E5%81%BF%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A",
+          "score": 0.777111
+        },
+        {
+          "rank": 5,
+          "title": "机动车交通事故责任强制保险条例",
+          "document_id": "2019-03-02__flk__ff8080816f3cbb3c016f413475081cf7__机动车交通事故责任强制保险条例",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413475081cf7&title=%E6%9C%BA%E5%8A%A8%E8%BD%A6%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E8%B4%A3%E4%BB%BB%E5%BC%BA%E5%88%B6%E4%BF%9D%E9%99%A9%E6%9D%A1%E4%BE%8B",
+          "score": 0.750249
+        }
+      ]
+    },
+    {
+      "case_id": "life-0479",
+      "question": "请问在深圳，交强险赔完不够的部分谁承担？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2019-03-02__flk__ff8080816f3cbb3c016f413475081cf7__机动车交通事故责任强制保险条例",
+      "expected_source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413475081cf7&title=%E6%9C%BA%E5%8A%A8%E8%BD%A6%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E8%B4%A3%E4%BB%BB%E5%BC%BA%E5%88%B6%E4%BF%9D%E9%99%A9%E6%9D%A1%E4%BE%8B",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "document_id": "2020-12-29__flk__ff808181799def980179b09032ff17a9__最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff808181799def980179b09032ff17a9&title=%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E6%8D%9F%E5%AE%B3%E8%B5%94%E5%81%BF%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A",
+          "score": 0.764101
+        },
+        {
+          "rank": 2,
+          "title": "最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "document_id": "2020-12-29__flk__ff808181799def980179b09032ff17a9__最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff808181799def980179b09032ff17a9&title=%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E6%8D%9F%E5%AE%B3%E8%B5%94%E5%81%BF%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A",
+          "score": 0.747771
+        },
+        {
+          "rank": 3,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.743736
+        },
+        {
+          "rank": 4,
+          "title": "最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "document_id": "2020-12-29__flk__ff808181799def980179b09032ff17a9__最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff808181799def980179b09032ff17a9&title=%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E6%8D%9F%E5%AE%B3%E8%B5%94%E5%81%BF%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A",
+          "score": 0.740016
+        },
+        {
+          "rank": 5,
+          "title": "最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "document_id": "2020-12-29__flk__ff808181799def980179b09032ff17a9__最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff808181799def980179b09032ff17a9&title=%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E6%8D%9F%E5%AE%B3%E8%B5%94%E5%81%BF%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A",
+          "score": 0.736007
+        }
+      ]
+    },
+    {
+      "case_id": "life-0480",
+      "question": "请问在深圳，机动车和行人发生事故赔偿责任怎么分？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2019-03-02__flk__ff8080816f3cbb3c016f413475081cf7__机动车交通事故责任强制保险条例",
+      "expected_source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413475081cf7&title=%E6%9C%BA%E5%8A%A8%E8%BD%A6%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E8%B4%A3%E4%BB%BB%E5%BC%BA%E5%88%B6%E4%BF%9D%E9%99%A9%E6%9D%A1%E4%BE%8B",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "《中华人民共和国道路交通安全法》对机动车与行人、非机动车驾驶人发生交通事故的民事赔偿责任是怎样规定的？",
+          "document_id": "2022-06-15__szjj__9888520__中华人民共和国道路交通安全法对机动车与行人、非机动车驾驶人发生交通事故的民事赔偿责任是怎样规定的",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9888520.html",
+          "score": 0.825922
+        },
+        {
+          "rank": 2,
+          "title": "机动车发生交通事故造成人身伤亡、财产损失的，由保险公司在机动车第三者责任强制保险责任限额范围内予以赔偿；不足的部分，按照那些规定承担赔偿责任？",
+          "document_id": "2023-01-16__szjj__10384185__机动车发生交通事故造成人身伤亡、财产损失的，由保险公司在机动车第三者责任强制保险责任限额范围内予",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10384185.html",
+          "score": 0.763984
+        },
+        {
+          "rank": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.734862
+        },
+        {
+          "rank": 4,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.731003
+        },
+        {
+          "rank": 5,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.7229
+        }
+      ]
+    },
+    {
+      "case_id": "life-0481",
+      "question": "请问在深圳，交通肇事罪什么情况会立案？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2022-04-12__szjj__9692735__交通肇事罪的立案标准和量刑标准？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9692735.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "交通肇事罪的立案标准和量刑标准？",
+          "document_id": "2022-04-12__szjj__9692735__交通肇事罪的立案标准和量刑标准？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9692735.html",
+          "score": 0.806459
+        },
+        {
+          "rank": 2,
+          "title": "交通肇事罪的立案标准和量刑标准？",
+          "document_id": "2022-04-12__szjj__9692735__交通肇事罪的立案标准和量刑标准？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9692735.html",
+          "score": 0.774058
+        },
+        {
+          "rank": 3,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.692633
+        },
+        {
+          "rank": 4,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.672747
+        },
+        {
+          "rank": 5,
+          "title": "公安机关交通管理部门可以适用简易程序处理以下道路交通事故，但有交通肇事、危险驾驶犯罪嫌疑的除外。",
+          "document_id": "2025-11-28__szjj__12521043__公安机关交通管理部门可以适用简易程序处理以下道路交通事故，但有交通肇事、危险驾驶犯罪嫌疑的除外。",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_12521043.html",
+          "score": 0.640005
+        }
+      ]
+    },
+    {
+      "case_id": "life-0482",
+      "question": "请问在深圳，严重交通事故会不会构成交通肇事罪？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2022-04-12__szjj__9692735__交通肇事罪的立案标准和量刑标准？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9692735.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "交通肇事罪的立案标准和量刑标准？",
+          "document_id": "2022-04-12__szjj__9692735__交通肇事罪的立案标准和量刑标准？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9692735.html",
+          "score": 0.776629
+        },
+        {
+          "rank": 2,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.740609
+        },
+        {
+          "rank": 3,
+          "title": "交通肇事罪的立案标准和量刑标准？",
+          "document_id": "2022-04-12__szjj__9692735__交通肇事罪的立案标准和量刑标准？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9692735.html",
+          "score": 0.734403
+        },
+        {
+          "rank": 4,
+          "title": "中华人民共和国道路交通安全法",
+          "document_id": "2021-04-29__flk__ff8081817ab231eb017abd617ef70519__中华人民共和国道路交通安全法",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "score": 0.734291
+        },
+        {
+          "rank": 5,
+          "title": "道路交通事故处理程序规定",
+          "document_id": "2021-12-25__govcn__5712900__道路交通事故处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "score": 0.648249
+        }
+      ]
+    },
+    {
+      "case_id": "life-0483",
+      "question": "请问在深圳，交通肇事罪量刑标准是什么？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2022-04-12__szjj__9692735__交通肇事罪的立案标准和量刑标准？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9692735.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "交通肇事罪的立案标准和量刑标准？",
+          "document_id": "2022-04-12__szjj__9692735__交通肇事罪的立案标准和量刑标准？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9692735.html",
+          "score": 0.819412
+        },
+        {
+          "rank": 2,
+          "title": "交通肇事罪的立案标准和量刑标准？",
+          "document_id": "2022-04-12__szjj__9692735__交通肇事罪的立案标准和量刑标准？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9692735.html",
+          "score": 0.807248
+        },
+        {
+          "rank": 3,
+          "title": "关于印发《深圳市道路交通安全违法行为行政处罚裁量基准》的通知",
+          "document_id": "2025-04-18__szga__12134359__关于印发深圳市道路交通安全违法行为行政处罚裁量基准的通知",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12134359.html",
+          "score": 0.658722
+        },
+        {
+          "rank": 4,
+          "title": "关于印发《深圳市道路交通安全违法行为行政处罚裁量基准》的通知",
+          "document_id": "2025-04-18__szga__12134359__关于印发深圳市道路交通安全违法行为行政处罚裁量基准的通知",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12134359.html",
+          "score": 0.629291
+        },
+        {
+          "rank": 5,
+          "title": "（法规）深圳经济特区道路交通安全管理条例",
+          "document_id": "2025-05-15__szjtys__12177284__深圳经济特区道路交通安全管理条例",
+          "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/xzzfgs/sqgk/yjxx/content/post_12177284.html",
+          "score": 0.625794
+        }
+      ]
+    },
+    {
+      "case_id": "life-0484",
+      "question": "请问在深圳，驾驶证快到期了怎么办？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-05__szjj__12633724__驾驶证期满换证业务允许提前多长时间办理？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "document_id": "2025-05-30__szjj__12196485__我的机动车粤B123XX或驾驶证在办理车管相关业务时，提示机动车_驾驶证状态为违法未处理",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "score": 0.828299
+        },
+        {
+          "rank": 2,
+          "title": "驾驶证期满换证业务允许提前多长时间办理？",
+          "document_id": "2026-02-05__szjj__12633724__驾驶证期满换证业务允许提前多长时间办理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+          "score": 0.803344
+        },
+        {
+          "rank": 3,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.7778
+        },
+        {
+          "rank": 4,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.7758
+        },
+        {
+          "rank": 5,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.728623
+        }
+      ]
+    },
+    {
+      "case_id": "life-0485",
+      "question": "请问在深圳，驾驶证期满换证可以提前多久？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-05__szjj__12633724__驾驶证期满换证业务允许提前多长时间办理？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "驾驶证期满换证业务允许提前多长时间办理？",
+          "document_id": "2026-02-05__szjj__12633724__驾驶证期满换证业务允许提前多长时间办理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+          "score": 0.83444
+        },
+        {
+          "rank": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.79992
+        },
+        {
+          "rank": 3,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.79792
+        },
+        {
+          "rank": 4,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.757758
+        },
+        {
+          "rank": 5,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.751205
+        }
+      ]
+    },
+    {
+      "case_id": "life-0486",
+      "question": "请问在深圳，我的驾驶证还有两个月到期能换证吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-05__szjj__12633724__驾驶证期满换证业务允许提前多长时间办理？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "驾驶证期满换证业务允许提前多长时间办理？",
+          "document_id": "2026-02-05__szjj__12633724__驾驶证期满换证业务允许提前多长时间办理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+          "score": 0.843002
+        },
+        {
+          "rank": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.815914
+        },
+        {
+          "rank": 3,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.813914
+        },
+        {
+          "rank": 4,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.798939
+        },
+        {
+          "rank": 5,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.796939
+        }
+      ]
+    },
+    {
+      "case_id": "life-0487",
+      "question": "请问在深圳，驾驶证过期前多久能办理换证？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-05__szjj__12633724__驾驶证期满换证业务允许提前多长时间办理？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "驾驶证期满换证业务允许提前多长时间办理？",
+          "document_id": "2026-02-05__szjj__12633724__驾驶证期满换证业务允许提前多长时间办理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+          "score": 0.870913
+        },
+        {
+          "rank": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.837466
+        },
+        {
+          "rank": 3,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.835466
+        },
+        {
+          "rank": 4,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.794325
+        },
+        {
+          "rank": 5,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.792325
+        }
+      ]
+    },
+    {
+      "case_id": "life-0488",
+      "question": "请问在深圳，深圳驾驶证期满换证业务怎么安排时间？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-05__szjj__12633724__驾驶证期满换证业务允许提前多长时间办理？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "驾驶证期满换证业务允许提前多长时间办理？",
+          "document_id": "2026-02-05__szjj__12633724__驾驶证期满换证业务允许提前多长时间办理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+          "score": 0.789848
+        },
+        {
+          "rank": 2,
+          "title": "深圳市各车管所地址",
+          "document_id": "2025-12-04__szjj__12532178__深圳市各车管所地址",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12532178.html",
+          "score": 0.788616
+        },
+        {
+          "rank": 3,
+          "title": "各区交警大队交通违法处理地址查询",
+          "document_id": "2025-11-21__szjj__12509802__各区交警大队交通违法处理地址查询",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12509802.html",
+          "score": 0.779296
+        },
+        {
+          "rank": 4,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.769753
+        },
+        {
+          "rank": 5,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.768411
+        }
+      ]
+    },
+    {
+      "case_id": "life-0489",
+      "question": "请问在深圳，第一次驾驶证到期换证后有效期多久？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-03-27__szjj__12706656__第一次驾驶证到期了，换发的驾驶证有效期为多久？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12706656.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "驾驶证期满换证业务允许提前多长时间办理？",
+          "document_id": "2026-02-05__szjj__12633724__驾驶证期满换证业务允许提前多长时间办理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+          "score": 0.794412
+        },
+        {
+          "rank": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.752943
+        },
+        {
+          "rank": 3,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.750943
+        },
+        {
+          "rank": 4,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.687497
+        },
+        {
+          "rank": 5,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.686543
+        }
+      ]
+    },
+    {
+      "case_id": "life-0490",
+      "question": "请问在深圳，新手驾驶证第一次换证是几年？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-03-27__szjj__12706656__第一次驾驶证到期了，换发的驾驶证有效期为多久？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12706656.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "驾驶证期满换证业务允许提前多长时间办理？",
+          "document_id": "2026-02-05__szjj__12633724__驾驶证期满换证业务允许提前多长时间办理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+          "score": 0.72969
+        },
+        {
+          "rank": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.717384
+        },
+        {
+          "rank": 3,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.715384
+        },
+        {
+          "rank": 4,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.683896
+        },
+        {
+          "rank": 5,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.681896
+        }
+      ]
+    },
+    {
+      "case_id": "life-0491",
+      "question": "请问在深圳，驾驶证第一次到期后会换成十年的吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-03-27__szjj__12706656__第一次驾驶证到期了，换发的驾驶证有效期为多久？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12706656.html",
+      "hit_rank": 2,
+      "hit_at_1": false,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.5,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "驾驶证期满换证业务允许提前多长时间办理？",
+          "document_id": "2026-02-05__szjj__12633724__驾驶证期满换证业务允许提前多长时间办理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+          "score": 0.751137
+        },
+        {
+          "rank": 2,
+          "title": "第一次驾驶证到期了，换发的驾驶证有效期为多久？",
+          "document_id": "2026-03-27__szjj__12706656__第一次驾驶证到期了，换发的驾驶证有效期为多久？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12706656.html",
+          "score": 0.740862
+        },
+        {
+          "rank": 3,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.734295
+        },
+        {
+          "rank": 4,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.732295
+        },
+        {
+          "rank": 5,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "document_id": "2004-04-30__govcn__5468932__中华人民共和国道路交通安全法实施条例",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "score": 0.673688
+        }
+      ]
+    },
+    {
+      "case_id": "life-0492",
+      "question": "请问在深圳，第一次换发驾驶证有效期怎么计算？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-03-27__szjj__12706656__第一次驾驶证到期了，换发的驾驶证有效期为多久？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12706656.html",
+      "hit_rank": 4,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.25,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "驾驶证期满换证业务允许提前多长时间办理？",
+          "document_id": "2026-02-05__szjj__12633724__驾驶证期满换证业务允许提前多长时间办理？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+          "score": 0.778505
+        },
+        {
+          "rank": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.700987
+        },
+        {
+          "rank": 3,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.698987
+        },
+        {
+          "rank": 4,
+          "title": "第一次驾驶证到期了，换发的驾驶证有效期为多久？",
+          "document_id": "2026-03-27__szjj__12706656__第一次驾驶证到期了，换发的驾驶证有效期为多久？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12706656.html",
+          "score": 0.673223
+        },
+        {
+          "rank": 5,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.668302
+        }
+      ]
+    },
+    {
+      "case_id": "life-0493",
+      "question": "请问在深圳，电子驾驶证怎么线上申领？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-03-05__szjj__12670465__电子驾驶证如何线上申领？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12670465.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "电子驾驶证如何线上申领？",
+          "document_id": "2026-03-05__szjj__12670465__电子驾驶证如何线上申领？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12670465.html",
+          "score": 0.860712
+        },
+        {
+          "rank": 2,
+          "title": "电子行驶证怎么申领？",
+          "document_id": "2025-12-20__szjj__12555427__电子行驶证怎么申领？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12555427.html",
+          "score": 0.815584
+        },
+        {
+          "rank": 3,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.751575
+        },
+        {
+          "rank": 4,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.741964
+        },
+        {
+          "rank": 5,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.694724
+        }
+      ]
+    },
+    {
+      "case_id": "life-0494",
+      "question": "请问在深圳，深圳可以用电子驾驶证吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-03-05__szjj__12670465__电子驾驶证如何线上申领？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12670465.html",
+      "hit_rank": null,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": false,
+      "reciprocal_rank": 0.0,
+      "source_group_coverage": 0.0,
+      "covered_source_groups": 0,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "深圳市公安局交通管理局电动自行车登记实施办法",
+          "document_id": "2025-07-18__szga__12286620__深圳市公安局交通管理局电动自行车登记实施办法",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12286620.html",
+          "score": 0.705736
+        },
+        {
+          "rank": 2,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.688555
+        },
+        {
+          "rank": 3,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.67948
+        },
+        {
+          "rank": 4,
+          "title": "我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+          "document_id": "2024-09-30__szjj__11577543__我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11577543.html",
+          "score": 0.629582
+        },
+        {
+          "rank": 5,
+          "title": "电子行驶证怎么申领？",
+          "document_id": "2025-12-20__szjj__12555427__电子行驶证怎么申领？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12555427.html",
+          "score": 0.621594
+        }
+      ]
+    },
+    {
+      "case_id": "life-0495",
+      "question": "请问在深圳，手机上怎么申请电子驾驶证？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-03-05__szjj__12670465__电子驾驶证如何线上申领？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12670465.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "电子驾驶证如何线上申领？",
+          "document_id": "2026-03-05__szjj__12670465__电子驾驶证如何线上申领？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12670465.html",
+          "score": 0.879828
+        },
+        {
+          "rank": 2,
+          "title": "满分教育学习在哪里参加学习？",
+          "document_id": "2026-02-05__szjj__12633759__满分教育学习在哪里参加学习？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12633759.html",
+          "score": 0.796264
+        },
+        {
+          "rank": 3,
+          "title": "电子行驶证怎么申领？",
+          "document_id": "2025-12-20__szjj__12555427__电子行驶证怎么申领？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12555427.html",
+          "score": 0.698992
+        },
+        {
+          "rank": 4,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.690208
+        },
+        {
+          "rank": 5,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.689074
+        }
+      ]
+    },
+    {
+      "case_id": "life-0496",
+      "question": "请问在深圳，电子驾驶证申领入口在哪里？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-03-05__szjj__12670465__电子驾驶证如何线上申领？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12670465.html",
+      "hit_rank": 4,
+      "hit_at_1": false,
+      "hit_at_3": false,
+      "hit_at_5": true,
+      "reciprocal_rank": 0.25,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "怎样申请一个月一天的非深号牌（短期）通行证？",
+          "document_id": "2026-04-15__szjj__12737261__怎样申请一个月一天的非深号牌短期通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12737261.html",
+          "score": 0.78188
+        },
+        {
+          "rank": 2,
+          "title": "个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "document_id": "2025-09-30__szjj__12422078__个人非深圳号牌载客汽车怎样申请一个月一天的通行证？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12422078.html",
+          "score": 0.774246
+        },
+        {
+          "rank": 3,
+          "title": "电子行驶证怎么申领？",
+          "document_id": "2025-12-20__szjj__12555427__电子行驶证怎么申领？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12555427.html",
+          "score": 0.760201
+        },
+        {
+          "rank": 4,
+          "title": "电子驾驶证如何线上申领？",
+          "document_id": "2026-03-05__szjj__12670465__电子驾驶证如何线上申领？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12670465.html",
+          "score": 0.754986
+        },
+        {
+          "rank": 5,
+          "title": "满分教育学习在哪里参加学习？",
+          "document_id": "2026-02-05__szjj__12633759__满分教育学习在哪里参加学习？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12633759.html",
+          "score": 0.698923
+        }
+      ]
+    },
+    {
+      "case_id": "life-0497",
+      "question": "请问在深圳，驾驶证绑定手机号怎么改？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-01-21__szjj__12609601__驾驶证的联系方式如何在线更改？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12609601.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "驾驶证的联系方式如何在线更改？",
+          "document_id": "2026-01-21__szjj__12609601__驾驶证的联系方式如何在线更改？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12609601.html",
+          "score": 0.831869
+        },
+        {
+          "rank": 2,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.689376
+        },
+        {
+          "rank": 3,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "document_id": "2025-05-30__szjj__12196485__我的机动车粤B123XX或驾驶证在办理车管相关业务时，提示机动车_驾驶证状态为违法未处理",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "score": 0.675301
+        },
+        {
+          "rank": 4,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.673004
+        },
+        {
+          "rank": 5,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.671004
+        }
+      ]
+    },
+    {
+      "case_id": "life-0498",
+      "question": "请问在深圳，驾驶证联系方式可以线上修改吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-01-21__szjj__12609601__驾驶证的联系方式如何在线更改？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12609601.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "驾驶证的联系方式如何在线更改？",
+          "document_id": "2026-01-21__szjj__12609601__驾驶证的联系方式如何在线更改？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12609601.html",
+          "score": 0.889041
+        },
+        {
+          "rank": 2,
+          "title": "广东省道路交通安全条例",
+          "document_id": "2023-01-13__gdtd__2634593__广东省道路交通安全条例",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "score": 0.794115
+        },
+        {
+          "rank": 3,
+          "title": "道路交通安全违法行为处理程序规定",
+          "document_id": "2021-12-25__govcn__5712868__道路交通安全违法行为处理程序规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712868.htm",
+          "score": 0.772099
+        },
+        {
+          "rank": 4,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.745424
+        },
+        {
+          "rank": 5,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.743424
+        }
+      ]
+    },
+    {
+      "case_id": "life-0499",
+      "question": "请问在深圳，驾驶证被扣押后能申请补发吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-20__szjj__12633743__驾驶证被依法扣押后能申请补发吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633743.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "驾驶证被依法扣押后能申请补发吗？",
+          "document_id": "2026-02-20__szjj__12633743__驾驶证被依法扣押后能申请补发吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633743.html",
+          "score": 0.95123
+        },
+        {
+          "rank": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.870466
+        },
+        {
+          "rank": 3,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.868466
+        },
+        {
+          "rank": 4,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.83735
+        },
+        {
+          "rank": 5,
+          "title": "交通事故处理流程",
+          "document_id": "2021-03-17__szjj__8614513__交通事故处理流程",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "score": 0.802403
+        }
+      ]
+    },
+    {
+      "case_id": "life-0500",
+      "question": "请问在深圳，驾驶证被依法扣押还能补办一本吗？",
+      "case_type": "life_scenario",
+      "expected_document_id": "2026-02-20__szjj__12633743__驾驶证被依法扣押后能申请补发吗？",
+      "expected_source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633743.html",
+      "hit_rank": 1,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "hit_at_5": true,
+      "reciprocal_rank": 1.0,
+      "source_group_coverage": 1.0,
+      "covered_source_groups": 1,
+      "required_source_groups": 1,
+      "top_sources": [
+        {
+          "rank": 1,
+          "title": "驾驶证被依法扣押后能申请补发吗？",
+          "document_id": "2026-02-20__szjj__12633743__驾驶证被依法扣押后能申请补发吗？",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633743.html",
+          "score": 0.933292
+        },
+        {
+          "rank": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "document_id": "2025-03-04__szga__12054122__关于修改机动车驾驶证申领和使用规定的决定公安部令第172号",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "score": 0.861753
+        },
+        {
+          "rank": 3,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.859753
+        },
+        {
+          "rank": 4,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.821171
+        },
+        {
+          "rank": 5,
+          "title": "机动车驾驶证申领和使用规定",
+          "document_id": "2021-12-27__govcn__5712881__机动车驾驶证申领和使用规定",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "score": 0.797897
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+batch_001 retrieval done: recall@5=1.0 cases=25
+batch_001 answer done: pass=0.72 cases=25
+batch_002 retrieval done: recall@5=0.96 cases=25
+embedding_retry=1/5 wait=2s error=ProxyError
+batch_002 answer done: pass=0.84 cases=25
+batch_003 retrieval done: recall@5=0.96 cases=25
+embedding_retry=1/5 wait=2s error=ProxyError
+batch_003 answer done: pass=0.76 cases=25
+embedding_retry=1/5 wait=2s error=ProxyError
+batch_004 retrieval done: recall@5=0.96 cases=25
+embedding_retry=1/5 wait=2s error=ProxyError
+batch_004 answer done: pass=0.56 cases=25
+batch_005 retrieval done: recall@5=1.0 cases=25
+batch_005 answer done: pass=0.92 cases=25
+embedding_retry=1/5 wait=2s error=ProxyError
+batch_006 retrieval done: recall@5=0.92 cases=25
+batch_006 answer done: pass=0.76 cases=25
+batch_007 retrieval done: recall@5=0.56 cases=25
+embedding_retry=1/5 wait=2s error=ProxyError
+batch_007 answer done: pass=0.4 cases=25
+embedding_retry=1/5 wait=2s error=SSLError
+embedding_retry=1/5 wait=2s error=ProxyError
+batch_008 retrieval done: recall@5=0.88 cases=25
+batch_008 answer done: pass=0.76 cases=25
+batch_009 retrieval done: recall@5=0.84 cases=25
+embedding_retry=1/5 wait=2s error=ProxyError
+batch_009 answer done: pass=0.76 cases=25
+embedding_retry=1/5 wait=2s error=ProxyError
+batch_010 retrieval done: recall@5=0.96 cases=25
+embedding_retry=1/5 wait=2s error=ProxyError
+batch_010 answer done: pass=0.64 cases=25
+batch_011 retrieval done: recall@5=1.0 cases=25
+batch_011 answer done: pass=0.8125 cases=25
+batch_012 retrieval done: recall@5=1.0 cases=25
+embedding_retry=1/5 wait=2s error=ProxyError
+embedding_retry=1/5 wait=2s error=SSLError
+embedding_retry=1/5 wait=2s error=ProxyError
+batch_012 answer done: pass=1.0 cases=25
+embedding_retry=1/5 wait=2s error=ProxyError
+batch_013 retrieval done: recall@5=0.96 cases=25
+embedding_retry=1/5 wait=2s error=ProxyError
+batch_013 answer done: pass=0.68 cases=25
+embedding_retry=1/5 wait=2s error=SSLError
+batch_014 retrieval done: recall@5=0.96 cases=25
+batch_014 answer done: pass=0.84 cases=25
+batch_015 retrieval done: recall@5=0.92 cases=25
+batch_015 answer done: pass=0.48 cases=25
+embedding_retry=1/5 wait=2s error=ProxyError
+batch_016 retrieval done: recall@5=1.0 cases=25
+batch_016 answer done: pass=0.88 cases=25
+embedding_retry=1/5 wait=2s error=ProxyError
+batch_017 retrieval done: recall@5=0.96 cases=25
+batch_017 answer done: pass=0.76 cases=25
+batch_018 retrieval done: recall@5=0.72 cases=25
+embedding_retry=1/5 wait=2s error=ProxyError
+batch_018 answer done: pass=0.68 cases=25
+batch_019 retrieval done: recall@5=0.68 cases=25
+embedding_retry=1/5 wait=2s error=ProxyError
+batch_019 answer done: pass=0.56 cases=25
+batch_020 retrieval done: recall@5=0.8 cases=25
+batch_020 answer done: pass=0.64 cases=25
+{'case_count': 500, 'batch_count': 20, 'batch_size': 25, 'retrieval': {'total_cases': 500, 'scored_cases': 480, 'out_of_scope_cases': 20, 'top_k': 5, 'use_vector': True, 'use_rerank': True, 'workers': 25, 'recall_at_1': 0.7333, 'recall_at_3': 0.8458, 'recall_at_5': 0.8979, 'mrr': 0.797, 'avg_source_group_coverage': 0.8479, 'full_source_group_hit_rate': 0.8479, 'miss_count': 49, 'elapsed_seconds': 513.645, 'avg_latency_seconds': 1.027, 'batch_count': 20}, 'answer': {'total_cases': 500, 'answer_scored_cases': 480, 'out_of_scope_cases': 20, 'top_k': 5, 'use_vector': True, 'use_rerank': True, 'workers': 25, 'answer_pass_rate': 0.7146, 'source_correct_rate': 0.7979, 'avg_term_coverage': 0.7189, 'avg_source_group_coverage': 0.7979, 'out_of_scope_accuracy': 0.8, 'elapsed_seconds': 882.468, 'avg_latency_seconds': 1.765, 'batch_count': 20}, 'report_path': 'C:\\深圳交规助手\\docs\\rag_evaluation_report.md'}

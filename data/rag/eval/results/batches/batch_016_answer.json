@@ -1,0 +1,813 @@
+{
+  "summary": {
+    "total_cases": 25,
+    "answer_scored_cases": 25,
+    "out_of_scope_cases": 0,
+    "top_k": 5,
+    "use_vector": true,
+    "use_rerank": true,
+    "workers": 25,
+    "answer_pass_rate": 0.88,
+    "source_correct_rate": 0.92,
+    "avg_term_coverage": 0.7913,
+    "avg_source_group_coverage": 0.92,
+    "out_of_scope_accuracy": 0.0,
+    "elapsed_seconds": 23.867,
+    "avg_latency_seconds": 0.955
+  },
+  "results": [
+    {
+      "case_id": "life-0376",
+      "question": "请问在深圳，五一去大小梅沙和大鹏要预约吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.8,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据您提供的信息，五一假期驾驶机动车前往大小梅沙和大鹏半岛需要预约。\n\n依据深圳市公安局交通警察局发布的官方说明，在2025年5月1日至10月8日期间的所有双休日和法定节假日，东部景区（包含梅沙片区和大鹏半岛）实行临时交通管制及预约通行措施，自驾的9座以下小型客车需提前预约 [1]。五一劳动节属于法定节假日，因此适用该预约规定。\n\n您可以通过“深圳交警”微信公众号进行预约 [1]。未预约进入管制区域的，将根据《深圳经济特区道路交通安全违法行为处罚条例》处300元罚款，并根据《道路交通安全违法行为记分管理办法》记1分 [1]。\n\n请注意，当前日期为2026年4月29日，上述2025年的预约措施已过有效期。关于2026年五一假期的具体预约安排，知识库中未找到足够官方依据，建议您通过“深圳交警”官方渠道核实最新通告。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "临近五一假期，驾驶机动车去大小梅沙、大鹏需要预约吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12151100.html",
+          "publish_date": "2025-04-29",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.9362427990100738
+        }
+      ]
+    },
+    {
+      "case_id": "life-0377",
+      "question": "请问在深圳，去梅沙片区开车需要预约吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据您的问题，结合当前日期（2026年4月29日，星期三），前往梅沙片区需要预约。\n\n依据深圳市公安局交通警察局发布的现行规定，2025年5月1日至10月8日期间的所有双休日和法定节假日，东部景区（含梅沙片区）实行预约通行措施，9座以下小型客车自驾进入需提前预约 [1]。\n\n今天是2026年4月29日，为星期三，属于工作日，不在上述规定的双休日及法定节假日范围内。因此，今天前往梅沙片区开车不需要预约。\n\n但请注意，该预约通行措施的生效时段为每年5月1日至10月8日。当前日期虽在4月，但临近五一假期。如果您计划在2026年5月1日及之后的规定时段内前往，则必须预约。预约可通过“深圳交警”微信公众号等官方渠道办理 [1]。未预约进入管制区域的，将面临罚款300元、记1分的处罚 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "临近五一假期，驾驶机动车去大小梅沙、大鹏需要预约吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12151100.html",
+          "publish_date": "2025-04-29",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.9370032431437958
+        }
+      ]
+    },
+    {
+      "case_id": "life-0378",
+      "question": "请问在深圳，临近假期去海边开车要不要预约？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.8,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据您提供的信息，当前日期为2026年4月29日（星期三），临近五一假期。关于驾驶机动车前往深圳东部景区（大小梅沙、大鹏半岛）是否需要预约，情况如下：\n\n需要预约。根据深圳市公安局交通警察局的规定，2025年5月1日至10月8日期间的所有双休日及法定节假日，东部景区（梅沙片区、大鹏半岛）实行临时交通管制及预约通行措施，9座以下小型客车自驾前往需提前预约 [1][2]。五一假期属于法定节假日，因此在此期间前往上述区域必须预约。\n\n您可通过“深圳交警”微信公众号进行预约操作 [1]。未预约进入管制区域的，将依据《深圳经济特区道路交通安全违法行为处罚条例》处300元罚款，并依据《道路交通安全违法行为记分管理办法》记1分 [1]。\n\n请注意，当前日期（4月29日）虽为工作日且临近假期，但预约措施仅针对节假日及双休日实施，工作日无需预约 [2]。您计划出行的时间若在五一假期内，则必须预约。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "临近五一假期，驾驶机动车去大小梅沙、大鹏需要预约吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12151100.html",
+          "publish_date": "2025-04-29",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.8980487423075746
+        },
+        {
+          "index": 2,
+          "title": "1月份的工作日私家车去往大鹏半岛需要提前预约吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/TXZZS/content/post_12584056.html",
+          "publish_date": "2026-01-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/通行证与预约通行",
+          "score": 0.8607998324847278
+        }
+      ]
+    },
+    {
+      "case_id": "life-0379",
+      "question": "请问在深圳，我开车闯红灯会怎么处罚？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳现行规定，驾驶机动车闯红灯的处罚如下：\n\n1. 罚款：依据《深圳经济特区道路交通安全违法行为处罚条例》（2019年修正）第二十条，处五百元罚款。如果一年内有该行为三次以上，从第三次起每次处一千元罚款；五次以上的，除罚款外，从第五次起每次并处暂扣机动车驾驶证三个月。[1]\n2. 记分：依据《道路交通安全违法行为记分管理办法》（公安部令第163号）第十条第八款，一次记6分。[1]\n\n请注意，以上处罚标准以现行有效的法规为准，实际执法中还需服从现场交通警察的指挥。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳驾驶机动车“闯红灯”会被如何处罚？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12091270.html",
+          "publish_date": "2025-03-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.904694323450126
+        }
+      ]
+    },
+    {
+      "case_id": "life-0380",
+      "question": "请问在深圳，深圳机动车闯红灯罚多少钱？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《深圳经济特区道路交通安全违法行为处罚条例》（2019年修正）第二十条规定，驾驶机动车不按交通信号灯规定通行的，处五百元罚款。一年内有前款行为三次以上的，从第三次起每次处一千元罚款；五次以上的，除罚款外，从第五次起每次并处暂扣机动车驾驶证三个月。同时，根据《道路交通安全违法行为记分管理办法》（公安部令第163号）第十条第八款规定，该违法行为一次记6分。[1]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳驾驶机动车“闯红灯”会被如何处罚？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12091270.html",
+          "publish_date": "2025-03-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.8844653981683418
+        }
+      ]
+    },
+    {
+      "case_id": "life-0381",
+      "question": "请问在深圳，不小心闯了红灯可以不处理吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "不可以不处理。在深圳驾驶机动车闯红灯属于交通违法行为，必须接受处罚。\n\n根据现行规定，驾驶机动车不按交通信号灯规定通行的，处五百元罚款；一年内有前款行为三次以上的，从第三次起每次处一千元罚款；五次以上的，除罚款外，从第五次起每次并处暂扣机动车驾驶证三个月。同时，该违法行为一次记6分 [1]。\n\n如果违法行为人不主动处理，可能导致罚款金额因逾期产生滞纳金，并影响驾驶证记分更新、车辆年检等业务办理。因此，建议您及时通过深圳交警官方渠道查询并处理该违法记录。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳驾驶机动车“闯红灯”会被如何处罚？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12091270.html",
+          "publish_date": "2025-03-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.8467115359926315
+        }
+      ]
+    },
+    {
+      "case_id": "life-0382",
+      "question": "请问在深圳，黄灯变红灯时冲过去算闯红灯吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《中华人民共和国道路交通安全法实施条例》及深圳交警的官方解释，黄灯亮时，已越过停止线的车辆可以继续通行；红灯亮时，禁止车辆通行 [4]。因此，判断是否构成“闯红灯”的关键在于车辆是否在红灯亮起前已越过停止线。\n\n如果在黄灯变红灯的瞬间，车辆还未越过停止线，却继续冲过去，属于“驾驶机动车不按交通信号灯规定通行”的违法行为，即闯红灯。在深圳，该行为将被处五百元罚款，并记6分 [1]。若一年内有三次以上该行为，从第三次起每次处一千元罚款；五次以上的，从第五次起每次还将并处暂扣机动车驾驶证三个月 [1]。\n\n请注意，即使路口没有交警现场执法，遍布深圳的交通技术监控设备也会自动抓拍此类违法行为 [3][5]。最终是否构成违法及处罚，仍需以现场交通标志标线和交警的最终认定为准。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳驾驶机动车“闯红灯”会被如何处罚？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12091270.html",
+          "publish_date": "2025-03-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.8238889273221971
+        },
+        {
+          "index": 3,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "publish_date": "2026-03-05",
+          "effective_date": "2026-03-05",
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/电子抓拍与取证",
+          "score": 0.7275507701736584
+        },
+        {
+          "index": 4,
+          "title": "机动车信号灯和非机动车信号灯表示？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10858242.html",
+          "publish_date": "2023-09-27",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/路口通行",
+          "score": 0.7247466723358574
+        },
+        {
+          "index": 5,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "publish_date": "2026-04-22",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/电子抓拍与取证",
+          "score": 0.7195512525803825
+        }
+      ]
+    },
+    {
+      "case_id": "life-0383",
+      "question": "请问在深圳，深圳驾驶机动车违反信号灯有什么后果？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《深圳经济特区道路交通安全违法行为处罚条例》（2019年修正）第二十条规定，驾驶机动车不按交通信号灯规定通行的，处五百元罚款。一年内有前款行为三次以上的，从第三次起每次处一千元罚款；五次以上的，除罚款外，从第五次起每次并处暂扣机动车驾驶证三个月。同时，根据《道路交通安全违法行为记分管理办法》（公安部令第163号）第十条第八款规定，驾驶机动车不按交通信号灯指示通行的，一次记6分。[1]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳驾驶机动车“闯红灯”会被如何处罚？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12091270.html",
+          "publish_date": "2025-03-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.9307189597898354
+        }
+      ]
+    },
+    {
+      "case_id": "life-0384",
+      "question": "请问在深圳，我为了避让救护车压线了怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.8,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据您描述的情况，因避让正在执行紧急任务的救护车而压线，属于法律规定的应当避让特殊车辆的情形。您不应因此受到处罚。\n\n1. 法律依据：根据《深圳经济特区道路交通安全违法行为处罚条例》第二十二条第一项，驾驶机动车不按照规定避让执行紧急任务的警车、消防车、救护车、工程救险车的，会被处罚 [1]。反之，您主动避让的行为是符合法律要求的。\n\n2. 后续处理：如果您的车辆因避让救护车被交通技术监控设备记录为“违反禁止标线指示”的交通违法行为，您可以携带身份证、行驶证和驾驶证前往深圳市车管所业务窗口或各辖区大队违法处理窗口，向民警说明情况，申请核实并撤销该笔记录 [4]。您也可以致电“深圳交警”热线0755-83333333咨询处理 [4]。\n\n需要提醒您，避让时应在确保安全的前提下进行，并尽可能保留行车记录仪录像等证据，以便后续说明情况。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳经济特区内，驾驶机动车没有避让正在执行任务救护车、警车、消防车，会被处罚吗？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10748917.html",
+          "publish_date": "2023-07-31",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/特殊车辆优先",
+          "score": 0.9256037068835771
+        },
+        {
+          "index": 4,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "publish_date": "2025-05-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.7318583250245678
+        }
+      ]
+    },
+    {
+      "case_id": "life-0385",
+      "question": "请问在深圳，为了让救护车闯红灯被拍了怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.8,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据您提供的情况，因避让执行紧急任务的救护车而闯红灯被记录，您可以依法申请消除该违法记录。\n\n具体依据如下：\n\n根据《深圳经济特区道路交通安全违法行为处罚条例》第三十九条第四项的规定，因紧急避让或者协助警车、消防车、救护车、救险车等执行紧急任务而有违法记录的，当事人可以向市公安机关交通管理部门申请核查，经查证属实的，应当消除该违法记录 [5]。\n\n处理建议：\n您可以携带身份证、行驶证和驾驶证，前往深圳市车管所业务窗口或各辖区大队违法处理窗口申请核查。您也可以致电“深圳交警”热线 0755-83333333 咨询具体办理流程 [3]。\n\n需要特别提示的是，您必须能够提供充分证据证明当时确属为避让正在执行紧急任务的救护车，例如清晰的行车记录仪视频等，以便交警部门核查。",
+      "sources": [
+        {
+          "index": 3,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "publish_date": "2025-05-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.7619425084671555
+        },
+        {
+          "index": 5,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "source_org": "广东省人民政府门户网站（来源：广东人大网）",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "publish_date": "2024-09-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.7431388955440347
+        }
+      ]
+    },
+    {
+      "case_id": "life-0386",
+      "question": "请问在深圳，遇到正在执行任务的救护车必须让吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.8,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "在深圳，遇到正在执行任务的救护车必须让行。\n\n根据《中华人民共和国道路交通安全法》第五十三条，警车、消防车、救护车、工程救险车执行紧急任务时，在确保安全的前提下，不受行驶路线、行驶方向、行驶速度和信号灯的限制，其他车辆和行人应当让行 [2]。\n\n如果驾驶机动车不按规定避让，依据《深圳经济特区道路交通安全违法行为处罚条例》第二十二条第一项，将由市公安机关交通管理部门处一千元罚款，并记3分 [1]。\n\n需要注意的是，让行义务针对的是正在执行紧急任务的救护车。非执行紧急任务时，救护车不享有上述道路优先通行权 [2]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳经济特区内，驾驶机动车没有避让正在执行任务救护车、警车、消防车，会被处罚吗？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10748917.html",
+          "publish_date": "2023-07-31",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/特殊车辆优先",
+          "score": 0.8761107581962275
+        },
+        {
+          "index": 2,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7545627976309612
+        }
+      ]
+    },
+    {
+      "case_id": "life-0387",
+      "question": "请问在深圳，不避让救护车、警车、消防车会被处罚吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.8,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《深圳经济特区道路交通安全违法行为处罚条例》第二十二条第一项，驾驶机动车不按照规定避让执行紧急任务的警车、消防车、救护车、工程救险车的，由市公安机关交通管理部门处一千元罚款，记3分。[1]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳经济特区内，驾驶机动车没有避让正在执行任务救护车、警车、消防车，会被处罚吗？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_10748917.html",
+          "publish_date": "2023-07-31",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "通行规则细则/特殊车辆优先",
+          "score": 0.9631917334571272
+        }
+      ]
+    },
+    {
+      "case_id": "life-0388",
+      "question": "请问在深圳，避让消防车产生交通违法记录能不能申请处理？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.8,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据《深圳经济特区道路交通安全违法行为处罚条例》第三十九条第四项的规定，因紧急避让或者协助警车、消防车、救护车、救险车等执行紧急任务而有违法记录的，当事人可以向市公安机关交通管理部门申请核查，经查证属实的，应当消除该违法记录 [2]。因此，在深圳因避让消防车产生的交通违法记录，可以申请处理。",
+      "sources": [
+        {
+          "index": 2,
+          "title": "深圳经济特区道路交通安全违法行为处罚条例",
+          "source_org": "广东省人民政府门户网站（来源：广东人大网）",
+          "source_url": "https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2529991.html",
+          "publish_date": "2024-09-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/深圳地方性条例",
+          "score": 0.8574796277780001
+        }
+      ]
+    },
+    {
+      "case_id": "life-0389",
+      "question": "请问在深圳，开车手持手机打电话会被处罚吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳现行交通法规，驾驶机动车时手持操作移动电话、电子设备（包括拨打、接听手持电话等妨碍安全驾驶的行为），会被处罚。\n\n具体处罚标准如下：\n罚款三百元，并记3分 [1]。\n\n该处罚依据为《深圳经济特区道路交通安全违法行为处罚条例》（2019年修正）第十三条第七项，以及《道路交通安全违法行为记分管理办法》（公安部令第163号）第十一条第六项 [1]。目前，深圳已启用多套交通技术监控设备，专门用于抓拍驾驶时手动操作移动电话、电子设备等违法行为 [3]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11577543.html",
+          "publish_date": "2024-09-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.9309281486376662
+        },
+        {
+          "index": 3,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "publish_date": "2026-04-22",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/电子抓拍与取证",
+          "score": 0.7207357481935731
+        }
+      ]
+    },
+    {
+      "case_id": "life-0390",
+      "question": "请问在深圳，开车看手机导航被交警看到会怎样？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《深圳经济特区道路交通安全违法行为处罚条例》（2019年修正）第十三条第七项规定，驾驶机动车手持操作移动电话、电子设备或者有其他妨碍安全驾驶行为的，处三百元罚款。同时，根据《道路交通安全违法行为记分管理办法》（公安部令第163号）第十一条第六项规定，此类妨碍安全驾驶的行为一次记3分。[1]\n\n开车时手持手机查看导航，属于手持操作电子设备的行为，会被认定为妨碍安全驾驶。即使车辆处于静止状态（如等红灯），只要在驾驶过程中手持操作，同样可能被查处。此外，深圳已启用多套交通技术监控设备，专门抓拍驾驶机动车手动操作移动电话、电子设备等违法行为，即使没有交警现场执法，也可能被电子警察记录。[2]\n\n因此，在深圳开车时手持手机看导航，一旦被交警现场查处或被电子监控设备抓拍，将面临三百元罚款并记3分的处罚。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11577543.html",
+          "publish_date": "2024-09-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.8436597341813522
+        },
+        {
+          "index": 2,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "publish_date": "2026-04-22",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/电子抓拍与取证",
+          "score": 0.716704681516106
+        }
+      ]
+    },
+    {
+      "case_id": "life-0391",
+      "question": "请问在深圳，驾驶机动车时拿着手机接电话可以吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《深圳经济特区道路交通安全违法行为处罚条例》（2019年修正）第十三条第七项，驾驶机动车手持操作移动电话、电子设备或者有其他妨碍安全驾驶行为的，处三百元罚款。同时，根据《道路交通安全违法行为记分管理办法》（公安部令第163号）第十一条第六项，驾驶机动车有拨打、接听手持电话等妨碍安全驾驶行为的，一次记3分。[1]\n\n此外，《中华人民共和国道路交通安全法实施条例》第六十二条第三项也明确规定，驾驶机动车不得有拨打接听手持电话、观看电视等妨碍安全驾驶的行为。[3]\n\n因此，在深圳驾驶机动车时，拿着手机接电话属于违法行为，会被处以罚款并记分。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11577543.html",
+          "publish_date": "2024-09-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.890050372131317
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7176432898522032
+        }
+      ]
+    },
+    {
+      "case_id": "life-0392",
+      "question": "请问在深圳，等红灯时手持手机算违法吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《深圳经济特区道路交通安全违法行为处罚条例》（2019年修正）第十三条第七项规定，驾驶机动车手持操作移动电话、电子设备或者有其他妨碍安全驾驶行为的，处三百元罚款；同时依据《道路交通安全违法行为记分管理办法》（公安部令第163号）第十一条第六项，此类行为一次记3分 [1]。该规定并未区分车辆处于行驶状态还是等候红灯状态，只要驾驶人在驾驶机动车过程中存在手持操作电子设备的行为，即构成违法。因此，在深圳等红灯时手持手机，属于违法行为。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11577543.html",
+          "publish_date": "2024-09-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.8912420786950471
+        }
+      ]
+    },
+    {
+      "case_id": "life-0393",
+      "question": "请问在深圳，深圳开车用电子设备有什么处罚？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.25,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "在深圳驾驶机动车时，手持操作移动电话、电子设备或者有其他妨碍安全驾驶行为的，处三百元罚款，并一次记3分。[1]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我在驾驶机动车时手持电子设备拨打电话会被交警处罚吗？",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_11577543.html",
+          "publish_date": "2024-09-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.9210188765817886
+        }
+      ]
+    },
+    {
+      "case_id": "life-0394",
+      "question": "请问在深圳，深圳开车不礼让行人会处罚吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "在深圳经济特区内，驾驶机动车不礼让行人会被处罚。\n\n根据《深圳经济特区道路交通安全违法行为处罚条例》第十七条第一款规定，驾驶机动车行经无交通信号灯控制的人行横道，或者行经显示绿色交通信号灯的人行横道时，未减速行驶，或者遇行人正在通过时未停车避让的，处五百元罚款 [1]。同时，根据《道路交通安全违法行为记分管理办法》第十一条第七款规定，此类违法行为一次记3分 [1]。\n\n请注意，上述规定明确了特定场景下的礼让义务。在实际驾驶中，即使未列入上述具体条文的其他情形，驾驶人也应遵守交通标志标线和现场交警的指挥，确保行人安全。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳经济特区内，驾驶机动车没有礼让行人，会被处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12658815.html",
+          "publish_date": "2026-02-28",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.9081955605147035
+        }
+      ]
+    },
+    {
+      "case_id": "life-0395",
+      "question": "请问在深圳，斑马线前没让行人会被罚吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "在深圳，斑马线前未礼让行人会被处罚。根据《深圳经济特区道路交通安全违法行为处罚条例》第十七条第一款，驾驶机动车行经无交通信号灯控制的人行横道，或者行经显示绿色交通信号灯的人行横道时，未减速行驶，或者遇行人正在通过时未停车避让的，处五百元罚款 [1]。同时，依据《道路交通安全违法行为记分管理办法》第十一条第七款，该行为还会被一次记3分 [1]。\n\n请注意，深圳已启用多套交通技术监控设备，专门抓拍“驾驶机动车行经无交通信号灯控制的人行横道或者行经显示绿色交通信号灯的人行横道，未减速行驶或者遇行人正在通过时未停车避让”等违法行为 [4][5]。因此，即使没有交警现场执法，也可能被电子警察记录并处罚。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳经济特区内，驾驶机动车没有礼让行人，会被处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12658815.html",
+          "publish_date": "2026-02-28",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.8803355523337709
+        },
+        {
+          "index": 4,
+          "title": "关于公布启用60套交通技术监控设备的公告",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/ZWGK/QT/GSGG/content/post_12747262.html",
+          "publish_date": "2026-04-22",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/电子抓拍与取证",
+          "score": 0.7446288215160162
+        },
+        {
+          "index": 5,
+          "title": "关于公布启用64套交通技术监控设备的公告",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/12/12669/post_12669062.html",
+          "publish_date": "2026-03-05",
+          "effective_date": "2026-03-05",
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/电子抓拍与取证",
+          "score": 0.7423959214959485
+        }
+      ]
+    },
+    {
+      "case_id": "life-0396",
+      "question": "请问在深圳，行人正在过马路，我开过去算不礼让吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《深圳经济特区道路交通安全违法行为处罚条例》第十七条第一款规定，驾驶机动车行经无交通信号灯控制的人行横道，或者行经显示绿色交通信号灯的人行横道，遇行人正在通过时未停车避让的，属于不礼让行人的违法行为，处五百元罚款；同时依据《道路交通安全违法行为记分管理办法》第十一条第七款，一次记3分。[1]\n\n因此，如果行人正在通过上述类型的人行横道，您直接开过去未停车避让，即构成不礼让行人。需注意，即使未列入上述具体情形，驾驶行为仍须遵守现场交通标志标线和交警指挥。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳经济特区内，驾驶机动车没有礼让行人，会被处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12658815.html",
+          "publish_date": "2026-02-28",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.8980136432297693
+        }
+      ]
+    },
+    {
+      "case_id": "life-0397",
+      "question": "请问在深圳，不礼让行人的处罚依据是什么？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "在深圳，驾驶机动车不礼让行人的处罚依据如下：\n\n根据《深圳经济特区道路交通安全违法行为处罚条例》第十七条第一款规定，驾驶机动车行经无交通信号灯控制的人行横道，或者行经显示绿色交通信号灯的人行横道，未减速行驶或者遇行人正在通过时未停车避让的，处五百元罚款。同时，根据《道路交通安全违法行为记分管理办法》第十一条第七款规定，驾驶机动车行经人行横道不按规定减速、停车、避让行人的，一次记3分。[1]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳经济特区内，驾驶机动车没有礼让行人，会被处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12658815.html",
+          "publish_date": "2026-02-28",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.9213381908340608
+        }
+      ]
+    },
+    {
+      "case_id": "life-0398",
+      "question": "请问在深圳，深圳变道不打转向灯会处罚吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "在深圳经济特区内，驾驶机动车变更车道时不打转向灯会被处罚。根据《深圳经济特区道路交通安全违法行为处罚条例》第十三条第五款规定，处三百元罚款；同时根据《道路交通安全违法行为记分管理办法》第十二条第三款规定，一次记1分。[1]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳经济特区内，驾驶机动车变更车道时不打转向灯会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12465082.html",
+          "publish_date": "2025-10-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.923235338480355
+        }
+      ]
+    },
+    {
+      "case_id": "life-0399",
+      "question": "请问在深圳，我变道忘了打灯被拍了怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《深圳经济特区道路交通安全违法行为处罚条例》第十三条第五款规定，驾驶机动车变更车道时不按规定使用转向灯的，处三百元罚款。同时，根据《道路交通安全违法行为记分管理办法》第十二条第三款规定，此项违法行为一次记1分。[1]\n\n您应尽快处理该违法记录。可携带本人身份证、行驶证和驾驶证前往深圳市车管所业务窗口或各辖区大队违法处理窗口办理。如有疑问，也可致电“深圳交警”热线0755-83333333咨询。[3]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳经济特区内，驾驶机动车变更车道时不打转向灯会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12465082.html",
+          "publish_date": "2025-10-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.929478323681206
+        },
+        {
+          "index": 3,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "publish_date": "2025-05-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.7858393215702962
+        }
+      ]
+    },
+    {
+      "case_id": "life-0400",
+      "question": "请问在深圳，开车变道必须提前打灯吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "是的，在深圳开车变道必须提前打转向灯。\n\n根据国家法规和深圳经济特区的具体规定，驾驶机动车变更车道时，应当提前开启转向灯。具体依据如下：\n\n1. 根据《中华人民共和国道路交通安全法实施条例》第五十七条，机动车向左或向右变更车道时，应当提前开启相应方向的转向灯 [2]。\n2. 在深圳经济特区内，根据《深圳经济特区道路交通安全违法行为处罚条例》第十三条第五款，驾驶机动车变更车道时不按规定使用转向灯的，处三百元罚款 [1]。\n3. 同时，根据《道路交通安全违法行为记分管理办法》第十二条第三款，不按规定使用灯光的行为，一次记1分 [1]。\n\n因此，在深圳变更车道必须提前打灯，否则将面临罚款和记分的处罚。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "在深圳经济特区内，驾驶机动车变更车道时不打转向灯会被交警处罚吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12465082.html",
+          "publish_date": "2025-10-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.9146672505790577
+        },
+        {
+          "index": 2,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.770650237618911
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1053 @@
+{
+  "summary": {
+    "total_cases": 25,
+    "answer_scored_cases": 25,
+    "out_of_scope_cases": 0,
+    "top_k": 5,
+    "use_vector": true,
+    "use_rerank": true,
+    "workers": 25,
+    "answer_pass_rate": 0.64,
+    "source_correct_rate": 0.68,
+    "avg_term_coverage": 0.7767,
+    "avg_source_group_coverage": 0.68,
+    "out_of_scope_accuracy": 0.0,
+    "elapsed_seconds": 32.012,
+    "avg_latency_seconds": 1.28
+  },
+  "results": [
+    {
+      "case_id": "life-0476",
+      "question": "请问在深圳，事故不适用调解时交警会怎么处理？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 1.0,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据《道路交通事故处理程序规定》，有下列情形之一的，不适用调解，交通警察可以在道路交通事故认定书上载明有关情况后，将道路交通事故认定书送达当事人：（一）当事人对道路交通事故认定有异议的；（二）当事人拒绝在道路交通事故认定书上签名的；（三）当事人不同意调解的。[1]\n\n此外，如果当事人申请调解超过法定时限或者对道路交通事故认定有异议，公安机关交通管理部门会制作《道路交通事故处理（不调解）通知书》，说明不予调解的理由和依据，送达当事人并告知其可以向人民法院提起民事诉讼或者申请人民调解委员会进行调解。[2]\n\n对于损害赔偿争议，当事人也可以直接向人民法院提起民事诉讼，或者申请人民调解委员会进行调解。[2][3]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "道路交通事故处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712900.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2018-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.8694989811157026
+        },
+        {
+          "index": 2,
+          "title": "交通事故处理流程",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "publish_date": "2021-03-17",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故处理流程",
+          "score": 0.7606717151886054
+        },
+        {
+          "index": 3,
+          "title": "当事人对交通事故损坏赔偿有争议的怎么处理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9404184.html",
+          "publish_date": "2021-11-29",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.7562569621654859
+        }
+      ]
+    },
+    {
+      "case_id": "life-0477",
+      "question": "请问在深圳，发生交通事故交强险怎么赔？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行有效的法律法规，在深圳发生交通事故后，交强险的赔偿规则如下：\n\n1. 赔偿范围与责任限额\n被保险机动车发生道路交通事故，造成本车人员、被保险人以外的受害人人身伤亡、财产损失的，由保险公司依法在机动车交通事故责任强制保险责任限额范围内予以赔偿。道路交通事故的损失是由受害人故意造成的，保险公司不予赔偿。[1]\n\n2. 特殊情形下的垫付与追偿\n有下列情形之一的，保险公司在交强险责任限额范围内垫付抢救费用，并有权向致害人追偿；但对于造成的财产损失，保险公司不承担赔偿责任：\n(1) 驾驶人未取得驾驶资格或者醉酒的；\n(2) 被保险机动车被盗抢期间肇事的；\n(3) 被保险人故意制造道路交通事故的。[1]\n\n3. 特定违法情形下的人身损害赔偿\n驾驶人未取得驾驶资格、醉酒、服用国家管制的精神药品或者麻醉药品后驾驶机动车发生交通事故，导致第三人人身损害的，当事人请求保险公司在交强险责任限额范围内予以赔偿的，人民法院应予支持。[2]\n\n4. 多车事故的赔偿分摊\n多辆机动车发生交通事故造成第三人损害，损失超出各机动车交强险责任限额之和的，由各保险公司在各自责任限额范围内承担赔偿责任；损失未超出各机动车交强险责任限额之和的，当事人可请求各保险公司按照其责任限额与责任限额之和的比例承担赔偿责任。如果部分机动车未投保交强险，当事人可请求先由已承保交强险的保险公司在责任限额范围内予以赔偿，保险公司就超出其应承担的部分可向未投保方追偿。[2]\n\n5. 机动车与非机动车、行人事故的赔偿\n机动车与非机动车驾驶人、行人之间发生交通事故，造成人身伤亡、财产损失的，由保险公司在交强险责任限额范围内予以赔偿。不足的部分，再根据非机动车驾驶人、行人的事故责任比例，由机动车一方承担相应赔偿责任。[3]\n\n请注意，上述赔偿规则均以交强险责任限额为限，超出部分需按事故责任另行处理。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "机动车交通事故责任强制保险条例",
+          "source_org": "国务院",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413475081cf7&title=%E6%9C%BA%E5%8A%A8%E8%BD%A6%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E8%B4%A3%E4%BB%BB%E5%BC%BA%E5%88%B6%E4%BF%9D%E9%99%A9%E6%9D%A1%E4%BE%8B",
+          "publish_date": "2019-03-02",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.7673748103113069
+        },
+        {
+          "index": 2,
+          "title": "最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "source_org": "最高人民法院",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff808181799def980179b09032ff17a9&title=%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E6%8D%9F%E5%AE%B3%E8%B5%94%E5%81%BF%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A",
+          "publish_date": "2020-12-29",
+          "effective_date": "2021-01-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.7373421909158813
+        },
+        {
+          "index": 3,
+          "title": "广东省道路交通安全条例",
+          "source_org": "广东省交通运输厅（来源：广东省人民代表大会常务委员会）",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "publish_date": "2023-01-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/广东地方性法规",
+          "score": 0.7106868928416954
+        }
+      ]
+    },
+    {
+      "case_id": "life-0478",
+      "question": "请问在深圳，交通事故有人受伤保险公司先赔吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "在深圳发生交通事故造成人员受伤，保险公司是否先赔，需要区分“抢救费用”和“最终赔偿”两种情况。\n\n1. 关于抢救费用的支付或垫付\n肇事车辆已投保机动车第三者责任强制保险（交强险）的，因抢救受伤人员需要保险公司支付抢救费用的，由公安机关交通管理部门通知保险公司，保险公司经核对后应当及时向医疗机构支付或垫付抢救费用 [1][4]。如果抢救费用超过交强险责任限额，或者车辆未投保交强险、肇事后逃逸，则由道路交通事故社会救助基金先行垫付部分或全部抢救费用 [2]。\n\n2. 关于最终的人身损害赔偿\n机动车发生交通事故造成人身伤亡的，先由保险公司在交强险责任限额范围内予以赔偿；不足的部分，再按照事故当事人的过错责任比例承担赔偿责任 [2]。即使驾驶人存在未取得驾驶资格、醉酒等特定违法情形，造成第三人人身损害的，当事人仍可请求保险公司在交强险责任限额范围内予以赔偿 [3]。\n\n需要说明的是，上述“先赔”均以交强险责任限额为限，且抢救费用的支付需经公安机关交通管理部门通知保险公司启动。最终赔偿金额和责任划分，仍需由公安机关交通管理部门根据当事人的行为及过错程度确定 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "中华人民共和国道路交通安全法实施条例",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/gongbao/content/2019/content_5468932.htm",
+          "publish_date": "2004-04-30",
+          "effective_date": "2004-05-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.8024089762918765
+        },
+        {
+          "index": 2,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7826245671846889
+        },
+        {
+          "index": 3,
+          "title": "最高人民法院关于审理道路交通事故损害赔偿案件适用法律若干问题的解释",
+          "source_org": "最高人民法院",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff808181799def980179b09032ff17a9&title=%E6%9C%80%E9%AB%98%E4%BA%BA%E6%B0%91%E6%B3%95%E9%99%A2%E5%85%B3%E4%BA%8E%E5%AE%A1%E7%90%86%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E6%8D%9F%E5%AE%B3%E8%B5%94%E5%81%BF%E6%A1%88%E4%BB%B6%E9%80%82%E7%94%A8%E6%B3%95%E5%BE%8B%E8%8B%A5%E5%B9%B2%E9%97%AE%E9%A2%98%E7%9A%84%E8%A7%A3%E9%87%8A",
+          "publish_date": "2020-12-29",
+          "effective_date": "2021-01-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.7776148368543223
+        },
+        {
+          "index": 4,
+          "title": "机动车交通事故责任强制保险条例",
+          "source_org": "国务院",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8080816f3cbb3c016f413475081cf7&title=%E6%9C%BA%E5%8A%A8%E8%BD%A6%E4%BA%A4%E9%80%9A%E4%BA%8B%E6%95%85%E8%B4%A3%E4%BB%BB%E5%BC%BA%E5%88%B6%E4%BF%9D%E9%99%A9%E6%9D%A1%E4%BE%8B",
+          "publish_date": "2019-03-02",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.7495027930484519
+        }
+      ]
+    },
+    {
+      "case_id": "life-0479",
+      "question": "请问在深圳，交强险赔完不够的部分谁承担？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 1.0,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据现行有效的《广东省道路交通安全条例》第四十六条规定，机动车与非机动车驾驶人、行人之间发生交通事故，造成人身伤亡、财产损失的，由保险公司在交强险责任限额范围内予以赔偿。不足的部分，按照下列规定承担赔偿责任：\n\n1. 非机动车驾驶人、行人无事故责任的，由机动车一方承担赔偿责任；\n2. 非机动车驾驶人、行人负事故次要责任的，由机动车一方承担百分之八十的赔偿责任；\n3. 非机动车驾驶人、行人负事故同等责任的，由机动车一方承担百分之六十的赔偿责任。[2]\n\n对于机动车之间发生交通事故，交强险赔完不够的部分，需根据事故责任划分，由有过错的一方承担赔偿责任；双方都有过错的，按照各自过错的比例分担责任。但当前提供的官方依据中未包含机动车之间事故责任划分的具体比例规定，建议结合其他相关法规或事故责任认定书确定具体承担比例。",
+      "sources": [
+        {
+          "index": 2,
+          "title": "广东省道路交通安全条例",
+          "source_org": "广东省交通运输厅（来源：广东省人民代表大会常务委员会）",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "publish_date": "2023-01-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/广东地方性法规",
+          "score": 0.7473667273078539
+        }
+      ]
+    },
+    {
+      "case_id": "life-0480",
+      "question": "请问在深圳，机动车和行人发生事故赔偿责任怎么分？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.75,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据现行法律法规，在深圳，机动车与行人发生交通事故的赔偿责任划分遵循以下原则：\n\n1. 首先由保险公司在机动车第三者责任强制保险责任限额范围内予以赔偿 [2][3]。\n\n2. 超出保险限额的部分，按以下规则确定赔偿责任 [2][3]：\n   - 行人没有过错的，由机动车一方承担全部赔偿责任 [2][3]。\n   - 有证据证明行人有过错的，根据过错程度适当减轻机动车一方的赔偿责任 [2][3]。\n   - 机动车一方没有过错的，承担不超过百分之十的赔偿责任 [2][3]。\n\n3. 根据广东省的地方性规定，在行人有过错的情况下，赔偿责任比例有更具体的划分 [5]：\n   - 行人负事故主要责任的，机动车一方承担百分之四十的赔偿责任 [5]。\n   - 行人负事故全部责任的，机动车一方承担不超过百分之十的赔偿责任 [5]。\n\n4. 特殊情形下的责任免除：\n   - 交通事故的损失是由行人故意碰撞机动车造成的，机动车一方不承担赔偿责任 [2][3][5]。\n   - 行人与处于静止状态的机动车发生交通事故，机动车一方无交通事故责任的，不承担赔偿责任 [5]。\n\n以上规则体现了对行人作为交通弱势方的保护，但同时也明确了行人自身过错会相应减轻机动车一方的责任 [1]。具体责任比例和数额，可由交通警察根据事故认定书中的过错大小提出建议，由双方协商或调解 [4]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "《中华人民共和国道路交通安全法》对机动车与行人、非机动车驾驶人发生交通事故的民事赔偿责任是怎样规定的？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9888520.html",
+          "publish_date": "2022-06-15",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故责任划分规则",
+          "score": 0.8257891020521072
+        },
+        {
+          "index": 2,
+          "title": "机动车发生交通事故造成人身伤亡、财产损失的，由保险公司在机动车第三者责任强制保险责任限额范围内予以赔偿；不足的部分，按照那些规定承担赔偿责任？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_10384185.html",
+          "publish_date": "2023-01-16",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故损害与赔偿",
+          "score": 0.7684901903920387
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7357311688575456
+        },
+        {
+          "index": 4,
+          "title": "交通事故处理流程",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/gkmlpt/content/8/8614/post_8614513.html?jump=false",
+          "publish_date": "2021-03-17",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故处理流程",
+          "score": 0.7317914752905745
+        },
+        {
+          "index": 5,
+          "title": "广东省道路交通安全条例",
+          "source_org": "广东省交通运输厅（来源：广东省人民代表大会常务委员会）",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "publish_date": "2023-01-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/广东地方性法规",
+          "score": 0.7265810229148075
+        }
+      ]
+    },
+    {
+      "case_id": "life-0481",
+      "question": "请问在深圳，交通肇事罪什么情况会立案？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市公安局交通警察局发布的官方依据，交通肇事罪的立案标准如下：\n\n1. 死亡一人或者重伤三人以上，负事故全部或者主要责任的；\n2. 死亡三人以上，负事故同等责任的；\n3. 造成公共财产或者他人财产直接损失，负事故全部或者主要责任，无能力赔偿数额在三十万元以上的。\n\n此外，交通肇事致一人以上重伤，负事故全部或者主要责任，并具有下列情形之一的，也以交通肇事罪定罪处罚：\n1. 酒后、吸食毒品后驾驶机动车辆的；\n2. 无驾驶资格驾驶机动车辆的；\n3. 明知是安全装置不全或者安全机件失灵的机动车辆而驾驶的；\n4. 明知是无牌证或者已报废的机动车辆而驾驶的；\n5. 严重超载驾驶的；\n6. 为逃避法律追究逃离事故现场的。\n\n[1]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "交通肇事罪的立案标准和量刑标准？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9692735.html",
+          "publish_date": "2022-04-12",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故责任划分规则",
+          "score": 0.8041700803831818
+        }
+      ]
+    },
+    {
+      "case_id": "life-0482",
+      "question": "请问在深圳，严重交通事故会不会构成交通肇事罪？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.3333,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "在深圳，严重交通事故是否构成交通肇事罪，需要依据《中华人民共和国刑法》及相关司法解释中规定的具体情形来判断，不能一概而论。\n\n根据深圳市公安局交通警察局发布的官方依据，构成交通肇事罪需满足以下情形之一 [1]：\n\n1. 死亡一人或者重伤三人以上，且负事故全部或者主要责任的。\n2. 死亡三人以上，且负事故同等责任的。\n3. 造成公共财产或者他人财产直接损失，负事故全部或者主要责任，且无能力赔偿数额在三十万元以上的。\n\n此外，如果事故致一人以上重伤，负事故全部或者主要责任，并同时具有以下情形之一的，也以交通肇事罪定罪处罚 [1]：\n1. 酒后、吸食毒品后驾驶机动车辆的。\n2. 无驾驶资格驾驶机动车辆的。\n3. 明知是安全装置不全或者安全机件失灵的机动车辆而驾驶的。\n4. 明知是无牌证或者已报废的机动车辆而驾驶的。\n5. 严重超载驾驶的。\n6. 为逃避法律追究逃离事故现场的。\n\n一旦构成交通肇事罪，将依据《刑法》第一百三十三条追究刑事责任，例如，致人重伤、死亡或者使公私财产遭受重大损失的，处三年以下有期徒刑或者拘役；交通运输肇事后逃逸或者有其他特别恶劣情节的，处三年以上七年以下有期徒刑；因逃逸致人死亡的，处七年以上有期徒刑 [1]。同时，根据《中华人民共和国道路交通安全法》，构成犯罪的行为还会被吊销机动车驾驶证 [3]。\n\n因此，在深圳发生的交通事故，只有当其后果和责任认定同时满足上述法定条件时，才会构成交通肇事罪。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "交通肇事罪的立案标准和量刑标准？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9692735.html",
+          "publish_date": "2022-04-12",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故责任划分规则",
+          "score": 0.7640815511428727
+        },
+        {
+          "index": 3,
+          "title": "中华人民共和国道路交通安全法",
+          "source_org": "全国人民代表大会常务委员会",
+          "source_url": "https://flk.npc.gov.cn/detail?id=ff8081817ab231eb017abd617ef70519&title=%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E9%81%93%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%AE%89%E5%85%A8%E6%B3%95",
+          "publish_date": "2021-04-29",
+          "effective_date": "2021-04-29",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/国家通用法规",
+          "score": 0.7345770775781809
+        }
+      ]
+    },
+    {
+      "case_id": "life-0483",
+      "question": "请问在深圳，交通肇事罪量刑标准是什么？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市公安局交通警察局发布的官方依据，交通肇事罪的量刑标准主要依据《刑法》第一百三十三条及相关司法解释，具体如下：\n\n1. 基本量刑：违反交通运输管理法规，因而发生重大事故，致人重伤、死亡或者使公私财产遭受重大损失的，处三年以下有期徒刑或者拘役。[1]\n\n2. 加重情节一：交通运输肇事后逃逸或者有其他特别恶劣情节的，处三年以上七年以下有期徒刑。[1]\n\n3. 加重情节二：因逃逸致人死亡的，处七年以上有期徒刑。[1]\n\n4. 具体立案情形：根据最高人民法院的司法解释，交通肇事具有下列情形之一的，处三年以下有期徒刑或者拘役：\n   （一）死亡一人或者重伤三人以上，负事故全部或者主要责任的；\n   （二）死亡三人以上，负事故同等责任的；\n   （三）造成公共财产或者他人财产直接损失，负事故全部或者主要责任，无能力赔偿数额在三十万元以上的。[1]\n\n5. 特殊入罪情形：交通肇事致一人以上重伤，负事故全部或者主要责任，并具有下列情形之一的，以交通肇事罪定罪处罚：\n   （一）酒后、吸食毒品后驾驶机动车辆的；\n   （二）无驾驶资格驾驶机动车辆的；\n   （三）明知是安全装置不全或者安全机件失灵的机动车辆而驾驶的；\n   （四）明知是无牌证或者已报废的机动车辆而驾驶的；\n   （五）严重超载驾驶的；\n   （六）为逃避法律追究逃离事故现场的。[1]\n\n以上依据来源于深圳市公安局交通警察局2022年4月12日发布的现行有效文件。[1]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "交通肇事罪的立案标准和量刑标准？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTSGZS/content/post_9692735.html",
+          "publish_date": "2022-04-12",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通事故核心/事故责任划分规则",
+          "score": 0.8194116635499307
+        }
+      ]
+    },
+    {
+      "case_id": "life-0484",
+      "question": "请问在深圳，驾驶证快到期了怎么办？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据您的问题，在深圳办理驾驶证期满换证，您需要了解以下规定：\n\n1. 办理时间：您应当在机动车驾驶证有效期满前九十日内申请换证 [2]。依据是《机动车驾驶证申领和使用规定》（公安部令第172号）第六十三条 [2]。\n\n2. 办理地点：您需要向机动车驾驶证核发地或者核发地以外的车辆管理所申请换证 [2]。\n\n知识库中未提供期满换证所需的具体材料清单和线上办理渠道，建议您通过“深圳交警”热线0755-83333333 [1] 或“深圳交警”微信公众号等官方渠道进一步咨询。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "publish_date": "2025-05-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.8283884833977438
+        },
+        {
+          "index": 2,
+          "title": "驾驶证期满换证业务允许提前多长时间办理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+          "publish_date": "2026-02-05",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.8007862245330775
+        }
+      ]
+    },
+    {
+      "case_id": "life-0485",
+      "question": "请问在深圳，驾驶证期满换证可以提前多久？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行规定，机动车驾驶人应当于机动车驾驶证有效期满前九十日内办理换证 [1][2][3]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "驾驶证期满换证业务允许提前多长时间办理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+          "publish_date": "2026-02-05",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.8340377062990958
+        },
+        {
+          "index": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "publish_date": "2025-03-04",
+          "effective_date": "2025-01-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.802037791901897
+        },
+        {
+          "index": 3,
+          "title": "机动车驾驶证申领和使用规定",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.8000377919018969
+        }
+      ]
+    },
+    {
+      "case_id": "life-0486",
+      "question": "请问在深圳，我的驾驶证还有两个月到期能换证吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据现行规定，您驾驶证还有两个月到期，目前可以办理换证。\n\n根据《机动车驾驶证申领和使用规定》（公安部令第172号）第六十三条，机动车驾驶人应当于机动车驾驶证有效期满前九十日内申请换证 [2]。深圳市公安局交通警察局的官方办事问答也明确，驾驶证期满换证业务允许提前九十日内办理 [1]。您的驾驶证还有两个月到期，属于有效期满前九十日内的范围，因此符合提前换证的时间条件。\n\n申请时，您需要确认申请信息，并提交机动车驾驶人的身份证明以及医疗机构出具的有关身体条件的证明 [2][3]。您可以向机动车驾驶证核发地或者核发地以外的车辆管理所申请换证 [2][3]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "驾驶证期满换证业务允许提前多长时间办理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+          "publish_date": "2026-02-05",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.8404071430409831
+        },
+        {
+          "index": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "publish_date": "2025-03-04",
+          "effective_date": "2025-01-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.81908257110415
+        },
+        {
+          "index": 3,
+          "title": "机动车驾驶证申领和使用规定",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.81708257110415
+        }
+      ]
+    },
+    {
+      "case_id": "life-0487",
+      "question": "请问在深圳，驾驶证过期前多久能办理换证？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市公安局交通警察局的官方办事问答以及现行法规，机动车驾驶人可以在驾驶证有效期满前九十日内办理换证 [1]。\n\n该规定依据的是《机动车驾驶证申领和使用规定》（公安部令第172号）第六十三条，该条款明确要求驾驶人应在有效期满前九十日内，向驾驶证核发地或核发地以外的车辆管理所申请换证 [1][2][3]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "驾驶证期满换证业务允许提前多长时间办理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+          "publish_date": "2026-02-05",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.8720144596030305
+        },
+        {
+          "index": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "publish_date": "2025-03-04",
+          "effective_date": "2025-01-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.8365484036975709
+        },
+        {
+          "index": 3,
+          "title": "机动车驾驶证申领和使用规定",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.8345484036975709
+        }
+      ]
+    },
+    {
+      "case_id": "life-0488",
+      "question": "请问在深圳，深圳驾驶证期满换证业务怎么安排时间？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据官方依据，深圳驾驶证期满换证业务的时间安排如下：\n\n1. 办理时限：您应当在机动车驾驶证有效期满前九十日内办理换证 [1][5]。\n2. 办理时间：您可以前往深圳市各车管所办理。以罗湖车管所为例，其工作时间为周一至周五上午9时至下午17时（法定节假日除外）；坪山车管所的工作时间为周一至周五上午9时至12时30分，下午14时至17时30分（法定节假日除外）[3]。其他车管所的具体工作时间建议通过“深圳交警”微信公众号等官方渠道进一步确认。\n3. 当前日期提示：今天是2026年4月29日（星期三），属于工作日。如果您计划今天前往办理，需注意各服务厅的下午结束时间，并确认是否为法定节假日。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "驾驶证期满换证业务允许提前多长时间办理？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633724.html",
+          "publish_date": "2026-02-05",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.7820977748053467
+        },
+        {
+          "index": 3,
+          "title": "深圳市各车管所地址",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://szjj.sz.gov.cn/YLB/BMML/content/post_12532178.html",
+          "publish_date": "2025-12-04",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交管政务与便民规则/办事入口与材料",
+          "score": 0.7785362013870376
+        },
+        {
+          "index": 5,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "publish_date": "2025-03-04",
+          "effective_date": "2025-01-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.7688018570818366
+        }
+      ]
+    },
+    {
+      "case_id": "life-0489",
+      "question": "请问在深圳，第一次驾驶证到期换证后有效期多久？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据《机动车驾驶证申领和使用规定》（公安部令第172号），机动车驾驶证的有效期分为六年、十年和长期。机动车驾驶人在机动车驾驶证的六年有效期内，每个记分周期均未记满12分的，换发十年有效期的机动车驾驶证；在机动车驾驶证的十年有效期内，每个记分周期均未记满12分的，换发长期有效的机动车驾驶证 [2][3]。\n\n因此，第一次驾驶证（即初次申领的六年有效期驾驶证）到期换证后，如果符合上述条件，换发的新驾驶证有效期为十年。",
+      "sources": [
+        {
+          "index": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "publish_date": "2025-03-04",
+          "effective_date": "2025-01-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.7513524038348623
+        },
+        {
+          "index": 3,
+          "title": "机动车驾驶证申领和使用规定",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.7493524038348623
+        }
+      ]
+    },
+    {
+      "case_id": "life-0490",
+      "question": "请问在深圳，新手驾驶证第一次换证是几年？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据《机动车驾驶证申领和使用规定》（公安部令第172号）第六十二条，机动车驾驶人在机动车驾驶证的六年有效期内，每个记分周期均未记满12分的，换发十年有效期的机动车驾驶证。[2]\n\n因此，新手驾驶证第一次换证，如果符合上述条件，换发后的驾驶证有效期是十年。",
+      "sources": [
+        {
+          "index": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "publish_date": "2025-03-04",
+          "effective_date": "2025-01-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.7190012526767771
+        }
+      ]
+    },
+    {
+      "case_id": "life-0491",
+      "question": "请问在深圳，驾驶证第一次到期后会换成十年的吗？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据《机动车驾驶证申领和使用规定》（公安部令第172号）第六十二条，机动车驾驶人在机动车驾驶证的六年有效期内，每个记分周期均未记满12分的，换发十年有效期的机动车驾驶证。[3]\n\n因此，驾驶证第一次到期后能否换成十年有效期，取决于持证人在首个六年有效期内，每个记分周期是否均未记满12分。如果满足该条件，则换发十年有效期的驾驶证；如果存在记满12分的情况，则不符合换发十年期驾驶证的条件。",
+      "sources": [
+        {
+          "index": 3,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "publish_date": "2025-03-04",
+          "effective_date": "2025-01-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.7389704134259228
+        }
+      ]
+    },
+    {
+      "case_id": "life-0492",
+      "question": "请问在深圳，第一次换发驾驶证有效期怎么计算？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据《机动车驾驶证申领和使用规定》（公安部令第172号）第六十二条，第一次换发驾驶证的有效期计算方式如下：\n\n机动车驾驶人在机动车驾驶证的六年有效期内，每个记分周期均未记满12分的，换发十年有效期的机动车驾驶证。[2][3]\n\n需要特别说明的是，上述规定以“每个记分周期均未记满12分”为前提条件。如果存在记满12分的情况，则不能适用该换发规则。",
+      "sources": [
+        {
+          "index": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "publish_date": "2025-03-04",
+          "effective_date": "2025-01-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.7009873848744991
+        },
+        {
+          "index": 3,
+          "title": "机动车驾驶证申领和使用规定",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.6989873848744991
+        }
+      ]
+    },
+    {
+      "case_id": "life-0493",
+      "question": "请问在深圳，电子驾驶证怎么线上申领？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市公安局交通警察局发布的官方办事问答，在深圳申领电子驾驶证，需通过“交管12123”手机APP在线办理。\n\n具体流程如下：\n1. 手机下载“交管12123”APP，完成注册及绑定。\n2. 点击首页右上角的“驾驶证”进入“我的驾驶证”，选择页面中的“驾驶证电子版”。\n3. 根据系统提示操作，审核通过后即可生成电子驾驶证。[1]\n\n温馨提示：\n首次申领时，系统会调取身份证相片作为电子驾驶证照片，生成后可自愿选择是否更换。若系统内没有留存照片，APP会提示申请人通过手机拍照或从相册选择的方式提交电子照片，经公安交管部门审核后用于生成电子驾驶证。[1]\n\n该依据发布日期为2026年3月5日，目前处于现行状态。[1]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "电子驾驶证如何线上申领？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12670465.html",
+          "publish_date": "2026-03-05",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.8576303047616693
+        }
+      ]
+    },
+    {
+      "case_id": "life-0494",
+      "question": "请问在深圳，深圳可以用电子驾驶证吗？",
+      "case_type": "life_scenario",
+      "source_correct": false,
+      "term_coverage": 0.5,
+      "source_group_coverage": 0.0,
+      "refused_correctly": null,
+      "passed": false,
+      "answer": "根据您提供的官方依据，关于“深圳是否可以使用电子驾驶证”的问题，知识库中未找到直接针对电子驾驶证使用规则的官方依据。\n\n现有依据中，[5] 提到了电子行驶证的申领方式，并提示“根据我国《道路交通安全法》规定，驾驶机动车出行应随车携带纸质行驶证”。[1] 提到了电动自行车登记时可以使用电子登记证。但这些均不直接等同于机动车电子驾驶证的使用规定。\n\n因此，对于机动车电子驾驶证在深圳的使用问题，知识库中未找到足够官方依据。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "深圳市公安局交通管理局电动自行车登记实施办法",
+          "source_org": "深圳市公安局交通管理局",
+          "source_url": "https://ga.sz.gov.cn/szsgajgkml/szsgajgkml/zcfgjzcjd/zcfg/jtgl/content/post_12286620.html",
+          "publish_date": "2025-07-18",
+          "effective_date": "2025-08-01",
+          "expire_date": "2026-07-31",
+          "status": "现行",
+          "category": "时效性更新库/现行更新",
+          "score": 0.7052489858596
+        },
+        {
+          "index": 5,
+          "title": "电子行驶证怎么申领？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCZS/content/post_12555427.html",
+          "publish_date": "2025-12-20",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/机动车登记年检报废",
+          "score": 0.6285110403048542
+        }
+      ]
+    },
+    {
+      "case_id": "life-0495",
+      "question": "请问在深圳，手机上怎么申请电子驾驶证？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "在深圳申领电子驾驶证，需通过“交管12123”手机APP在线办理。具体流程如下：\n\n1. 下载并注册“交管12123”手机APP，完成账号绑定。\n2. 点击APP首页右上角的“驾驶证”进入“我的驾驶证”页面。\n3. 选择页面中的“驾驶证电子版”，按系统提示操作，审核通过后即可生成电子驾驶证 [1]。\n\n温馨提示：首次申领时，系统会调取身份证相片作为电子驾驶证照片，之后可自愿更换。若系统内无留存照片，APP会提示通过手机拍照或从相册选择的方式提交照片，经审核后用于生成电子驾驶证 [1]。",
+      "sources": [
+        {
+          "index": 1,
+          "title": "电子驾驶证如何线上申领？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12670465.html",
+          "publish_date": "2026-03-05",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.8840850150096843
+        }
+      ]
+    },
+    {
+      "case_id": "life-0496",
+      "question": "请问在深圳，电子驾驶证申领入口在哪里？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.5,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据官方依据，在深圳申领电子驾驶证的入口为“交管12123”手机APP。\n\n具体流程如下：\n手机下载“交管12123”APP，完成注册及绑定后，点击首页右上角的“驾驶证”进入“我的驾驶证”，选择页面中的“驾驶证电子版”，根据系统提示操作，审核通过后即可生成电子驾驶证。[4]",
+      "sources": [
+        {
+          "index": 4,
+          "title": "电子驾驶证如何线上申领？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12670465.html",
+          "publish_date": "2026-03-05",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.7580310754015654
+        }
+      ]
+    },
+    {
+      "case_id": "life-0497",
+      "question": "请问在深圳，驾驶证绑定手机号怎么改？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据您的问题，在深圳变更驾驶证绑定的手机号，可以通过以下在线渠道办理，并需注意相关时限要求。\n\n1. 在线办理渠道\n您可以通过“交管12123”手机APP或交通安全综合服务管理平台在线办理。具体路径为：\n在“交管12123”APP中，登录并绑定驾驶证后，进入“业务中心”，选择“驾驶证业务”栏中的“变更驾驶证联系方式”业务，填写信息办理。\n在交通安全综合服务管理平台，登录并绑定驾驶证后，在“驾驶证业务”栏中选择“变更联系方式”业务办理。[1]\n\n2. 变更时限要求\n根据规定，机动车驾驶人的联系电话等信息发生变化后，应当在信息变更后三十日内，向驾驶证核发地车辆管理所备案。[4][5]\n同时，广东省地方性法规也要求，驾驶人提供的联系电话发生变更的，应当自变更之日起十个工作日内，向公安机关交通管理部门提交有关变更资料。[2] 建议您尽快办理，以满足相关规定。\n\n请注意，上述在线办理渠道的可用性以相关平台实际功能为准。如果在办理过程中遇到系统问题，可致电“深圳交警”热线0755-83333333咨询。[3]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "驾驶证的联系方式如何在线更改？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12609601.html",
+          "publish_date": "2026-01-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.8313540209752254
+        },
+        {
+          "index": 2,
+          "title": "广东省道路交通安全条例",
+          "source_org": "广东省交通运输厅（来源：广东省人民代表大会常务委员会）",
+          "source_url": "https://td.gd.gov.cn/zcwj_n/zcfg/content/post_2634593.html",
+          "publish_date": "2023-01-13",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/广东地方性法规",
+          "score": 0.6913095024344912
+        },
+        {
+          "index": 3,
+          "title": "我的机动车（粤B123XX）或驾驶证在办理车管相关业务时，提示机动车/驾驶证状态为“违法未处理”，但我却找不到需要处理的违法未处理的数据，导致无法办理相关业务，该怎么办？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JTWFZS/content/post_12196485.html",
+          "publish_date": "2025-05-30",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "交通违法判定与处罚/常见违法行为",
+          "score": 0.6776272769274264
+        },
+        {
+          "index": 4,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "publish_date": "2025-03-04",
+          "effective_date": "2025-01-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.6749181614973363
+        },
+        {
+          "index": 5,
+          "title": "机动车驾驶证申领和使用规定",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.6729181614973363
+        }
+      ]
+    },
+    {
+      "case_id": "life-0498",
+      "question": "请问在深圳，驾驶证联系方式可以线上修改吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 0.6667,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据深圳市公安局交通警察局发布的官方办事问答，驾驶证联系方式可以通过线上渠道修改。[1]\n\n具体办理渠道如下：\n\n1. “交管12123”手机APP：下载并注册登录后，绑定个人驾驶证，在首页进入“业务中心”，选择“驾驶证业务”栏中的“变更驾驶证联系方式”业务，填写信息在线办理。[1]\n2. 交通安全综合服务管理平台：注册登录并绑定驾驶证后，在“驾驶证业务”栏中选择“变更联系方式”业务，填写信息在线办理。[1]\n\n请注意，根据《机动车驾驶证申领和使用规定》，机动车驾驶人联系电话、联系地址等信息发生变化时，应当在信息变更后三十日内向驾驶证核发地车辆管理所备案。[4][5] 请及时通过上述线上渠道更新您的联系方式，以确保能及时接收交通违法通知等重要信息。[3]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "驾驶证的联系方式如何在线更改？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12609601.html",
+          "publish_date": "2026-01-21",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.8879014975077147
+        },
+        {
+          "index": 3,
+          "title": "道路交通安全违法行为处理程序规定",
+          "source_org": "中华人民共和国国务院",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/25/content_5712868.htm",
+          "publish_date": "2021-12-25",
+          "effective_date": "2009-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "基础法规条例/部门规章与程序规定",
+          "score": 0.7597276729967959
+        },
+        {
+          "index": 4,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "publish_date": "2025-03-04",
+          "effective_date": "2025-01-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.7405605971834788
+        },
+        {
+          "index": 5,
+          "title": "机动车驾驶证申领和使用规定",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.7385605971834788
+        }
+      ]
+    },
+    {
+      "case_id": "life-0499",
+      "question": "请问在深圳，驾驶证被扣押后能申请补发吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "不可以。\n\n根据《机动车驾驶证申领和使用规定》（公安部令第172号）第六十九条明确规定，机动车驾驶证被依法扣押、扣留或者暂扣期间，机动车驾驶人不得申请补发。[1][2]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "驾驶证被依法扣押后能申请补发吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633743.html",
+          "publish_date": "2026-02-20",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.9485802070707391
+        },
+        {
+          "index": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "publish_date": "2025-03-04",
+          "effective_date": "2025-01-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.8715262873440289
+        }
+      ]
+    },
+    {
+      "case_id": "life-0500",
+      "question": "请问在深圳，驾驶证被依法扣押还能补办一本吗？",
+      "case_type": "life_scenario",
+      "source_correct": true,
+      "term_coverage": 1.0,
+      "source_group_coverage": 1.0,
+      "refused_correctly": null,
+      "passed": true,
+      "answer": "根据《机动车驾驶证申领和使用规定》（公安部令第172号）第六十九条，机动车驾驶证被依法扣押、扣留或者暂扣期间，机动车驾驶人不得申请补发。[1][2][3]",
+      "sources": [
+        {
+          "index": 1,
+          "title": "驾驶证被依法扣押后能申请补发吗？",
+          "source_org": "深圳市公安局交通警察局",
+          "source_url": "https://szjj.sz.gov.cn/YWZSK/JDCJSZS/content/post_12633743.html",
+          "publish_date": "2026-02-20",
+          "effective_date": null,
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.933292375875413
+        },
+        {
+          "index": 2,
+          "title": "关于修改《机动车驾驶证申领和使用规定》的决定（公安部令第172号）",
+          "source_org": "深圳市公安局",
+          "source_url": "https://ga.sz.gov.cn/gkmlpt/content/12/12054/post_12054122.html",
+          "publish_date": "2025-03-04",
+          "effective_date": "2025-01-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.8613143902426025
+        },
+        {
+          "index": 3,
+          "title": "机动车驾驶证申领和使用规定",
+          "source_org": "中华人民共和国公安部",
+          "source_url": "https://www.gov.cn/zhengce/2021-12/27/content_5712881.htm",
+          "publish_date": "2021-12-27",
+          "effective_date": "2022-04-01",
+          "expire_date": null,
+          "status": "现行",
+          "category": "车辆与驾驶人管理/驾驶证管理",
+          "score": 0.8593143902426025
+        }
+      ]
+    }
+  ]
+}

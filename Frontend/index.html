@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>深圳交规助手</title>
+    <link rel="stylesheet" href="/assets/styles.css?v=20260429-2" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="query-panel" aria-label="提问区">
+        <div class="brand">
+          <div class="brand-main">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <div>
+              <h1>深圳交规助手</h1>
+              <p>官方依据问答</p>
+            </div>
+          </div>
+          <a class="review-link" href="/review">知识库审核</a>
+        </div>
+
+        <form id="ask-form" class="ask-form">
+          <label for="question">问题</label>
+          <textarea
+            id="question"
+            name="question"
+            rows="8"
+            maxlength="500"
+            required
+          >深圳电动自行车能不能走快速路？</textarea>
+
+          <div class="controls">
+            <label class="number-field" for="top-k">
+              <span>来源数</span>
+              <input id="top-k" name="top_k" type="number" min="1" max="10" value="5" />
+            </label>
+            <label class="switch">
+              <input id="use-vector" type="checkbox" checked />
+              <span>语义检索</span>
+            </label>
+            <label class="switch">
+              <input id="use-rerank" type="checkbox" checked />
+              <span>智能排序</span>
+            </label>
+          </div>
+
+          <button id="ask-button" type="submit">查询</button>
+        </form>
+
+        <div class="samples" aria-label="提问示例">
+          <p class="samples-title">提问示例</p>
+          <ul>
+            <li>今天外地车来深圳限行吗？</li>
+            <li>深圳电动自行车能不能走快速路？</li>
+            <li>深圳公交专用道什么时候可以走？</li>
+            <li>发生道路交通事故后应该怎么处理？</li>
+            <li>临时号牌可以申领几次？</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="answer-panel" aria-live="polite">
+        <div class="answer-head">
+          <div>
+            <span class="eyebrow">Answer</span>
+            <h2>答案</h2>
+          </div>
+          <span id="status" class="status">就绪</span>
+        </div>
+
+        <article id="answer" class="answer-text">
+          输入问题后，这里会显示带引用的回答。
+        </article>
+
+        <div class="source-head">
+          <span class="eyebrow">Sources</span>
+          <h2>来源</h2>
+        </div>
+        <div id="sources" class="sources"></div>
+      </section>
+    </main>
+
+    <script src="/assets/app.js"></script>
+  </body>
+</html>
